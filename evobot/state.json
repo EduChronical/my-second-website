@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generation": 295,
+  "generation": 296,
   "core_version": 86,
-  "runs": 294,
-  "pages_learned": 1903,
-  "last_run": "2026-11-28T13:43:15+00:00",
+  "runs": 295,
+  "pages_learned": 1911,
+  "last_run": "2026-11-28T21:25:00+00:00",
   "last_model_mutation": "2026-09-26T11:52:50+00:00",
   "frontier": [
     "https://d2pn8kiwq2w21t.cloudfront.net/images/P9007A-640.width-1024.jpg",
@@ -68,6 +68,12 @@
     "https://eeps.wustl.edu/",
     "https://d2pn8kiwq2w21t.cloudfront.net/images/internvideo2022-webpromo.2e16d0ba.fill-400x400-c50.jpg",
     "https://d2pn8kiwq2w21t.cloudfront.net/images/darpainterns_main.2e16d0ba.fill-400x400-c50.jpg",
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/esointern_collage_courtesy-c.2e16d0ba.fill-400x400-c50.jpg",
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/nataliedeo_courtesy.2e16d0ba.fill-400x400-c50.jpg",
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/b2s_checklist_web.2e16d0ba.fill-400x400-c50.png",
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/rachelhausmann_courtesy.width-640.jpg",
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/laurenberger_portrait.width-640.jpg",
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/heatherlethcoe_action.width-640.jpg",
     "https://d2pn8kiwq2w21t.cloudfront.net/documents/May_2025_Monthly_PDF.pdf",
     "https://d2pn8kiwq2w21t.cloudfront.net/documents/Universe_-_September_2025.pdf",
     "https://d2pn8kiwq2w21t.cloudfront.net/documents/Universe_-_September_2025.pdf",
@@ -283,30 +289,6 @@
     "http://iaaras.ru/en/dept/ephemeris/observations/",
     "http://www.json.org/",
     "http://www.json.org/",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/esointern_collage_courtesy-c.2e16d0ba.fill-400x400-c50.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/nataliedeo_courtesy.2e16d0ba.fill-400x400-c50.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/b2s_checklist_web.2e16d0ba.fill-400x400-c50.png",
-    "https://www.jpl.nasa.gov/edu/news/2018/11/15/nasas-cyber-monday-mars-landing-to-deliver-science-firsts/",
-    "https://www.jpl.nasa.gov/edu/learn/video/mars-in-a-minute-how-do-you-choose-a-landing-site/",
-    "https://www.jpl.nasa.gov/edu/news/tag/Mars+2020+interns",
-    "https://www.jpl.nasa.gov/edu/news/nasajpl-interns-join-mars-landing-site-dude-to-prepare-for-touchdown/",
-    "https://mars.nasa.gov/mars2020/mission/technology/entry-descent-landing/",
-    "https://mars.nasa.gov/insight/",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/rachelhausmann_courtesy.width-640.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/laurenberger_portrait.width-640.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/heatherlethcoe_action.width-640.jpg",
-    "https://www.jpl.nasa.gov/news",
-    "https://www.jpl.nasa.gov/edu/events/?event_status=Upcoming%2COngoing&sortBy=eventStartDateSoonest&page=1",
-    "https://www.jpl.nasa.gov/edu/internships/apply/jpl-visiting-student-research-program/",
-    "https://www.jpl.nasa.gov/edu/resources/teachable-moment/then-there-were-two-voyager-2-reaches-interstellar-space/",
-    "https://www.jpl.nasa.gov/edu/resources/teachable-moment/nasas-perseverance-rover-lands-on-mars/",
-    "https://www.jpl.nasa.gov/edu/resources/teachable-moment/explorer-1-anniversary-marks-60-years-of-science-in-space/",
-    "https://rbi.org.in/images/dark-theme.gif",
-    "https://rbi.org.in/images/bright-theme.gif",
-    "https://rbi.org.in/images/graytheme.gif",
-    "https://rbi.org.in/images/print-icon.png",
-    "https://cos.rbi.org.in/Contact.aspx",
-    "https://cos.rbi.org.in/images/ShriSanjayMalhotra.png",
     "https://cos.rbi.org.in/images/popupGC.png",
     "https://cos.rbi.org.in/AboutUs.aspx",
     "https://cos.rbi.org.in/Notifications.aspx",
@@ -2500,7 +2482,28 @@
     "https://edc.dgfi.tum.de/pub/slr/data/npt_crd_v2/alos4",
     "https://edc.dgfi.tum.de/pub/slr/data/npt_crd_v2/apollo11",
     "https://edc.dgfi.tum.de/pub/slr/data/npt_crd_v2/apollo14",
-    "https://edc.dgfi.tum.de/pub/slr/data/npt_crd_v2/apollo15"
+    "https://edc.dgfi.tum.de/pub/slr/data/npt_crd_v2/apollo15",
+    "https://www.jpl.nasa.gov/news/news.php?feature=7259",
+    "https://www.jpl.nasa.gov/news/news.php?feature=7273",
+    "https://www.jpl.nasa.gov/news/news.php?feature=7266",
+    "https://www.jpl.nasa.gov/edu/resources/teachable-moment/nasas-cyber-monday-mars-landing-to-deliver-science-firsts/",
+    "https://www.youtube.com/watch?v=PDSbUpmRksI",
+    "https://eyes.jpl.nasa.gov/apps/experience-insight/InSight.html?animation=2",
+    "https://www.youtube.com/watch?v=o1ZlVGpyHXc",
+    "https://www.jpl.nasa.gov/edu/resources/?content_types=edu_resources.EDUVideoDetailPage",
+    "https://www.jpl.nasa.gov/edu/news/tag/Mars+2020+interns",
+    "https://www.jpl.nasa.gov/edu/news/nasajpl-interns-join-mars-landing-site-dude-to-prepare-for-touchdown/",
+    "https://www.jpl.nasa.gov/news",
+    "https://www.jpl.nasa.gov/edu/events/?event_status=Upcoming%2COngoing&sortBy=eventStartDateSoonest&page=1",
+    "https://www.jpl.nasa.gov/edu/internships/apply/jpl-visiting-student-research-program/",
+    "https://www.jpl.nasa.gov/edu/resources/teachable-moment/then-there-were-two-voyager-2-reaches-interstellar-space/",
+    "https://www.jpl.nasa.gov/edu/resources/teachable-moment/nasas-perseverance-rover-lands-on-mars/",
+    "https://www.jpl.nasa.gov/edu/resources/teachable-moment/explorer-1-anniversary-marks-60-years-of-science-in-space/",
+    "https://science.nasa.gov/mission/mars-2020-perseverance/science-instruments/",
+    "https://science.nasa.gov/mission/insight/",
+    "https://rbi.org.in/images/bright-theme.gif",
+    "https://rbi.org.in/images/graytheme.gif",
+    "https://cos.rbi.org.in/JpegImage.aspx"
   ],
   "visited": {
     "https://www.isro.gov.in/": {
@@ -14487,193 +14490,49 @@
     "https://d2pn8kiwq2w21t.cloudfront.net/images/Campus_2020_meatball.2e16d0ba.fill-1024x441-c10.jpg": {
       "at": "2026-11-28T13:44:12+00:00",
       "status": "robots_disallow"
+    },
+    "https://www.jpl.nasa.gov/edu/news/2018/11/15/nasas-cyber-monday-mars-landing-to-deliver-science-firsts/": {
+      "at": "2026-11-28T21:25:06+00:00",
+      "status": "ok",
+      "hash": "5e0866f42b1071c153cd791dd55b5487c87e306ea9626b4c27f775ce19a837e7"
+    },
+    "https://www.jpl.nasa.gov/edu/learn/video/mars-in-a-minute-how-do-you-choose-a-landing-site/": {
+      "at": "2026-11-28T21:25:09+00:00",
+      "status": "ok",
+      "hash": "b518690c555be80599ee9b985a1c2c9e74406ac2806d99b15cb1e2ab0be086dd"
+    },
+    "https://mars.nasa.gov/mars2020/mission/technology/entry-descent-landing/": {
+      "at": "2026-11-28T21:25:12+00:00",
+      "status": "ok",
+      "hash": "7a0c5f2603aae58a7bac99bbffc4f1cbd9ec05a242f0c1767c263418eb800652"
+    },
+    "https://mars.nasa.gov/insight/": {
+      "at": "2026-11-28T21:25:27+00:00",
+      "status": "ok",
+      "hash": "d3c2068abc25a081c5299d19fd64ea662bbf0a5dbdf95986970327f82c8faf15"
+    },
+    "https://rbi.org.in/images/print-icon.png": {
+      "at": "2026-11-28T21:25:29+00:00",
+      "status": "ok",
+      "hash": "9c13753ab014b3438a6633228b90cb9f3f0fccfd9394c347ae2680333f59af55"
+    },
+    "https://cos.rbi.org.in/images/ShriSanjayMalhotra.png": {
+      "at": "2026-11-28T21:25:35+00:00",
+      "status": "ok",
+      "hash": "33977e2bee61532e90353f377628e13031f30128f0513eb1578d4fb074f19502"
+    },
+    "https://rbi.org.in/images/dark-theme.gif": {
+      "at": "2026-11-28T21:25:35+00:00",
+      "status": "ok",
+      "hash": "16aa2f920c54c535d5dbe7b5d9861912e1a99b1f77e3d85ec43c8f1efb715e78"
+    },
+    "https://cos.rbi.org.in/Contact.aspx": {
+      "at": "2026-11-28T21:25:43+00:00",
+      "status": "ok",
+      "hash": "eb05a572afe72e9dcb1f9e55743cf6a181e21cfed362118babfee6da3ed8f428"
     }
   },
   "memory": [
-    {
-      "url": "http://svs.gsfc.nasa.gov/vis/a020000/a020300/a020381/OREx_S15_4k_60fps_proRes.00001_print.jpg",
-      "title": "OREx_S15_4k_60fps_proRes.00001_print.jpg",
-      "summary": "Title: OREx_S15_4k_60fps_proRes.00001_print.jpg URL Source: http://svs.gsfc.nasa.gov/vis/a020000/a020300/a020381/OREx_S15_4k_60fps_proRes.00001_print.jpg Published Time: Fri, 25 Aug 2023 16:05:19 GMT Markdown Content: In this image we can see a fire and a blue sky",
-      "keywords": [
-        "00001_print",
-        "jpg",
-        "orex_s15_4k_60fps_prores",
-        "2023",
-        "a020000",
-        "a020300",
-        "a020381",
-        "aug",
-        "blue",
-        "content",
-        "fire",
-        "fri",
-        "gmt",
-        "gov"
-      ],
-      "hash": "73dee8326fd0c444cb2d7a90d7e1dbbbcad96f019cea53066ed1fc3ff12e76aa",
-      "learned_at": "2026-11-04T07:57:10+00:00"
-    },
-    {
-      "url": "https://info.arxiv.org/about/people/science_advisory_council.html",
-      "title": "Science Advisory Council - arXiv info",
-      "summary": "Title: Science Advisory Council - arXiv info URL Source: https://info.arxiv.org/about/people/science_advisory_council.html Markdown Content: [](https://github.com/arXiv/arxiv-docs/blob/develop/source/about/people/science_advisory_council.md \"Edit this page\") The Science Advisory Council represents the scientific and research community of arXiv, that is, those who create valuable content and who systematically read this content. The Science Advisory Council provides advice and guidance to the Chief Executive Officer on issues guiding the sustainability and success of arXiv, including those pertaining to the intellectual oversight of arXiv. Examples include: mission, vision, strategy, budget, significant expansions, high-level issues related to standards, expansion in new fields/sections, novelties and changes in the production and dissemination of scholarly works, impact across discipline",
-      "keywords": [
-        "2023-2026",
-        "professor",
-        "arxiv",
-        "science",
-        "council",
-        "advisory",
-        "content",
-        "institute",
-        "physical",
-        "university",
-        "chair",
-        "chief",
-        "community",
-        "computer"
-      ],
-      "hash": "b564ce9e1791a8e0078b68d0d457769d5564b9040b00e2501edcc83cd20e672e",
-      "learned_at": "2026-11-04T07:57:13+00:00"
-    },
-    {
-      "url": "https://info.arxiv.org/about/people/editorial_advisory_council.html",
-      "title": "Editorial Advisory Council - arXiv info",
-      "summary": "Title: Editorial Advisory Council - arXiv info URL Source: https://info.arxiv.org/about/people/editorial_advisory_council.html Markdown Content: [](https://github.com/arXiv/arxiv-docs/blob/develop/source/about/people/editorial_advisory_council.md \"Edit this page\") The role of the Editorial Advisory Council, also known as the Editorial Board, is both advisory and operational. It codifies the top-level standards, rules, and procedures of arXiv’s moderation/editorial system and the boards and committees that execute and govern it. Its purpose is to establish an orderly process of submission, moderation, and discussion of content to serve arXiv’s mission. It provides transparent, fair, and reproducible procedures for arXiv, that leave room for editorial judgement of content. The chairs of the Section Editorial Committees are the regular members of the Editorial Advisory Council. ## Current C",
-      "keywords": [
-        "editorial",
-        "arxiv",
-        "committee",
-        "chair",
-        "professor",
-        "university",
-        "2023-2026",
-        "advisory",
-        "council",
-        "quantitative",
-        "committees",
-        "content",
-        "finance",
-        "https"
-      ],
-      "hash": "a190462ca3f54a3c834b9a0f8010807ebd94941b0ffc04dac47e257ed9e0632f",
-      "learned_at": "2026-11-04T07:57:14+00:00"
-    },
-    {
-      "url": "http://svs.gsfc.nasa.gov/5502/",
-      "title": "Solar Storm Excites Martian Magnetosphere",
-      "summary": "Title: Solar Storm Excites Martian Magnetosphere URL Source: http://svs.gsfc.nasa.gov/5502/ Published Time: 2025-04-07T00:00:00-04:00 Markdown Content: [![Image 2: NASA Home Page](http://svs.gsfc.nasa.gov/static/svs/images/nasa-meatball.svg)](https://www.nasa.gov/)[Scientific Visualization Studio](http://svs.gsfc.nasa.gov/) * [Galleries](http://svs.gsfc.nasa.gov/gallery/the-galleries/) * [Help](http://svs.gsfc.nasa.gov/help/) Search [14811: IMAP: Mapping The Heliosphere & Sun](http://svs.gsfc.nasa.gov/14811)[20400: Habitable Worlds Observatory Ultra-stable T...](http://svs.gsfc.nasa.gov/20400)[](http://svs.gsfc.nasa.gov/15114) # Solar Storm Excites Martian Magnetosphere * **Released** Monday, April 7, 2025 * **Last updated** Wednesday, November 19, 2025 at 5:17 PM EST * ID: 5502 * [](http://svs.gsfc.nasa.gov/api/5502 \"View this page in our API\") * [](https://twitter.com/intent/tweet \"Sha",
-      "keywords": [
-        "nasa",
-        "gov",
-        "svs",
-        "gsfc",
-        "http",
-        "5502",
-        "magnetic",
-        "magnetosphere",
-        "mars",
-        "page",
-        "search",
-        "solar",
-        "https",
-        "marsmagnetosphere_veltracersextended_9-6-2024a_jmag_normal_f"
-      ],
-      "hash": "386a9038575ab22617b9e6037961d00da68bd6baa3753faa8842419ec9df0185",
-      "learned_at": "2026-11-04T07:57:21+00:00"
-    },
-    {
-      "url": "https://www.gstatic.com/android/market_images/web/play_prism_hlock_v2_1x.png",
-      "title": "play_prism_hlock_v2_1x.png",
-      "summary": "Title: play_prism_hlock_v2_1x.png URL Source: https://www.gstatic.com/android/market_images/web/play_prism_hlock_v2_1x.png Published Time: Thu, 20 Jul 2023 22:48:00 GMT Markdown Content: A 183x39 small image, likely a logo, icon or avatar",
-      "keywords": [
-        "play_prism_hlock_v2_1x",
-        "png",
-        "183x39",
-        "2023",
-        "android",
-        "avatar",
-        "com",
-        "content",
-        "gmt",
-        "gstatic",
-        "https",
-        "icon",
-        "image",
-        "jul"
-      ],
-      "hash": "7f645d4ccccd4cea0b67104061eb9028f531eac0ad9877da6d7d074205ff08f6",
-      "learned_at": "2026-11-04T07:57:22+00:00"
-    },
-    {
-      "url": "https://app.icontact.com/icp/core/signup/tracking.gif?id=5&cid=1389932&lid=11365",
-      "title": "tracking.gif",
-      "summary": "Title: tracking.gif URL Source: https://app.icontact.com/icp/core/signup/tracking.gif?id=5&cid=1389932&lid=11365 Markdown Content: A 1x1 image, likely be a tacker probe",
-      "keywords": [
-        "gif",
-        "tracking",
-        "11365",
-        "1389932",
-        "1x1",
-        "app",
-        "cid",
-        "com",
-        "content",
-        "core",
-        "https",
-        "icontact",
-        "icp",
-        "image"
-      ],
-      "hash": "ba844645f0c7302d8298b0241c99ef46d0823d8eb953675a8862ee53c27312c3",
-      "learned_at": "2026-11-04T07:57:23+00:00"
-    },
-    {
-      "url": "https://jpl.nasa.gov/who-we-are/executive-council/",
-      "title": "Executive Council",
-      "summary": "Title: Executive Council URL Source: https://jpl.nasa.gov/who-we-are/executive-council/ Final URL: https://www.jpl.nasa.gov/who-we-are/executive-council/ Markdown Content: [](https://www.jpl.nasa.gov/who-we-are/executive-council/) Skip to main content [JPL](https://www.jpl.nasa.gov/) [Careers](https://www.jpl.jobs/) [Education](https://www.jpl.nasa.gov/edu/) [Science & Technology](https://www.jpl.nasa.gov/science-and-technology/) [](https://www.nasa.gov/ \"NASA\") [](https://www.jpl.nasa.gov/ \"JPL Home\") ![Image 1: JPL Logo](https://www.jpl.nasa.gov/_nuxt/logo-tribrand-color.CrK_FdfP.svg) About JPL Missions News Galleries Events Visit Topics [](https://www.nasa.gov/ \"NASA\") [](https://www.jpl.nasa.gov/ \"JPL Home\") ![Image 2: JPL Logo](https://www.jpl.nasa.gov/_nuxt/logo-tribrand-color.CrK_FdfP.svg) [Who We Are](https://www.jpl.nasa.gov/who-we-are/) [Executive Council](https://www.jpl.nasa.",
-      "keywords": [
-        "jpl",
-        "https",
-        "nasa",
-        "gov",
-        "www",
-        "who-we-are",
-        "executive-council",
-        "director",
-        "image",
-        "2e16d0ba",
-        "cloudfront",
-        "d2pn8kiwq2w21t",
-        "fill-640x360-c100",
-        "images"
-      ],
-      "hash": "c85b8bb9db6a6f69053e950503be53dfdb1e374e7561f7adf94ce650ef643156",
-      "learned_at": "2026-11-04T16:09:09+00:00"
-    },
-    {
-      "url": "https://jpl.nasa.gov/who-we-are/annual-reports/",
-      "title": "JPL Annual Reports",
-      "summary": "Title: JPL Annual Reports URL Source: https://jpl.nasa.gov/who-we-are/annual-reports/ Final URL: https://www.jpl.nasa.gov/who-we-are/annual-reports/ Markdown Content: [](https://www.jpl.nasa.gov/who-we-are/annual-reports/) Skip to main content [JPL](https://www.jpl.nasa.gov/) [Careers](https://www.jpl.jobs/) [Education](https://www.jpl.nasa.gov/edu/) [Science & Technology](https://www.jpl.nasa.gov/science-and-technology/) [](https://www.nasa.gov/ \"NASA\") [](https://www.jpl.nasa.gov/ \"JPL Home\") ![Image 1: JPL Logo](https://www.jpl.nasa.gov/_nuxt/logo-tribrand-color.CrK_FdfP.svg) About JPL Missions News Galleries Events Visit Topics [](https://www.nasa.gov/ \"NASA\") [](https://www.jpl.nasa.gov/ \"JPL Home\") ![Image 2: JPL Logo](https://www.jpl.nasa.gov/_nuxt/logo-tribrand-color.CrK_FdfP.svg) [Who We Are](https://www.jpl.nasa.gov/who-we-are/) [Executive Council](https://www.jpl.nasa.gov/who-",
-      "keywords": [
-        "jpl",
-        "https",
-        "nasa",
-        "gov",
-        "www",
-        "cloudfront",
-        "d2pn8kiwq2w21t",
-        "documents",
-        "net",
-        "pdf",
-        "who-we-are",
-        "report",
-        "sustainability",
-        "annual"
-      ],
-      "hash": "84bbd9363fa4762d4f77fa6c96a912798af96485a3f4489ceec4c29d77559a92",
-      "learned_at": "2026-11-04T16:09:12+00:00"
-    },
     {
       "url": "http://svs.gsfc.nasa.gov/vis/a000000/a004700/a004759/daily_clim_black_comp.0000_searchweb.png",
       "title": "daily_clim_black_comp.0000_searchweb.png",
@@ -28282,6 +28141,190 @@
       ],
       "hash": "0725e58896736f600000175097e137d101e7410650a597de049a65b359db7837",
       "learned_at": "2026-11-28T13:44:12+00:00"
+    },
+    {
+      "url": "https://www.jpl.nasa.gov/edu/news/2018/11/15/nasas-cyber-monday-mars-landing-to-deliver-science-firsts/",
+      "title": "NASA’s ‘Cyber Monday’ Mars Landing to Deliver Science Firsts – Teachable Moment | NASA JPL Education",
+      "summary": "Title: NASA’s ‘Cyber Monday’ Mars Landing to Deliver Science Firsts – Teachable Moment | NASA JPL Education URL Source: https://www.jpl.nasa.gov/edu/news/2018/11/15/nasas-cyber-monday-mars-landing-to-deliver-science-firsts/ Final URL: https://www.jpl.nasa.gov/edu/resources/teachable-moment/nasas-cyber-monday-mars-landing-to-deliver-science-firsts/ Markdown Content: Teachable Moment . .7 min read Jet Propulsion Laboratory https://www.jpl.nasa.gov/ Last Updated: Oct. 10, 2024 UPDATE: Nov. 27, 2018–The InSight spacecraft successfully touched down on Marsjust before noon on Nov. 26, 2018, marking the eighth time NASA has succeeded in landing a spacecraft on the Red Planet. This story has been updated to reflect the current mission status. For more mission updates, follow along on theInSight Mission Blog,JPL News, as well as Facebook and Twitter (@NASAInSight,@NASAJPLand@NASA). * * * ## In th",
+      "keywords": [
+        "nasa",
+        "insight",
+        "mission",
+        "down",
+        "jpl",
+        "surface",
+        "2018",
+        "https",
+        "landing",
+        "nov",
+        "planet",
+        "red",
+        "spacecraft",
+        "www"
+      ],
+      "hash": "5e0866f42b1071c153cd791dd55b5487c87e306ea9626b4c27f775ce19a837e7",
+      "learned_at": "2026-11-28T21:25:06+00:00"
+    },
+    {
+      "url": "https://www.jpl.nasa.gov/edu/learn/video/mars-in-a-minute-how-do-you-choose-a-landing-site/",
+      "title": "K-12 Educator Resources | Learning About Space | NASA JPL Education",
+      "summary": "Title: K-12 Educator Resources | Learning About Space | NASA JPL Education URL Source: https://www.jpl.nasa.gov/edu/learn/video/mars-in-a-minute-how-do-you-choose-a-landing-site/ Final URL: https://www.jpl.nasa.gov/edu/resources/?content_types=edu_resources.EDUVideoDetailPage Markdown Content: ## Search K-12 Educator Resources Sort by Showing 1–15 of 32 results Subjects Science (32) Technology (4) Grades K (31) 1 (31) 2 (31) 3 (31) 4 (31) 5 (31) 6 (31) 7 (32) 8 (32) 9 (32) 10 (32) 11 (32) 12 (32) Resource Type Lesson Plans (200) Teachable Moments (59) Student Projects (52) Videos (32) Galleries (11) Collections (3) Images (1) Special Features No matching filters 1. [![Image 1](https://d2pn8kiwq2w21t.cloudfront.net/images/rtgs_video_ZN9CHVB.4808377b.fill-400x400-c50.png) Video . ## Where Do Spacecraft Get Their Power? This whiteboard video describes how \"radioisotope power\" allows many sp",
+      "keywords": [
+        "video",
+        "https",
+        "mars",
+        "nasa",
+        "jpl",
+        "resources",
+        "edu",
+        "gov",
+        "images",
+        "www",
+        "cloudfront",
+        "d2pn8kiwq2w21t",
+        "fill-400x400-c50",
+        "grades"
+      ],
+      "hash": "b518690c555be80599ee9b985a1c2c9e74406ac2806d99b15cb1e2ab0be086dd",
+      "learned_at": "2026-11-28T21:25:09+00:00"
+    },
+    {
+      "url": "https://mars.nasa.gov/mars2020/mission/technology/entry-descent-landing/",
+      "title": "Perseverance Science Instruments - NASA Science",
+      "summary": "Title: Perseverance Science Instruments - NASA Science URL Source: https://mars.nasa.gov/mars2020/mission/technology/entry-descent-landing/ Final URL: https://science.nasa.gov/mission/mars-2020-perseverance/science-instruments/ Published Time: 2024-04-16T13:32:57-04:00 Markdown Content: [![Image 1: NASA Logo](https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * Explore Search [![Image 2: NASA Logo](https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * News & Events ### [News & Events](https://www.nasa.gov/news/) * [Recently Published](https://www.nasa.gov/news/recently-published/) * [Video Series on NASA+](https://www.nasa.gov/plus/) * [Podcasts & Audio](https://www.nasa.gov/podcasts-and-audio/) * [Blogs](https://www.nasa.gov/nasa-blogs/) * [Newsletters](https://www.nasa.g",
+      "keywords": [
+        "nasa",
+        "https",
+        "gov",
+        "science",
+        "www",
+        "search",
+        "news",
+        "images",
+        "multimedia",
+        "image",
+        "plus",
+        "podcasts",
+        "aeronautics",
+        "apps"
+      ],
+      "hash": "7a0c5f2603aae58a7bac99bbffc4f1cbd9ec05a242f0c1767c263418eb800652",
+      "learned_at": "2026-11-28T21:25:12+00:00"
+    },
+    {
+      "url": "https://mars.nasa.gov/insight/",
+      "title": "InSight Lander - NASA Science",
+      "summary": "Title: InSight Lander - NASA Science URL Source: https://mars.nasa.gov/insight/ Final URL: https://science.nasa.gov/mission/insight/ Published Time: 2017-12-04T23:41:36-05:00 Markdown Content: [![Image 2: NASA Logo](https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * Explore Search [![Image 3: NASA Logo](https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * News & Events ### [News & Events](https://www.nasa.gov/news/) * [Recently Published](https://www.nasa.gov/news/recently-published/) * [Video Series on NASA+](https://www.nasa.gov/plus/) * [Podcasts & Audio](https://www.nasa.gov/podcasts-and-audio/) * [Blogs](https://www.nasa.gov/nasa-blogs/) * [Newsletters](https://www.nasa.gov/newsletters/) * [Social Media](https://www.nasa.gov/socialmedia/) * [Media Resources](https:",
+      "keywords": [
+        "nasa",
+        "gov",
+        "https",
+        "science",
+        "www",
+        "search",
+        "news",
+        "images",
+        "multimedia",
+        "image",
+        "insight",
+        "plus",
+        "podcasts",
+        "resources"
+      ],
+      "hash": "d3c2068abc25a081c5299d19fd64ea662bbf0a5dbdf95986970327f82c8faf15",
+      "learned_at": "2026-11-28T21:25:27+00:00"
+    },
+    {
+      "url": "https://rbi.org.in/images/print-icon.png",
+      "title": "print-icon.png",
+      "summary": "Title: print-icon.png URL Source: https://rbi.org.in/images/print-icon.png Published Time: Sat, 09 May 2026 09:54:47 GMT Markdown Content: A 20x20 small image, likely a logo, icon or avatar",
+      "keywords": [
+        "png",
+        "print-icon",
+        "2026",
+        "20x20",
+        "avatar",
+        "content",
+        "gmt",
+        "https",
+        "icon",
+        "image",
+        "images",
+        "likely",
+        "logo",
+        "markdown"
+      ],
+      "hash": "9c13753ab014b3438a6633228b90cb9f3f0fccfd9394c347ae2680333f59af55",
+      "learned_at": "2026-11-28T21:25:29+00:00"
+    },
+    {
+      "url": "https://cos.rbi.org.in/images/ShriSanjayMalhotra.png",
+      "title": "ShriSanjayMalhotra.png",
+      "summary": "Title: ShriSanjayMalhotra.png URL Source: https://cos.rbi.org.in/images/ShriSanjayMalhotra.png Published Time: Mon, 13 Jan 2025 14:17:36 GMT Markdown Content: A serious man smiles when everyone looks in bok",
+      "keywords": [
+        "png",
+        "shrisanjaymalhotra",
+        "2025",
+        "bok",
+        "content",
+        "cos",
+        "everyone",
+        "gmt",
+        "https",
+        "images",
+        "jan",
+        "looks",
+        "man",
+        "markdown"
+      ],
+      "hash": "33977e2bee61532e90353f377628e13031f30128f0513eb1578d4fb074f19502",
+      "learned_at": "2026-11-28T21:25:35+00:00"
+    },
+    {
+      "url": "https://rbi.org.in/images/dark-theme.gif",
+      "title": "dark-theme.gif",
+      "summary": "Title: dark-theme.gif URL Source: https://rbi.org.in/images/dark-theme.gif Published Time: Fri, 17 Aug 2018 09:38:33 GMT Markdown Content: A 20x20 small image, likely a logo, icon or avatar",
+      "keywords": [
+        "dark-theme",
+        "gif",
+        "2018",
+        "20x20",
+        "aug",
+        "avatar",
+        "content",
+        "fri",
+        "gmt",
+        "https",
+        "icon",
+        "image",
+        "images",
+        "likely"
+      ],
+      "hash": "16aa2f920c54c535d5dbe7b5d9861912e1a99b1f77e3d85ec43c8f1efb715e78",
+      "learned_at": "2026-11-28T21:25:35+00:00"
+    },
+    {
+      "url": "https://cos.rbi.org.in/Contact.aspx",
+      "title": "College of Supervisors",
+      "summary": "Title: College of Supervisors URL Source: https://cos.rbi.org.in/Contact.aspx Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page. Markdown Content: ### Our Address College of Supervisors - Reserve Bank of India, C-7, First and Second Floor, Bandra Kurla Complex, Bandra East, Mumbai – 400051 ### Email Us cos@rbi.org.in ### Call Us +9122- 2657- 0112 *I give consent to the Reserve Bank of India to store the personal information (Name and Email ID) provided with my query for a period of three months. ![Image 1: captcha](https://cos.rbi.org.in/JpegImage.aspx)",
+      "keywords": [
+        "cos",
+        "org",
+        "rbi",
+        "aspx",
+        "bandra",
+        "bank",
+        "captcha",
+        "college",
+        "email",
+        "https",
+        "india",
+        "page",
+        "reserve",
+        "supervisors"
+      ],
+      "hash": "eb05a572afe72e9dcb1f9e55743cf6a181e21cfed362118babfee6da3ed8f428",
+      "learned_at": "2026-11-28T21:25:43+00:00"
     }
   ],
   "failures": [
@@ -28467,6 +28510,21 @@
     }
   ],
   "events": [
+    {
+      "at": "2026-11-28T21:25:43+00:00",
+      "kind": "core_unchanged",
+      "message": "No candidate beat the current core",
+      "score": 0.944444,
+      "hosts": 24,
+      "candidate_errors": []
+    },
+    {
+      "at": "2026-11-28T21:25:43+00:00",
+      "kind": "crawl",
+      "message": "Crawl cycle learned 8 new pages",
+      "attempted": 18,
+      "frontier": 2497
+    },
     {
       "at": "2026-11-28T13:44:12+00:00",
       "kind": "core_promoted",
@@ -29388,29 +29446,14 @@
       "message": "Crawl cycle learned 6 new pages",
       "attempted": 24,
       "frontier": 2498
-    },
-    {
-      "at": "2026-11-13T05:04:05+00:00",
-      "kind": "core_unchanged",
-      "message": "No candidate beat the current core",
-      "score": 0.944444,
-      "hosts": 24,
-      "candidate_errors": []
-    },
-    {
-      "at": "2026-11-13T05:04:05+00:00",
-      "kind": "crawl",
-      "message": "Crawl cycle learned 4 new pages",
-      "attempted": 24,
-      "frontier": 2492
     }
   ],
   "metrics": {
-    "successful_fetches": 1903,
+    "successful_fetches": 1911,
     "failed_fetches": 36,
     "duplicate_pages": 2,
     "candidate_promotions": 85,
-    "candidate_rejections": 208
+    "candidate_rejections": 209
   },
   "core_genome": {
     "query_weight": 3.0,
