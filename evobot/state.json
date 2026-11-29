@@ -1,12 +1,25 @@
 {
   "schema": 2,
-  "generation": 297,
-  "core_version": 86,
-  "runs": 296,
-  "pages_learned": 1917,
-  "last_run": "2026-11-29T02:29:21+00:00",
+  "generation": 298,
+  "core_version": 87,
+  "runs": 297,
+  "pages_learned": 1925,
+  "last_run": "2026-11-29T10:54:48+00:00",
   "last_model_mutation": "2026-09-26T11:52:50+00:00",
   "frontier": [
+    "https://ssd-api.jpl.nasa.gov/jd_cal.api?jd=2451544&format=d.5%60",
+    "https://ssd-api.jpl.nasa.gov/jd_cal.api?jd=2451544&format=s%60",
+    "https://ssd-api.jpl.nasa.gov/jd_cal.api?cd=2000-01-01_12%3A00%60",
+    "https://ssd-api.jpl.nasa.gov/jd_cal.api?cd=2000-01-01+12%3A00%60",
+    "https://ssd-api.jpl.nasa.gov/doc/sbdb_filter.html",
+    "https://ssd-api.jpl.nasa.gov/doc/sbdb_filter.html",
+    "https://ssd-api.jpl.nasa.gov/sb_ident.api`",
+    "https://plus.nasa.gov/video/stemonstrations-spacewalk-part-2-spacesuits/",
+    "https://nssdc.gsfc.nasa.gov/planetary/factsheet/plutofact.html",
+    "https://nssdc.gsfc.nasa.gov/planetary/factsheet/planetfact_notes.html",
+    "https://nssdc.gsfc.nasa.gov/planetary/factsheet/planetfact_notes.html",
+    "https://science.nasa.gov/people/kayla-rillo-armstrong/",
+    "https://nssdc.gsfc.nasa.gov/planetary/galileo.html",
     "https://d2pn8kiwq2w21t.cloudfront.net/images/Keyur-full.original.2e16d0ba.fill-640x360-c100.jpg",
     "https://d2pn8kiwq2w21t.cloudfront.net/images/Clipper_7.original.height-1024.jpg",
     "https://d2pn8kiwq2w21t.cloudfront.net/images/Richard_Cook_Photo_1-thumbnai.2e16d0ba.fill-640x360-c100_9Hyfeao.jpg",
@@ -283,31 +296,6 @@
     "http://authorservices.springernature.cn/",
     "http://aa.usno.navy.mil/faq/docs/moon_phases.php",
     "http://iaaras.ru/en/dept/ephemeris/observations/",
-    "https://www.jpl.nasa.gov/edu/learn/toolkit/",
-    "https://nssdc.gsfc.nasa.gov/planetary/banner/neptune.gif",
-    "https://nssdc.gsfc.nasa.gov/planetary/factsheet/plutofact.html",
-    "https://nssdc.gsfc.nasa.gov/planetary/factsheet/planetfact_notes.html",
-    "https://nssdc.gsfc.nasa.gov/planetary/factsheet/planetfact_notes.html",
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/about-us/people/2026/Kayla_Rillo_Armstrong_resized.jpg?fit=clip&crop=faces%2Cfocalpoint&w=300&h=375",
-    "https://science.nasa.gov/people/kayla-rillo-armstrong/",
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/planetary-science-division/2026/Tahu%20portrait.jpg?fit=clip&crop=faces%2Cfocalpoint&w=300&h=300",
-    "https://science.nasa.gov/people/george-tahu/",
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/mars/internal_resources/tiffany_morgan.webp?fit=clip&crop=faces%2Cfocalpoint&w=300",
-    "https://science.nasa.gov/people/tiffany-m-morgan/",
-    "https://nssdc.gsfc.nasa.gov/planetary/banner/venus.gif",
-    "https://nssdc.gsfc.nasa.gov/planetary/banner/jupiter.gif",
-    "https://nssdc.gsfc.nasa.gov/planetary/galileo.html",
-    "https://ssd-api.jpl.nasa.gov/jd_cal.api`",
-    "https://ssd-api.jpl.nasa.gov/jd_cal.api?jd=2451544%60",
-    "https://ssd-api.jpl.nasa.gov/jd_cal.api?jd=2451544&format=d.5%60",
-    "https://ssd-api.jpl.nasa.gov/jd_cal.api?jd=2451544&format=s%60",
-    "https://ssd-api.jpl.nasa.gov/jd_cal.api?cd=2000-01-01_12%3A00%60",
-    "https://ssd-api.jpl.nasa.gov/jd_cal.api?cd=2000-01-01+12%3A00%60",
-    "https://ssd-api.jpl.nasa.gov/doc/sbdb_filter.html",
-    "https://ssd-api.jpl.nasa.gov/doc/sbdb_filter.html",
-    "https://ssd-api.jpl.nasa.gov/sb_ident.api`",
-    "https://plus.nasa.gov/video/stemonstrations-spacewalk-part-2-spacesuits/",
-    "https://plus.nasa.gov/video/stemonstrations-spacewalk-part-2-spacesuits/",
     "https://plus.nasa.gov/video/stemonstrations-moment-of-inertia/",
     "https://plus.nasa.gov/video/stemonstrations-moment-of-inertia/",
     "https://ssd-api.jpl.nasa.gov/mdesign.api`",
@@ -2494,7 +2482,9 @@
     "https://cos.rbi.org.in/Notifications.aspx",
     "https://cos.rbi.org.in/programs.aspx",
     "https://cos.rbi.org.in/PhotoGallery.aspx",
-    "https://cos.rbi.org.in/GlobalConference.aspx"
+    "https://cos.rbi.org.in/GlobalConference.aspx",
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/mars/internal_resources/tiffany_morgan.webp?fit=clip&crop=faces%2Cfocalpoint&w=300",
+    "https://nssdc.gsfc.nasa.gov/planetary/banner/jupiter.gif"
   ],
   "visited": {
     "https://www.isro.gov.in/": {
@@ -14587,193 +14577,54 @@
     "https://d2pn8kiwq2w21t.cloudfront.net/images/IMG_2170.2e16d0ba.fill-640x360-c100.jpg": {
       "at": "2026-11-29T02:29:46+00:00",
       "status": "robots_disallow"
+    },
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/about-us/people/2026/Kayla_Rillo_Armstrong_resized.jpg?fit=clip&crop=faces%2Cfocalpoint&w=300&h=375": {
+      "at": "2026-11-29T10:54:51+00:00",
+      "status": "ok",
+      "hash": "96f272db6ed7f8181860dec9d874efe47ff1d01f842183f66fe521792a5f9178"
+    },
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/planetary-science-division/2026/Tahu%20portrait.jpg?fit=clip&crop=faces%2Cfocalpoint&w=300&h=300": {
+      "at": "2026-11-29T10:54:53+00:00",
+      "status": "ok",
+      "hash": "ddf929e45dcadc8ca7b8813a968ab46f9a0c68cdc7235607bf850d39fad77889"
+    },
+    "https://www.jpl.nasa.gov/edu/learn/toolkit/": {
+      "at": "2026-11-29T10:54:56+00:00",
+      "status": "ok",
+      "hash": "43daf2e5a9cecea1cb23ce5e00707de04466e2a9095e05b05e5867cf234df2c2"
+    },
+    "https://nssdc.gsfc.nasa.gov/planetary/banner/neptune.gif": {
+      "at": "2026-11-29T10:54:59+00:00",
+      "status": "ok",
+      "hash": "df21fbb74690809f82c7b8fe30e9680080c6b5264be7248675d3dd9bbdef4f9c"
+    },
+    "https://science.nasa.gov/people/george-tahu/": {
+      "at": "2026-11-29T10:55:03+00:00",
+      "status": "ok",
+      "hash": "7d4d67c4452c6a360b1afef0597e5a217a45ca296d19c7d0c3a1bf6a3a74f9ed"
+    },
+    "https://science.nasa.gov/people/tiffany-m-morgan/": {
+      "at": "2026-11-29T10:55:06+00:00",
+      "status": "ok",
+      "hash": "10d07780ccd3c79fb59ca6163838eccf1a561db118ce23545efb9030828fbb80"
+    },
+    "https://nssdc.gsfc.nasa.gov/planetary/banner/venus.gif": {
+      "at": "2026-11-29T10:55:08+00:00",
+      "status": "ok",
+      "hash": "00cbc66f61998801ca039413e0c7490c7ae2fd24a834fd919bde5f2254e3dbe7"
+    },
+    "https://ssd-api.jpl.nasa.gov/jd_cal.api`": {
+      "at": "2026-11-29T10:55:09+00:00",
+      "status": "error",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    "https://ssd-api.jpl.nasa.gov/jd_cal.api?jd=2451544%60": {
+      "at": "2026-11-29T10:55:10+00:00",
+      "status": "ok",
+      "hash": "13aad17ebd422db56bda2d8ddec13638b3af08eb130f72035180eec33db4e656"
     }
   },
   "memory": [
-    {
-      "url": "https://science.nasa.gov/mission/escapade/](http://svs.gsfc.nasa.gov/vis/a010000/a014600/a014666/01NG_RL_HighOrbit_1080.00001_searchweb.png)](http://svs.gsfc.nasa.gov/gallery/escapade/",
-      "title": "Page not found - NASA Science",
-      "summary": "Title: Page not found - NASA Science URL Source: https://science.nasa.gov/mission/escapade/](http:/svs.gsfc.nasa.gov/vis/a010000/a014600/a014666/01NG_RL_HighOrbit_1080.00001_searchweb.png)](http:/svs.gsfc.nasa.gov/gallery/escapade/ Warning: Target URL returned error 404: Not Found Markdown Content: [![Image 1: NASA Logo](https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * Explore Search [![Image 2: NASA Logo](https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * News & Events ### [News & Events](https://www.nasa.gov/news/) * [Recently Published](https://www.nasa.gov/news/recently-published/) * [Video Series on NASA+](https://www.nasa.gov/plus/) * [Podcasts & Audio](https://www.nasa.gov/podcasts-and-audio/) * [Blogs](https://www.nasa.gov/nasa-blogs/) * [Newsletters](https:",
-      "keywords": [
-        "nasa",
-        "gov",
-        "https",
-        "science",
-        "www",
-        "search",
-        "news",
-        "images",
-        "multimedia",
-        "image",
-        "plus",
-        "png",
-        "podcasts",
-        "aeronautics"
-      ],
-      "hash": "a3200ff994e9c41a9ada444d6b64846e0ab653f5c3104686ff0d082d21d81dac",
-      "learned_at": "2026-11-04T21:53:45+00:00"
-    },
-    {
-      "url": "https://jpl.nasa.gov/apps/",
-      "title": "JPL Apps",
-      "summary": "Title: JPL Apps URL Source: https://jpl.nasa.gov/apps/ Final URL: https://www.jpl.nasa.gov/apps/ Markdown Content: ## Mobile Apps ### Space Images [![Image 1](https://d2pn8kiwq2w21t.cloudfront.net/images/si-app-mockup-rounded-17-adj.width-1024.jpg)](https://d2pn8kiwq2w21t.cloudfront.net/original_images/si-app-mockup-rounded-17-adj.jpg) Discover, share and explore stunning images and videos of space from NASA's Jet Propulsion Laboratory -- now available for iPhone, iPod Touch, iPad and Android devices. * [Download for iPhone](https://apps.apple.com/us/app/space-images/id347075764?platform=iphone) * [Download for iPad](https://apps.apple.com/us/app/space-images/id347075764) ### Satellite Insight [![Image 2: Satellite Insight](https://d2pn8kiwq2w21t.cloudfront.net/images/insight.width-1024.jpg)](https://d2pn8kiwq2w21t.cloudfront.net/original_images/insight.jpg) This game, based on NASA's GO",
-      "keywords": [
-        "https",
-        "apps",
-        "cloudfront",
-        "d2pn8kiwq2w21t",
-        "jpg",
-        "nasa",
-        "net",
-        "images",
-        "app",
-        "com",
-        "devices",
-        "download",
-        "earth",
-        "jpl"
-      ],
-      "hash": "d79b3141ce2e9e6f184f516b533a495deed4396cb4a88d6920b57afd64e5198f",
-      "learned_at": "2026-11-04T21:53:48+00:00"
-    },
-    {
-      "url": "https://jpl.nasa.gov/galleries/visions-of-the-future/",
-      "title": "NASA JPL Visions of the Future – Space Posters",
-      "summary": "Title: NASA JPL Visions of the Future – Space Posters URL Source: https://jpl.nasa.gov/galleries/visions-of-the-future/ Final URL: https://www.jpl.nasa.gov/galleries/visions-of-the-future/ Markdown Content: [](https://www.jpl.nasa.gov/galleries/visions-of-the-future/) Skip to main content [JPL](https://www.jpl.nasa.gov/) [Careers](https://www.jpl.jobs/) [Education](https://www.jpl.nasa.gov/edu/) [Science & Technology](https://www.jpl.nasa.gov/science-and-technology/) [](https://www.nasa.gov/ \"NASA\") [](https://www.jpl.nasa.gov/ \"JPL Home\") ![Image 1: JPL Logo](https://www.jpl.nasa.gov/_nuxt/logo-tribrand-color.CrK_FdfP.svg) About JPL Missions News Galleries Events Visit Topics [](https://www.nasa.gov/ \"NASA\") [](https://www.jpl.nasa.gov/ \"JPL Home\") ![Image 2: JPL Logo](https://www.jpl.nasa.gov/_nuxt/logo-tribrand-color.CrK_FdfP.svg) [](https://www.facebook.com/dialog/feed?app_id=3614128",
-      "keywords": [
-        "jpl",
-        "https",
-        "nasa",
-        "gov",
-        "www",
-        "visions",
-        "20future",
-        "20of",
-        "20the",
-        "2fgalleries",
-        "2fvisions-of-the-future",
-        "2fwww",
-        "com",
-        "url"
-      ],
-      "hash": "6d25494cde714d2429cdf1618bb4ec873fac91f79d76e0b36235558c380567f4",
-      "learned_at": "2026-11-04T21:53:51+00:00"
-    },
-    {
-      "url": "https://www.nasa.gov/wp-content/uploads/2025/09/screenshot-2025-09-15-at-3-52-54%E2%80%AFpm.png?w=1024",
-      "title": "screenshot-2025-09-15-at-3-52-54%E2%80%AFpm.png",
-      "summary": "Title: screenshot-2025-09-15-at-3-52-54%E2%80%AFpm.png URL Source: https://www.nasa.gov/wp-content/uploads/2025/09/screenshot-2025-09-15-at-3-52-54%E2%80%AFpm.png?w=1024 Published Time: Wed, 04 Nov 2026 21:53:54 GMT Markdown Content: A red emanating spiral galaxy in the night sky",
-      "keywords": [
-        "afpm",
-        "png",
-        "screenshot-2025-09-15-at-3-52-54",
-        "1024",
-        "2025",
-        "2026",
-        "content",
-        "emanating",
-        "galaxy",
-        "gmt",
-        "gov",
-        "https",
-        "markdown",
-        "nasa"
-      ],
-      "hash": "dfe9768f57184e012ff28d6429b679221e082ff1af3632a435379b5fce0fc659",
-      "learned_at": "2026-11-04T21:53:56+00:00"
-    },
-    {
-      "url": "https://nasa.gov/hubble",
-      "title": "Hubble Space Telescope",
-      "summary": "Title: Hubble Space Telescope URL Source: https://nasa.gov/hubble Final URL: https://science.nasa.gov/mission/hubble/ Published Time: 2023-05-10T10:28:36-04:00 Markdown Content: [![Image 9: NASA Logo](https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * Explore Search [![Image 10: NASA Logo](https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * News & Events ### [News & Events](https://www.nasa.gov/news/) * [Recently Published](https://www.nasa.gov/news/recently-published/) * [Video Series on NASA+](https://www.nasa.gov/plus/) * [Podcasts & Audio](https://www.nasa.gov/podcasts-and-audio/) * [Blogs](https://www.nasa.gov/nasa-blogs/) * [Newsletters](https://www.nasa.gov/newsletters/) * [Social Media](https://www.nasa.gov/socialmedia/) * [Media Resources](https://www.nasa.gov",
-      "keywords": [
-        "nasa",
-        "https",
-        "gov",
-        "science",
-        "www",
-        "search",
-        "news",
-        "images",
-        "multimedia",
-        "hubble",
-        "image",
-        "plus",
-        "podcasts",
-        "resources"
-      ],
-      "hash": "7bfec46f21f87d4b6832086c079e4a5655ed61a5ee5dfba453994febf4d2c069",
-      "learned_at": "2026-11-04T21:53:59+00:00"
-    },
-    {
-      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a003000/a003032/frames/1024x512/",
-      "title": "ID 3032: Index of Frames Files",
-      "summary": "Title: ID 3032: Index of Frames Files URL Source: https://svs.gsfc.nasa.gov/vis/a000000/a003000/a003032/frames/1024x512/ Markdown Content: ### frames/1024x512 #### If you are unsure how to easily download all of the frames listed here, please [view our help page](https://svs.gsfc.nasa.gov/help/#downloading-our-frames). * * * **File size****MIME type and Resolution****Filename** 1 MB PNG Image: 1024x512[background-pacific-bluemarble.png](https://svs.gsfc.nasa.gov/vis/a000000/a003000/a003032/frames/1024x512/background-pacific-bluemarble.png) 955 KB PNG Image: 1024x512[cld_f.0001.png](https://svs.gsfc.nasa.gov/vis/a000000/a003000/a003032/frames/1024x512/cld_f.0001.png) 977 KB PNG Image: 1024x512[cld_f.0002.png](https://svs.gsfc.nasa.gov/vis/a000000/a003000/a003032/frames/1024x512/cld_f.0002.png) 996 KB PNG Image: 1024x512[cld_f.0003.png](https://svs.gsfc.nasa.gov/vis/a000000/a003000/a003032",
-      "keywords": [
-        "png",
-        "1024x512",
-        "cld_f",
-        "frames",
-        "gov",
-        "gsfc",
-        "https",
-        "nasa",
-        "svs",
-        "a000000",
-        "a003000",
-        "a003032",
-        "vis",
-        "image"
-      ],
-      "hash": "746f2386eea45cc6a2bb7c23c3c00faf4959fa2f0a6c2a7d635db8c6d83a1ada",
-      "learned_at": "2026-11-04T21:54:02+00:00"
-    },
-    {
-      "url": "https://svs.gsfc.nasa.gov/search?search=Apollo",
-      "title": "SVS Search",
-      "summary": "Title: SVS Search URL Source: https://svs.gsfc.nasa.gov/search?search=Apollo Final URL: https://svs.gsfc.nasa.gov/search/?search=Apollo Markdown Content: [![Image 9: NASA Home Page](https://svs.gsfc.nasa.gov/static/svs/images/nasa-meatball.svg)](https://www.nasa.gov/)[Scientific Visualization Studio](https://svs.gsfc.nasa.gov/) * [Galleries](https://svs.gsfc.nasa.gov/gallery/the-galleries/) * [Help](https://svs.gsfc.nasa.gov/help/) Search # Search ## Search Box Search Sort by: * [](https://svs.gsfc.nasa.gov/api/search/?search=Apollo \"View the current search in our API\") * [](https://twitter.com/intent/tweet \"Share this page on Twitter\") * [](https://www.facebook.com/share.php?u=http%3A//svs.gsfc.nasa.gov/search/%3Fsearch%3DApollo \"Share this page on Facebook\") * [(RSS)](https://svs.gsfc.nasa.gov/api/search/rss?search=Apollo \"View the current search as an RSS feed\")[(Atom)](https://svs.gs",
-      "keywords": [
-        "search",
-        "nasa",
-        "https",
-        "svs",
-        "gov",
-        "gsfc",
-        "apollo",
-        "lunar",
-        "lro",
-        "api",
-        "missions",
-        "past",
-        "atom",
-        "current"
-      ],
-      "hash": "7687dd7f2188d4b3638751bb5eb0708786e54fd6076e1758a49fa98bbf84333a",
-      "learned_at": "2026-11-05T01:59:21+00:00"
-    },
-    {
-      "url": "https://svs.gsfc.nasa.gov/api/search/?search=Apollo",
-      "title": "URL Source: https://svs.gsfc.nasa.gov/api/search/?search=Apollo",
-      "summary": "Title: URL Source: https://svs.gsfc.nasa.gov/api/search/?search=Apollo Markdown Content: { \"count\": 199, \"next\": \"http://svs.gsfc.nasa.gov/api/search/?limit=100&offset=100&search=Apollo\", \"previous\": null, \"results\": [ { \"id\": 14983, \"url\": \"http://svs.gsfc.nasa.gov/14983/\", \"result_type\": \"Produced Video\", \"release_date\": \"2026-05-08T10:18:00-04:00\", \"title\": \"“Cosmic Echoes” Audio Activation\", \"description\": \"The experience guides listeners through a narrative journey across space exploration and science.\", \"hits\": 307 }, { \"id\": 5633, \"url\": \"http://svs.gsfc.nasa.gov/5633/\", \"result_type\": \"Visualization\", \"release_date\": \"2026-04-06T10:30:00-04:00\", \"title\": \"Simulating the Artemis II Lunar Flyby on April 6, 2026\", \"description\": \"This visualization simulates what the crew of Artemis II will see out the window on the day of their closest approach to the Moon on April 6, 2026. It cove",
-      "keywords": [
-        "nasa",
-        "gov",
-        "gsfc",
-        "svs",
-        "http",
-        "url",
-        "artemis",
-        "png",
-        "result_type",
-        "title",
-        "00-04",
-        "description",
-        "hits",
-        "moon"
-      ],
-      "hash": "9bb2ac5967bbdeee914722950be500c0d92494279d44adfa6fdc1003fb780b14",
-      "learned_at": "2026-11-05T01:59:22+00:00"
-    },
     {
       "url": "https://info.arxiv.org/governance/board_of_directors.html",
       "title": "arXiv info",
@@ -28382,6 +28233,190 @@
       ],
       "hash": "5cfec6174d664f1d52573db88aa6042d35b118cd5fc7e7ffcbd16805fcff9431",
       "learned_at": "2026-11-29T02:29:45+00:00"
+    },
+    {
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/about-us/people/2026/Kayla_Rillo_Armstrong_resized.jpg?fit=clip&crop=faces%2Cfocalpoint&w=300&h=375",
+      "title": "Kayla_Rillo_Armstrong_resized.jpg",
+      "summary": "Title: Kayla_Rillo_Armstrong_resized.jpg URL Source: https://assets.science.nasa.gov/dynamicimage/assets/science/cds/about-us/people/2026/Kayla_Rillo_Armstrong_resized.jpg?fit=clip&crop=faces,focalpoint&w=300&h=375 Markdown Content: A young woman wearing a white shirt and a black pinstripe blazer",
+      "keywords": [
+        "assets",
+        "jpg",
+        "kayla_rillo_armstrong_resized",
+        "science",
+        "2026",
+        "300",
+        "375",
+        "about-us",
+        "black",
+        "blazer",
+        "cds",
+        "clip",
+        "content",
+        "crop"
+      ],
+      "hash": "96f272db6ed7f8181860dec9d874efe47ff1d01f842183f66fe521792a5f9178",
+      "learned_at": "2026-11-29T10:54:51+00:00"
+    },
+    {
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/planetary-science-division/2026/Tahu%20portrait.jpg?fit=clip&crop=faces%2Cfocalpoint&w=300&h=300",
+      "title": "Tahu%20portrait.jpg",
+      "summary": "Title: Tahu%20portrait.jpg URL Source: https://assets.science.nasa.gov/dynamicimage/assets/science/psd/planetary-science-division/2026/Tahu%20portrait.jpg?fit=clip&crop=faces,focalpoint&w=300&h=300 Markdown Content: The image shows a professional portrait of a man with a clean-shaven face, wearing a suit with a triple-striped tie and a white shirt",
+      "keywords": [
+        "20portrait",
+        "300",
+        "assets",
+        "jpg",
+        "science",
+        "tahu",
+        "2026",
+        "clean-shaven",
+        "clip",
+        "content",
+        "crop",
+        "dynamicimage",
+        "face",
+        "faces"
+      ],
+      "hash": "ddf929e45dcadc8ca7b8813a968ab46f9a0c68cdc7235607bf850d39fad77889",
+      "learned_at": "2026-11-29T10:54:53+00:00"
+    },
+    {
+      "url": "https://www.jpl.nasa.gov/edu/learn/toolkit/",
+      "title": "K-12 Educator Resources | Learning About Space | NASA JPL Education",
+      "summary": "Title: K-12 Educator Resources | Learning About Space | NASA JPL Education URL Source: https://www.jpl.nasa.gov/edu/learn/toolkit/ Final URL: https://www.jpl.nasa.gov/edu/resources/ Markdown Content: ## Search K-12 Educator Resources Sort by Showing 1–15 of 358 results Subjects Science (288) Engineering (169) Math (160) Technology (121) English Language Arts (13) Arts (8) Grades K (129) 1 (135) 2 (156) 3 (184) 4 (227) 5 (248) 6 (282) 7 (278) 8 (278) 9 (234) 10 (231) 11 (234) 12 (233) Time Under 30 mins (72) 30 - 60 mins (107) 1-2 hrs (47) Over 2 hrs (16) Resource Type Lesson Plans (200) Teachable Moments (59) Student Projects (52) Videos (32) Galleries (11) Collections (3) Images (1) Special Features Disponible en Español (24) Educator Learning (23) Video Tutorial (15) Quick and Easy (12) Tips for Remote Instruction (6) Simple Supplies (5) Out-of-School Activity (4) Learning at Home (3) ",
+      "keywords": [
+        "https",
+        "nasa",
+        "image",
+        "engineering",
+        "jpl",
+        "resources",
+        "edu",
+        "gov",
+        "www",
+        "cloudfront",
+        "d2pn8kiwq2w21t",
+        "grades",
+        "images",
+        "net"
+      ],
+      "hash": "43daf2e5a9cecea1cb23ce5e00707de04466e2a9095e05b05e5867cf234df2c2",
+      "learned_at": "2026-11-29T10:54:56+00:00"
+    },
+    {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/banner/neptune.gif",
+      "title": "neptune.gif",
+      "summary": "Title: neptune.gif URL Source: https://nssdc.gsfc.nasa.gov/planetary/banner/neptune.gif Published Time: Tue, 22 Dec 2015 20:55:35 GMT Markdown Content: The image displays what appears to be a close-up of a planet, possibly Neptune or Uranus given its blue color",
+      "keywords": [
+        "neptune",
+        "gif",
+        "2015",
+        "appears",
+        "banner",
+        "blue",
+        "close-up",
+        "color",
+        "content",
+        "dec",
+        "displays",
+        "given",
+        "gmt",
+        "gov"
+      ],
+      "hash": "df21fbb74690809f82c7b8fe30e9680080c6b5264be7248675d3dd9bbdef4f9c",
+      "learned_at": "2026-11-29T10:54:59+00:00"
+    },
+    {
+      "url": "https://science.nasa.gov/people/george-tahu/",
+      "title": "George Tahu - NASA Science",
+      "summary": "Title: George Tahu - NASA Science URL Source: https://science.nasa.gov/people/george-tahu/ Markdown Content: [![Image 1: NASA Logo](https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * Explore Search [![Image 2: NASA Logo](https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * News & Events ### [News & Events](https://www.nasa.gov/news/) * [Recently Published](https://www.nasa.gov/news/recently-published/) * [Video Series on NASA+](https://www.nasa.gov/plus/) * [Podcasts & Audio](https://www.nasa.gov/podcasts-and-audio/) * [Blogs](https://www.nasa.gov/nasa-blogs/) * [Newsletters](https://www.nasa.gov/newsletters/) * [Social Media](https://www.nasa.gov/socialmedia/) * [Media Resources](https://www.nasa.gov/news/nasa-media-contacts/) * Multimedia ### [Multimedia](https://www.",
+      "keywords": [
+        "nasa",
+        "gov",
+        "https",
+        "science",
+        "www",
+        "search",
+        "news",
+        "images",
+        "multimedia",
+        "image",
+        "plus",
+        "podcasts",
+        "resources",
+        "aeronautics"
+      ],
+      "hash": "7d4d67c4452c6a360b1afef0597e5a217a45ca296d19c7d0c3a1bf6a3a74f9ed",
+      "learned_at": "2026-11-29T10:55:03+00:00"
+    },
+    {
+      "url": "https://science.nasa.gov/people/tiffany-m-morgan/",
+      "title": "Tiffany M. Morgan - NASA Science",
+      "summary": "Title: Tiffany M. Morgan - NASA Science URL Source: https://science.nasa.gov/people/tiffany-m-morgan/ Markdown Content: [![Image 1: NASA Logo](https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * Explore Search [![Image 2: NASA Logo](https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * News & Events ### [News & Events](https://www.nasa.gov/news/) * [Recently Published](https://www.nasa.gov/news/recently-published/) * [Video Series on NASA+](https://www.nasa.gov/plus/) * [Podcasts & Audio](https://www.nasa.gov/podcasts-and-audio/) * [Blogs](https://www.nasa.gov/nasa-blogs/) * [Newsletters](https://www.nasa.gov/newsletters/) * [Social Media](https://www.nasa.gov/socialmedia/) * [Media Resources](https://www.nasa.gov/news/nasa-media-contacts/) * Multimedia ### [Multimedia](h",
+      "keywords": [
+        "nasa",
+        "https",
+        "gov",
+        "science",
+        "www",
+        "search",
+        "news",
+        "images",
+        "multimedia",
+        "image",
+        "plus",
+        "podcasts",
+        "resources",
+        "aeronautics"
+      ],
+      "hash": "10d07780ccd3c79fb59ca6163838eccf1a561db118ce23545efb9030828fbb80",
+      "learned_at": "2026-11-29T10:55:06+00:00"
+    },
+    {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/banner/venus.gif",
+      "title": "venus.gif",
+      "summary": "Title: venus.gif URL Source: https://nssdc.gsfc.nasa.gov/planetary/banner/venus.gif Published Time: Tue, 22 Dec 2015 16:10:23 GMT Markdown Content: 큐반공전성 관성달의 노란색 모습을 클로즈업하여 촬영하고 있습니다",
+      "keywords": [
+        "gif",
+        "venus",
+        "2015",
+        "banner",
+        "content",
+        "dec",
+        "gmt",
+        "gov",
+        "gsfc",
+        "https",
+        "markdown",
+        "nasa",
+        "nssdc",
+        "planetary"
+      ],
+      "hash": "00cbc66f61998801ca039413e0c7490c7ae2fd24a834fd919bde5f2254e3dbe7",
+      "learned_at": "2026-11-29T10:55:08+00:00"
+    },
+    {
+      "url": "https://ssd-api.jpl.nasa.gov/jd_cal.api?jd=2451544%60",
+      "title": "URL Source: https://ssd-api.jpl.nasa.gov/jd_cal.api?jd=2451544`",
+      "summary": "Title: URL Source: https://ssd-api.jpl.nasa.gov/jd_cal.api?jd=2451544` Warning: Target URL returned error 400: Bad Request Markdown Content: {\"code\":\"400\",\"message\":\"invalid value specified for query parameter 'jd': invalid number\"}",
+      "keywords": [
+        "400",
+        "invalid",
+        "url",
+        "2451544",
+        "api",
+        "bad",
+        "code",
+        "content",
+        "error",
+        "gov",
+        "https",
+        "jd_cal",
+        "jpl",
+        "markdown"
+      ],
+      "hash": "13aad17ebd422db56bda2d8ddec13638b3af08eb130f72035180eec33db4e656",
+      "learned_at": "2026-11-29T10:55:10+00:00"
     }
   ],
   "failures": [
@@ -28564,9 +28599,40 @@
       "at": "2026-11-24T10:28:10+00:00",
       "url": "https://pds-smallbodies.astro.umd.edu/data_sb/by_target.shtml",
       "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "at": "2026-11-29T10:55:09+00:00",
+      "url": "https://ssd-api.jpl.nasa.gov/jd_cal.api`",
+      "error": "HTTPError: HTTP Error 400: Bad Request"
     }
   ],
   "events": [
+    {
+      "at": "2026-11-29T10:55:11+00:00",
+      "kind": "core_promoted",
+      "message": "Promoted evolved core v87",
+      "baseline": 0.944444,
+      "candidate": 0.944444,
+      "hosts": 24,
+      "genome": {
+        "query_weight": 3.0,
+        "trusted_bonus": 8.0,
+        "https_bonus": 0.2,
+        "title_bonus": 2.0,
+        "keyword_bonus": 2.0,
+        "summary_bonus": 1.0,
+        "keyword_min": 3,
+        "answer_top": 4,
+        "summary_chars": 360
+      }
+    },
+    {
+      "at": "2026-11-29T10:55:10+00:00",
+      "kind": "crawl",
+      "message": "Crawl cycle learned 8 new pages",
+      "attempted": 11,
+      "frontier": 2478
+    },
     {
       "at": "2026-11-29T02:29:46+00:00",
       "kind": "core_unchanged",
@@ -29477,28 +29543,13 @@
       "message": "Crawl cycle learned 5 new pages",
       "attempted": 24,
       "frontier": 2487
-    },
-    {
-      "at": "2026-11-13T20:27:10+00:00",
-      "kind": "core_unchanged",
-      "message": "No candidate beat the current core",
-      "score": 0.944444,
-      "hosts": 24,
-      "candidate_errors": []
-    },
-    {
-      "at": "2026-11-13T20:27:10+00:00",
-      "kind": "crawl",
-      "message": "Crawl cycle learned 3 new pages",
-      "attempted": 24,
-      "frontier": 2490
     }
   ],
   "metrics": {
-    "successful_fetches": 1917,
-    "failed_fetches": 36,
+    "successful_fetches": 1925,
+    "failed_fetches": 37,
     "duplicate_pages": 2,
-    "candidate_promotions": 85,
+    "candidate_promotions": 86,
     "candidate_rejections": 210
   },
   "core_genome": {
@@ -29526,16 +29577,16 @@
     "arxiv.org",
     "nature.com",
     "science.org",
-    "ssd.jpl.nasa.gov",
+    "www.jpl.nasa.gov",
     "www.nasa.gov",
     "science.nasa.gov",
-    "www.jpl.nasa.gov",
+    "ssd.jpl.nasa.gov",
     "www.sebi.gov.in",
     "pds.nasa.gov",
     "pds-geosciences.wustl.edu",
+    "assets.science.nasa.gov",
     "cneos.jpl.nasa.gov",
     "ilrs.gsfc.nasa.gov",
-    "spaceplace.nasa.gov",
-    "pds.jpl.nasa.gov"
+    "spaceplace.nasa.gov"
   ]
 }
