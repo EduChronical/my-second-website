@@ -1,24 +1,12 @@
 {
   "schema": 2,
-  "generation": 301,
+  "generation": 302,
   "core_version": 88,
-  "runs": 300,
-  "pages_learned": 1947,
-  "last_run": "2026-11-30T09:58:01+00:00",
+  "runs": 301,
+  "pages_learned": 1952,
+  "last_run": "2026-11-30T23:17:30+00:00",
   "last_model_mutation": "2026-09-26T11:52:50+00:00",
   "frontier": [
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/KSC-20260821-PH-SE.bf5a83f9.fill-512x288-c70.format-jpeg.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/pasta_building.2e16d0ba.fill-400x400-c50.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/msl_parachute_test_PIA10208.2e16d0ba.fill-400x400-c50.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/phoenix_concept.2e16d0ba.fill-400x400-c50.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/student_employment.f6336184.fill-400x400-c50.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/Franklin_Institute.2e16d0ba.fill-400x400-c50.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/Sian_Proctor-768.6564f4c4.fill-400x400-c50.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/virtual_tour.2e16d0ba.fill-400x400-c50.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/sp_artchallenge.2e16d0ba.fill-400x400-c50.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/darpainterns_main.2e16d0ba.fill-400x400-c50.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/esointern_collage_courtesy-c.2e16d0ba.fill-400x400-c50.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/nataliedeo_courtesy.2e16d0ba.fill-400x400-c50.jpg",
     "https://d2pn8kiwq2w21t.cloudfront.net/images/b2s_checklist_web.2e16d0ba.fill-400x400-c50.png",
     "https://d2pn8kiwq2w21t.cloudfront.net/images/E6_The_Promise_of_Perseverance.2e16d0ba.fill-400x400-c50.jpg",
     "https://d2pn8kiwq2w21t.cloudfront.net/images/E5_v2-01_copy.2e16d0ba.fill-400x400-c50.jpg",
@@ -27,7 +15,10 @@
     "https://d2pn8kiwq2w21t.cloudfront.net/images/PIA26725.2e16d0ba.fill-512x288-c70.format-jpeg.jpg",
     "https://d2pn8kiwq2w21t.cloudfront.net/images/1_SPHEREx_Cygnus_H.2e16d0ba.fill-512x288-c70.format-jpeg.jpg",
     "https://d2pn8kiwq2w21t.cloudfront.net/images/PIA26748_figA.2e16d0ba.fill-512x288-c70.format-jpeg.jpg",
-    "http://planetarydata.org/",
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/Lyrid_slworking2_v.2e16d0ba.fill-512x288-c70.format-jpeg.jpg",
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/Blood_Moon_Trevor_.2e16d0ba.fill-512x288-c70.format-jpeg.jpg",
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/Andromeda_above_Mo.2e16d0ba.fill-512x288-c70.format-jpeg.jpg",
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/M31_BlackHole_Wide.2e16d0ba.fill-512x288-c70.format-jpeg.jpg",
     "http://astrogeology.usgs.gov/Projects/PlanetaryMapping/VenusMappers/TOC.html",
     "https://solicitation.nasaprs.com/ROSES2025",
     "https://solicitation.nasaprs.com/ROSES2025table2",
@@ -77,7 +68,6 @@
     "https://esahubble.org/images/heic1215a/",
     "https://jpl.jobs/",
     "https://jpl.jobs/university-recruiting",
-    "https://edc.dgfi.tum.de/en/mailing_lists/slr_mail/no2952/",
     "https://touchpoints.digital.gov/",
     "https://www.epa.gov/",
     "https://dtsc.ca.gov/",
@@ -141,7 +131,9 @@
     "https://geodesy.science/ggos/products/earth-orientation-parameter-products/",
     "https://d2pn8kiwq2w21t.cloudfront.net/images/euclid20170509-full.height-1024.jpg",
     "https://d2pn8kiwq2w21t.cloudfront.net/images/SPHEREx_March2022_Update_Still01_R08_SpaceBa.height-1024.jpg",
+    "http://planetarydata.org/",
     "http://planetarynames.wr.usgs.gov/Page/MOON/target",
+    "https://edc.dgfi.tum.de/en/mailing_lists/slr_mail/no2952/",
     "https://eeps.wustl.edu/",
     "https://www.caltech.edu/",
     "https://www.caltech.edu/claimed-copyright-infringement",
@@ -238,16 +230,14 @@
     "https://itrf.ign.fr/en/homepage",
     "https://dtrf.dgfi.tum.de/en/",
     "https://geodesy.science/ggos/products/terrestrial-reference-frame/",
+    "https://spherex.caltech.edu/",
+    "https://youtube.com/live/1JnQ27wN6cM",
     "http://announcements.surf.caltech.edu/index.cfm?event=ShowAOPublicList&type=SURF&formType=AO_JPL",
-    "http://polac.obspm.fr/llrdatae.html",
-    "http://aa.usno.navy.mil/data/index.php",
     "http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=search&term=Alexandra+Witze",
     "http://www.ftc.gov/ogc/coppa1.htm",
     "http://www.section508.gov/",
     "http://sat.gov.in/scripts/showdailyboard.asp",
     "http://www.whitehouse.gov/sites/default/files/omb/memoranda/",
-    "http://www.biomedcentral.com/",
-    "http://edc.dgfi.tum.de/",
     "http://www.iau.org/static/resolutions/IAU2012_English.pdf",
     "http://pds-rings.seti.org/galleries.html",
     "http://www.mapaplanet.org/explorer/moon.html",
@@ -255,6 +245,11 @@
     "http://www.agu.org/reference/gephys.html",
     "http://www.json.org/",
     "http://www.json.org/",
+    "http://www.scientificamerican.com/",
+    "http://polac.obspm.fr/llrdatae.html",
+    "http://aa.usno.navy.mil/data/index.php",
+    "http://www.biomedcentral.com/",
+    "http://edc.dgfi.tum.de/",
     "http://an.rsl.wustl.edu/",
     "http://wufs.wustl.edu/eprsl/",
     "http://www.wustl.edu/",
@@ -282,31 +277,12 @@
     "http://www.youronlinechoices.com/uk/opt-out-help](http://www.youronlinechoices.com/uk/opt-out-help)",
     "http://www.adobe.com/products/acrobat/alternate.html",
     "http://www.palgrave.com/",
-    "http://www.scientificamerican.com/",
     "http://www.minorplanetcenter.net/",
     "http://www.minorplanetcenter.net/iau/NEO/toconfirm_tabular.html",
     "http://sherpa.ac.uk/juliet/index.php",
     "http://authorservices.springernature.cn/",
     "http://aa.usno.navy.mil/faq/docs/moon_phases.php",
     "http://iaaras.ru/en/dept/ephemeris/observations/",
-    "https://spherex.caltech.edu/",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/Lyrid_slworking2_v.2e16d0ba.fill-512x288-c70.format-jpeg.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/Blood_Moon_Trevor_.2e16d0ba.fill-512x288-c70.format-jpeg.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/Andromeda_above_Mo.2e16d0ba.fill-512x288-c70.format-jpeg.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/M31_BlackHole_Wide.2e16d0ba.fill-512x288-c70.format-jpeg.jpg",
-    "https://jpl.nasa.gov/jpl-and-the-community/lecture-series/the-von-karman-lecture-series-2024/february-2024-spherex-zooming-out-to-see-the-big-picture/",
-    "https://science.nasa.gov/mission/roman-space-telescope/type-ia-supernovae/",
-    "https://science.nasa.gov/mission/roman-space-telescope/type-ia-supernovae/",
-    "https://youtube.com/live/1JnQ27wN6cM",
-    "https://jpl.nasa.gov/jpl-and-the-community/lecture-series/the-von-karman-lecture-series-2024/may-2024-shake-bake-how-spacecraft-are-tested-to-handle-the-harsh-environment-of-space/",
-    "https://jpl.nasa.gov/jpl-and-the-community/lecture-series/the-von-karman-lecture-series-2024/june-2024-nasa-in-your-home-how-space-based-technology-improves-our-daily-lives/",
-    "https://jpl.nasa.gov/jpl-and-the-community/lecture-series/the-von-karman-lecture-series-2024/july-2024-how-nasas-team-of-autonomous-mini-rovers-will-explore-the-moon/",
-    "https://www.jpl.nasa.gov/events/lectures/images/2014/vk_Jan_550.jpg",
-    "https://www.jpl.nasa.gov/events/lectures_archive.php?year=2014&month=1",
-    "https://www.jpl.nasa.gov/events/lectures/images/2014/vk_Feb_550.jpg",
-    "https://www.jpl.nasa.gov/events/lectures/images/2014/vk_Mar_550.jpg",
-    "https://www.jpl.nasa.gov/events/lectures_archive.php?year=2014&month=3",
-    "https://www.jpl.nasa.gov/events/lectures/images/2014/aprilseries.jpg",
     "https://www.jpl.nasa.gov/events/lectures_archive.php?year=2014&month=4",
     "https://www.jpl.nasa.gov/events/lectures/images/2014/vk_May_550.jpg",
     "https://www.jpl.nasa.gov/events/lectures/images/2013/euclidfrontpage-550.jpg",
@@ -2468,7 +2444,17 @@
     "https://www.jpl.nasa.gov/press-kits/spherex/",
     "https://www.nasa.gov/directorates/esdmd/hhp/nutritional-biochemistry/",
     "https://www.nasa.gov/directorates/esdmd/hhp/risk-of-performance-decrement-and-crew-illness-due-to-inadequate-food-and-nutrition/",
-    "https://www.nasa.gov/history/space-station-20th-food-on-iss/"
+    "https://www.nasa.gov/history/space-station-20th-food-on-iss/",
+    "https://www.jpl.nasa.gov/events/lectures/images/2014/vk_Mar_550.jpg",
+    "https://www.jpl.nasa.gov/events/lectures/images/2014/aprilseries.jpg",
+    "https://youtube.com/live/UyuELtpBDH0",
+    "https://jpl.nasa.gov/jpl-and-the-community/lecture-series/the-von-karman-lecture-series-2024/june-2024-nasa-in-your-home-how-space-based-technology-improves-our-daily-lives/",
+    "https://jpl.nasa.gov/jpl-and-the-community/lecture-series/the-von-karman-lecture-series-2024/july-2024-how-nasas-team-of-autonomous-mini-rovers-will-explore-the-moon/",
+    "https://www.jpl.nasa.gov/events/lectures_archive.php?year=2014&month=1",
+    "https://www.jpl.nasa.gov/events/lectures_archive.php?year=2014&month=3",
+    "https://www.nasa.gov/wp-content/uploads/2026/11/blog-cygnusxl-ng25-112926.jpg?w=150&h=150&crop=1",
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/europa-clipper/images/1-Clipper_EGA_still.jpg?w=1024",
+    "https://www.nasa.gov/wp-content/uploads/2026/06/sr-1-freedom-11-6-2026.png?w=150&h=150&crop=1"
   ],
   "visited": {
     "https://www.isro.gov.in/": {
@@ -14732,124 +14718,82 @@
       "at": "2026-11-30T09:58:19+00:00",
       "status": "ok",
       "hash": "3b66b944de051a93dfbff53197342cd210fade85d0cbbc7090e34cd028600270"
+    },
+    "https://www.jpl.nasa.gov/events/lectures/images/2014/vk_Jan_550.jpg": {
+      "at": "2026-11-30T23:17:32+00:00",
+      "status": "ok",
+      "hash": "165bf9dfa64ddeefead635037725957b6459908355eb068d0c0258e482bf7fb8"
+    },
+    "https://www.jpl.nasa.gov/events/lectures/images/2014/vk_Feb_550.jpg": {
+      "at": "2026-11-30T23:17:33+00:00",
+      "status": "ok",
+      "hash": "a25b02014c6c851974e7fae2c76d65641164311ff5e11d8383ee7de59498f551"
+    },
+    "https://jpl.nasa.gov/jpl-and-the-community/lecture-series/the-von-karman-lecture-series-2024/february-2024-spherex-zooming-out-to-see-the-big-picture/": {
+      "at": "2026-11-30T23:17:38+00:00",
+      "status": "ok",
+      "hash": "20556f8525c64a1e85283582c20d93b79ee9194d0c05a6ac2d2c2b31d6245fc9"
+    },
+    "https://jpl.nasa.gov/jpl-and-the-community/lecture-series/the-von-karman-lecture-series-2024/may-2024-shake-bake-how-spacecraft-are-tested-to-handle-the-harsh-environment-of-space/": {
+      "at": "2026-11-30T23:17:41+00:00",
+      "status": "ok",
+      "hash": "5f4a579785cb2386aaf461cba89fe6e6bbbf6dc7c9b6b2a6dce57c05b9de92e8"
+    },
+    "https://science.nasa.gov/mission/roman-space-telescope/type-ia-supernovae/": {
+      "at": "2026-11-30T23:17:42+00:00",
+      "status": "ok",
+      "hash": "5ef80ed61da13aebcd1637e64e316e2a48326f96a8f9c88cb5bbd51dcfbf1c55"
+    },
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/KSC-20260821-PH-SE.bf5a83f9.fill-512x288-c70.format-jpeg.jpg": {
+      "at": "2026-11-30T23:17:43+00:00",
+      "status": "robots_disallow"
+    },
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/pasta_building.2e16d0ba.fill-400x400-c50.jpg": {
+      "at": "2026-11-30T23:17:43+00:00",
+      "status": "robots_disallow"
+    },
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/msl_parachute_test_PIA10208.2e16d0ba.fill-400x400-c50.jpg": {
+      "at": "2026-11-30T23:17:43+00:00",
+      "status": "robots_disallow"
+    },
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/phoenix_concept.2e16d0ba.fill-400x400-c50.jpg": {
+      "at": "2026-11-30T23:17:43+00:00",
+      "status": "robots_disallow"
+    },
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/student_employment.f6336184.fill-400x400-c50.jpg": {
+      "at": "2026-11-30T23:17:43+00:00",
+      "status": "robots_disallow"
+    },
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/Franklin_Institute.2e16d0ba.fill-400x400-c50.jpg": {
+      "at": "2026-11-30T23:17:43+00:00",
+      "status": "robots_disallow"
+    },
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/Sian_Proctor-768.6564f4c4.fill-400x400-c50.jpg": {
+      "at": "2026-11-30T23:17:43+00:00",
+      "status": "robots_disallow"
+    },
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/virtual_tour.2e16d0ba.fill-400x400-c50.jpg": {
+      "at": "2026-11-30T23:17:43+00:00",
+      "status": "robots_disallow"
+    },
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/sp_artchallenge.2e16d0ba.fill-400x400-c50.jpg": {
+      "at": "2026-11-30T23:17:43+00:00",
+      "status": "robots_disallow"
+    },
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/darpainterns_main.2e16d0ba.fill-400x400-c50.jpg": {
+      "at": "2026-11-30T23:17:43+00:00",
+      "status": "robots_disallow"
+    },
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/esointern_collage_courtesy-c.2e16d0ba.fill-400x400-c50.jpg": {
+      "at": "2026-11-30T23:17:43+00:00",
+      "status": "robots_disallow"
+    },
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/nataliedeo_courtesy.2e16d0ba.fill-400x400-c50.jpg": {
+      "at": "2026-11-30T23:17:43+00:00",
+      "status": "robots_disallow"
     }
   },
   "memory": [
-    {
-      "url": "https://www.youtube.com/watch?v=y6D3qUPEVGA",
-      "title": "Mars in a Minute: How Long is a Year on Mars?",
-      "summary": "Title: Mars in a Minute: How Long is a Year on Mars? URL Source: https://www.youtube.com/watch?v=y6D3qUPEVGA Warning: Target URL returned error 401: Unauthorized Markdown Content: Back [![Image 1](https://www.youtube.com/watch?v=y6D3qUPEVGA)](https://www.youtube.com/ \"YouTube Home\") Skip navigation Search Search with your voice [](https://www.youtube.com/watch?v=y6D3qUPEVGA) [Sign in](https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252Fwatch%253Fv%253Dy6D3qUPEVGA&hl=en&ec=65620) [![Image 2](https://www.youtube.com/watch?v=y6D3qUPEVGA)](https://www.youtube.com/ \"YouTube Home\") [](https://www.youtube.com/watch?v=y6D3qUPEVGA) [](https://www.youtube.com/watch?v=y6D3qUPEVGA) [Video 2](https://www.youtube.com/watch?v=",
-      "keywords": [
-        "youtube",
-        "com",
-        "https",
-        "watch",
-        "www",
-        "y6d3qupevga",
-        "mars",
-        "image",
-        "long",
-        "year",
-        "ago",
-        "live",
-        "minute",
-        "playlist"
-      ],
-      "hash": "ee5b88b18e130cc139968f53e21a3acc52dac75dd59a982ee5055823adb940b4",
-      "learned_at": "2026-11-05T22:49:30+00:00"
-    },
-    {
-      "url": "https://www.springernature.com/gp/open-science/about/the-fundamentals-of-open-access-and-open-research",
-      "title": "The fundamentals of open access and open research | Open science",
-      "summary": "Title: The fundamentals of open access and open research | Open science URL Source: https://www.springernature.com/gp/open-science/about/the-fundamentals-of-open-access-and-open-research Markdown Content: [![Image 1: Springer Nature](https://www.springernature.com/app-sn/public/images/logo-springernature.svg)](https://www.springernature.com/gp \"Springer Nature\") [![Image 2: Springer Nature](https://www.springernature.com/app-sn/public/images/logo-springernature-mobile.svg)](https://www.springernature.com/gp \"Springer Nature\") * Search Search EN * [CN (Chinese)](https://www.springernature.com/cn) * [DE (German)](https://www.springernature.com/de) * [ES (Spanish)](https://www.springernature.com/la) * [FR (Français)](https://www.springernature.com/fr) * [JP (Japanese)](https://www.springernature.com/jp) * [Open science](https://www.springernature.com/gp/open-science/about/the-fundamentals-o",
-      "keywords": [
-        "https",
-        "com",
-        "springernature",
-        "www",
-        "open",
-        "open-science",
-        "science",
-        "springer",
-        "nature",
-        "the-fundamentals-of-open-access-and-open-research",
-        "group",
-        "reviewers",
-        "support",
-        "app-sn"
-      ],
-      "hash": "bfcc89ef636e8fd65aadd2b75f6f018ea026cd336d212dc0426b23e853782012",
-      "learned_at": "2026-11-06T02:54:53+00:00"
-    },
-    {
-      "url": "https://www.springernature.com/gp/open-science/about/glossary-of-terms",
-      "title": "Glossary of Terms | Open science | Springer Nature",
-      "summary": "Title: Glossary of Terms | Open science | Springer Nature URL Source: https://www.springernature.com/gp/open-science/about/glossary-of-terms Markdown Content: ## Glossary of terms Navigating the world of open science can be challenging, especially with the rapid evolution of terminology and practices.This glossary of terms is designed to support you by providing clear, concise definitions of key concepts and terms.In addition to definitions, the glossary offers helpful links to further resources, making it easy to explore topics in greater depth. Whether you are new to open science or looking to deepen your understanding, this glossary serves as a reliable reference to help you engage confidently with the language and principles that shape open, transparent, and collaborative research. #### Accepted manuscript (AM) Also referred to as the “author’s accepted manuscript”, this is the versi",
-      "keywords": [
-        "authors",
-        "funding",
-        "open",
-        "processing",
-        "article",
-        "glossary",
-        "com",
-        "https",
-        "open-science",
-        "research",
-        "springernature",
-        "terms",
-        "www",
-        "accepted"
-      ],
-      "hash": "044edbd0fe76f7f6938ac3b74d31c9b935ebcd2ab85f349f3f16b628e8e3baa0",
-      "learned_at": "2026-11-06T02:54:54+00:00"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=eaSaVanPysA",
-      "title": "JPL and the Space Age: The Changing Face of Mars",
-      "summary": "Title: JPL and the Space Age: The Changing Face of Mars URL Source: https://www.youtube.com/watch?v=eaSaVanPysA Warning: Target URL returned error 401: Unauthorized Markdown Content: Back [![Image 1](https://www.youtube.com/watch?v=eaSaVanPysA)](https://www.youtube.com/ \"YouTube Home\") Skip navigation Search Search with your voice [](https://www.youtube.com/watch?v=eaSaVanPysA) [Sign in](https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252Fwatch%253Fv%253DeaSaVanPysA&hl=en&ec=65620) [![Image 2](https://www.youtube.com/watch?v=eaSaVanPysA)](https://www.youtube.com/ \"YouTube Home\") [](https://www.youtube.com/watch?v=eaSaVanPysA) [](https://www.youtube.com/watch?v=eaSaVanPysA) [Video 2](https://www.youtube.com/watch",
-      "keywords": [
-        "youtube",
-        "com",
-        "https",
-        "watch",
-        "www",
-        "easavanpysa",
-        "image",
-        "age",
-        "jpl",
-        "mars",
-        "space",
-        "changing",
-        "face",
-        "ago"
-      ],
-      "hash": "84a46ef77fd25118ed3081a98e9ce9cd6ec8495fc9e499ea830e5ce4d5ce432d",
-      "learned_at": "2026-11-06T02:55:01+00:00"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=yIWyFX0uxoc",
-      "title": "NASA’s Mars 2020 Perseverance Rover – Countdown to Mars",
-      "summary": "Title: NASA’s Mars 2020 Perseverance Rover – Countdown to Mars URL Source: https://www.youtube.com/watch?v=yIWyFX0uxoc Markdown Content: Back [![Image 1](https://www.youtube.com/watch?v=yIWyFX0uxoc)](https://www.youtube.com/ \"YouTube Home\") Skip navigation Search Search with your voice [](https://www.youtube.com/watch?v=yIWyFX0uxoc) [Sign in](https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252Fwatch%253Fv%253DyIWyFX0uxoc&hl=en&ec=65620) [![Image 2](https://www.youtube.com/watch?v=yIWyFX0uxoc)](https://www.youtube.com/ \"YouTube Home\") [](https://www.youtube.com/watch?v=yIWyFX0uxoc) [](https://www.youtube.com/watch?v=yIWyFX0uxoc) [Video 2](https://www.youtube.com/watch?v=yIWyFX0uxoc) [](https://www.youtube.com/wat",
-      "keywords": [
-        "youtube",
-        "com",
-        "https",
-        "watch",
-        "www",
-        "yiwyfx0uxoc",
-        "image",
-        "mars",
-        "nasa",
-        "2020",
-        "ago",
-        "countdown",
-        "live",
-        "perseverance"
-      ],
-      "hash": "e7bd840c2d152135baa56632ebf759e14c4f30fa623487d9d60213e8b72be65f",
-      "learned_at": "2026-11-06T02:55:09+00:00"
-    },
     {
       "url": "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/",
       "title": "Public FTP File Browser",
@@ -28527,6 +28471,121 @@
       ],
       "hash": "3b66b944de051a93dfbff53197342cd210fade85d0cbbc7090e34cd028600270",
       "learned_at": "2026-11-30T09:58:19+00:00"
+    },
+    {
+      "url": "https://www.jpl.nasa.gov/events/lectures/images/2014/vk_Jan_550.jpg",
+      "title": "vk_Jan_550.jpg",
+      "summary": "Title: vk_Jan_550.jpg URL Source: https://www.jpl.nasa.gov/events/lectures/images/2014/vk_Jan_550.jpg Published Time: Wed, 04 Dec 2013 20:11:58 GMT Markdown Content: Front view of multiple wheels of moon Rover on surface of Mars",
+      "keywords": [
+        "jpg",
+        "vk_jan_550",
+        "2013",
+        "2014",
+        "content",
+        "dec",
+        "events",
+        "front",
+        "gmt",
+        "gov",
+        "https",
+        "images",
+        "jpl",
+        "lectures"
+      ],
+      "hash": "165bf9dfa64ddeefead635037725957b6459908355eb068d0c0258e482bf7fb8",
+      "learned_at": "2026-11-30T23:17:32+00:00"
+    },
+    {
+      "url": "https://www.jpl.nasa.gov/events/lectures/images/2014/vk_Feb_550.jpg",
+      "title": "vk_Feb_550.jpg",
+      "summary": "Title: vk_Feb_550.jpg URL Source: https://www.jpl.nasa.gov/events/lectures/images/2014/vk_Feb_550.jpg Published Time: Wed, 04 Dec 2013 21:45:09 GMT Markdown Content: Number 50 Deluge Deep Space Network",
+      "keywords": [
+        "jpg",
+        "vk_feb_550",
+        "2013",
+        "2014",
+        "content",
+        "dec",
+        "deep",
+        "deluge",
+        "events",
+        "gmt",
+        "gov",
+        "https",
+        "images",
+        "jpl"
+      ],
+      "hash": "a25b02014c6c851974e7fae2c76d65641164311ff5e11d8383ee7de59498f551",
+      "learned_at": "2026-11-30T23:17:33+00:00"
+    },
+    {
+      "url": "https://jpl.nasa.gov/jpl-and-the-community/lecture-series/the-von-karman-lecture-series-2024/february-2024-spherex-zooming-out-to-see-the-big-picture/",
+      "title": "February 2024 - SPHEREx: Zooming Out to See the Big Picture",
+      "summary": "Title: February 2024 - SPHEREx: Zooming Out to See the Big Picture URL Source: https://jpl.nasa.gov/jpl-and-the-community/lecture-series/the-von-karman-lecture-series-2024/february-2024-spherex-zooming-out-to-see-the-big-picture/ Final URL: https://www.jpl.nasa.gov/jpl-and-the-community/lecture-series/the-von-karman-lecture-series-2024/february-2024-spherex-zooming-out-to-see-the-big-picture/ Markdown Content: [](https://www.jpl.nasa.gov/jpl-and-the-community/lecture-series/the-von-karman-lecture-series-2024/february-2024-spherex-zooming-out-to-see-the-big-picture/) Skip to main content [JPL](https://www.jpl.nasa.gov/) [Careers](https://www.jpl.jobs/) [Education](https://www.jpl.nasa.gov/edu/) [Science & Technology](https://www.jpl.nasa.gov/science-and-technology/) [](https://www.nasa.gov/ \"NASA\") [](https://www.jpl.nasa.gov/ \"JPL Home\") ![Image 1: JPL Logo](https://www.jpl.nasa.gov/_nux",
+      "keywords": [
+        "jpl",
+        "nasa",
+        "https",
+        "gov",
+        "www",
+        "spherex",
+        "universe",
+        "2024",
+        "big",
+        "february-2024-spherex-zooming-out-to-see-the-big-picture",
+        "image",
+        "jpl-and-the-community",
+        "lecture-series",
+        "picture"
+      ],
+      "hash": "20556f8525c64a1e85283582c20d93b79ee9194d0c05a6ac2d2c2b31d6245fc9",
+      "learned_at": "2026-11-30T23:17:38+00:00"
+    },
+    {
+      "url": "https://jpl.nasa.gov/jpl-and-the-community/lecture-series/the-von-karman-lecture-series-2024/may-2024-shake-bake-how-spacecraft-are-tested-to-handle-the-harsh-environment-of-space/",
+      "title": "May 2024 - Shake & Bake: How Spacecraft Are Tested to Handle the Harsh Environment of Space",
+      "summary": "Title: May 2024 - Shake & Bake: How Spacecraft Are Tested to Handle the Harsh Environment of Space URL Source: https://jpl.nasa.gov/jpl-and-the-community/lecture-series/the-von-karman-lecture-series-2024/may-2024-shake-bake-how-spacecraft-are-tested-to-handle-the-harsh-environment-of-space/ Final URL: https://www.jpl.nasa.gov/jpl-and-the-community/lecture-series/the-von-karman-lecture-series-2024/may-2024-shake-bake-how-spacecraft-are-tested-to-handle-the-harsh-environment-of-space/ Markdown Content: May 16 **Time:** 5 p.m. PDT (8 p.m. EDT; 0100 UTC) Have you ever wondered how spacecraft are designed to handle the punishing conditions of launch and the extreme variations of space? From rocket vibrations, to the temperatures and pressures of space and other planets, the Environmental Test Lab (ETL) at JPL is responsible for simulating these conditions and verifying, through a series of ri",
+      "keywords": [
+        "jpl",
+        "nasa",
+        "environmental",
+        "spacecraft",
+        "https",
+        "live",
+        "space",
+        "test",
+        "bake",
+        "conditions",
+        "etl",
+        "gov",
+        "group",
+        "handle"
+      ],
+      "hash": "5f4a579785cb2386aaf461cba89fe6e6bbbf6dc7c9b6b2a6dce57c05b9de92e8",
+      "learned_at": "2026-11-30T23:17:41+00:00"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/type-ia-supernovae/",
+      "title": "Type Ia Supernovae - NASA Science",
+      "summary": "Title: Type Ia Supernovae - NASA Science URL Source: https://science.nasa.gov/mission/roman-space-telescope/type-ia-supernovae/ Published Time: 2023-10-24T17:33:12-04:00 Markdown Content: [![Image 2: NASA Logo](https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * Explore Search [![Image 3: NASA Logo](https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * News & Events ### [News & Events](https://www.nasa.gov/news/) * [Recently Published](https://www.nasa.gov/news/recently-published/) * [Video Series on NASA+](https://www.nasa.gov/plus/) * [Podcasts & Audio](https://www.nasa.gov/podcasts-and-audio/) * [Blogs](https://www.nasa.gov/nasa-blogs/) * [Newsletters](https://www.nasa.gov/newsletters/) * [Social Media](https://www.nasa.gov/socialmedia/) * [Media Resources](https://www",
+      "keywords": [
+        "nasa",
+        "gov",
+        "https",
+        "science",
+        "www",
+        "search",
+        "news",
+        "images",
+        "multimedia",
+        "image",
+        "plus",
+        "podcasts",
+        "resources",
+        "aeronautics"
+      ],
+      "hash": "5ef80ed61da13aebcd1637e64e316e2a48326f96a8f9c88cb5bbd51dcfbf1c55",
+      "learned_at": "2026-11-30T23:17:42+00:00"
     }
   ],
   "failures": [
@@ -28717,6 +28776,21 @@
     }
   ],
   "events": [
+    {
+      "at": "2026-11-30T23:17:43+00:00",
+      "kind": "core_unchanged",
+      "message": "No candidate beat the current core",
+      "score": 0.944444,
+      "hosts": 24,
+      "candidate_errors": []
+    },
+    {
+      "at": "2026-11-30T23:17:43+00:00",
+      "kind": "crawl",
+      "message": "Crawl cycle learned 5 new pages",
+      "attempted": 24,
+      "frontier": 2448
+    },
     {
       "at": "2026-11-30T09:58:19+00:00",
       "kind": "core_promoted",
@@ -29638,29 +29712,14 @@
       "message": "Crawl cycle learned 8 new pages",
       "attempted": 9,
       "frontier": 2499
-    },
-    {
-      "at": "2026-11-14T19:24:52+00:00",
-      "kind": "core_unchanged",
-      "message": "No candidate beat the current core",
-      "score": 0.944444,
-      "hosts": 24,
-      "candidate_errors": []
-    },
-    {
-      "at": "2026-11-14T19:24:52+00:00",
-      "kind": "crawl",
-      "message": "Crawl cycle learned 3 new pages",
-      "attempted": 24,
-      "frontier": 2489
     }
   ],
   "metrics": {
-    "successful_fetches": 1947,
+    "successful_fetches": 1952,
     "failed_fetches": 37,
     "duplicate_pages": 2,
     "candidate_promotions": 87,
-    "candidate_rejections": 212
+    "candidate_rejections": 213
   },
   "core_genome": {
     "query_weight": 3.0,
