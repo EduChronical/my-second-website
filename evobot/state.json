@@ -1,23 +1,20 @@
 {
   "schema": 2,
-  "generation": 303,
-  "core_version": 88,
-  "runs": 302,
-  "pages_learned": 1957,
-  "last_run": "2026-12-01T11:56:38+00:00",
+  "generation": 304,
+  "core_version": 89,
+  "runs": 303,
+  "pages_learned": 1963,
+  "last_run": "2026-12-02T10:36:09+00:00",
   "last_model_mutation": "2026-09-26T11:52:50+00:00",
   "frontier": [
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/E5_v2-01_copy.2e16d0ba.fill-400x400-c50.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/E4_Lifetime_on_Mars_v2-01_copy.2e16d0ba.fill-400x400-c50.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/E3_Twins_Cleanroom_Alt-01_copy.2e16d0ba.fill-400x400-c50.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/PIA26725.2e16d0ba.fill-512x288-c70.format-jpeg.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/1_SPHEREx_Cygnus_H.2e16d0ba.fill-512x288-c70.format-jpeg.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/PIA26748_figA.2e16d0ba.fill-512x288-c70.format-jpeg.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/Lyrid_slworking2_v.2e16d0ba.fill-512x288-c70.format-jpeg.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/Blood_Moon_Trevor_.2e16d0ba.fill-512x288-c70.format-jpeg.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/Andromeda_above_Mo.2e16d0ba.fill-512x288-c70.format-jpeg.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/M31_BlackHole_Wide.2e16d0ba.fill-512x288-c70.format-jpeg.jpg",
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/vk-april-2024.2e16d0ba.fill-400x400-c50.jpg",
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/PIA25968.06aa0c6c.fill-400x400-c50.jpg",
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/Sol322B_DeckPan_crop-PIA07372.2e16d0ba.fill-400x400-c50.jpg",
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/November_von_Karman.2e16d0ba.fill-400x400-c50.jpg",
     "http://astrogeology.usgs.gov/Projects/PlanetaryMapping/VenusMappers/TOC.html",
+    "http://nature.com/",
+    "http://www.nature.com/info/privacy.html",
+    "http://www.nature.com/info/privacy.html](http://www.nature.com/info/privacy.html)",
     "https://solicitation.nasaprs.com/ROSES2025",
     "https://solicitation.nasaprs.com/ROSES2025table2",
     "https://solicitation.nasaprs.com/ROSES2025table3",
@@ -68,15 +65,15 @@
     "https://www.epa.gov/",
     "https://dtsc.ca.gov/",
     "https://www.waterboards.ca.gov/losangeles/",
-    "https://geodesy.science/ggos/products/earth-orientation-parameter-products/",
     "https://d2pn8kiwq2w21t.cloudfront.net/images/euclid20170509-full.height-1024.jpg",
     "https://d2pn8kiwq2w21t.cloudfront.net/images/SPHEREx_March2022_Update_Still01_R08_SpaceBa.height-1024.jpg",
+    "https://iopscience.iop.org/article/10.3847/2041-8213/ad1ddd",
+    "https://iopscience.iop.org/article/10.3847/2041-8213/ad1ddd",
+    "https://geodesy.science/ggos/products/terrestrial-reference-frame/",
     "http://planetarynames.wr.usgs.gov/Page/MOON/target",
     "https://www.frontiersin.org/journals/cellular-and-infection-microbiology/articles/10.3389/fcimb.2025.1717696/full",
     "https://esahubble.org/images/heic1215a/",
     "https://www.iau.org/static/resolutions/Resolution_GA26-5-6.pdf",
-    "https://iopscience.iop.org/article/10.3847/2041-8213/ad1ddd",
-    "https://iopscience.iop.org/article/10.3847/2041-8213/ad1ddd",
     "https://en.wikipedia.org/wiki/Gregorian_calendar",
     "https://en.wikipedia.org/wiki/Gregorian_calendar](https://en.wikipedia.org/wiki/Gregorian_calendar)",
     "https://doi.org/10.3847/1538-3881/abd414",
@@ -226,10 +223,12 @@
     "https://www.youtube.com/watch?v=VZZX_idrN50",
     "https://itrf.ign.fr/en/homepage",
     "https://dtrf.dgfi.tum.de/en/",
-    "https://geodesy.science/ggos/products/terrestrial-reference-frame/",
     "https://spherex.caltech.edu/",
     "https://youtube.com/live/1JnQ27wN6cM",
     "https://www.w3.org/WAI/intro/aria.php",
+    "https://www.w3.org/TR/WCAG22/",
+    "https://www.itic.org/policy/accessibility/vpat",
+    "https://ec.europa.eu/consumers/odr/.",
     "http://planetarydata.org/",
     "http://announcements.surf.caltech.edu/index.cfm?event=ShowAOPublicList&type=SURF&formType=AO_JPL",
     "http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=search&term=Alexandra+Witze",
@@ -284,29 +283,6 @@
     "http://iaaras.ru/en/dept/ephemeris/observations/",
     "http://webaim.org/intro/",
     "http://pa11y.org/",
-    "http://nature.com/",
-    "https://www.w3.org/TR/WCAG22/",
-    "https://www.itic.org/policy/accessibility/vpat",
-    "https://www.nature.com/nature-research/open-access/guided-open-access",
-    "https://www.nature.com/nature-research/open-access/guided-open-access",
-    "http://www.nature.com/info/privacy.html",
-    "http://www.nature.com/info/privacy.html](https://www.nature.com/info/privacy.html)",
-    "http://www.nature.com/info/privacy.html](http://www.nature.com/info/privacy.html)",
-    "https://www.springernature.com/gp/open-research/institutional-agreements",
-    "https://ec.europa.eu/consumers/odr/.",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/vk_may_shakebake.2e16d0ba.fill-400x400-c50.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/vk-april-2024.2e16d0ba.fill-400x400-c50.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/PIA25968.06aa0c6c.fill-400x400-c50.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/Sol322B_DeckPan_crop-PIA07372.2e16d0ba.fill-400x400-c50.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/November_von_Karman.2e16d0ba.fill-400x400-c50.jpg",
-    "https://www.nasa.gov/wp-content/uploads/2015/12/15-239c.jpg?w=1024",
-    "https://www.nasa.gov/wp-content/uploads/2023/03/exp01-portrait.jpg?w=1024",
-    "https://www.nasa.gov/wp-content/uploads/2023/06/s119-e-008343.jpg?w=1024",
-    "https://www.nasa.gov/wp-content/uploads/2025/12/iss074-s-002b-mission-hero.jpg?w=1024",
-    "https://www.nasa.gov/wp-content/uploads/2025/10/iss067e149651.jpg?w=1024",
-    "https://www.nasa.gov/wp-content/uploads/2016/01/meatball_hires.jpg?w=946",
-    "https://www.nasa.gov/section-508-accessibility-at-nasa/",
-    "https://www.nasa.gov/search/?search=Climate+Change&search_page=7",
     "https://www.nasa.gov/search/?search=Climate+Change&search_page=8",
     "https://www.nasa.gov/search/?search=Climate+Change&search_page=756",
     "https://www.nasa.gov/search/?search=ISS&search_page=2",
@@ -2476,7 +2452,41 @@
     "https://www.nasa.gov/?search=Expedition+64",
     "https://www.nasa.gov/?search=SpaceX+Crew-2",
     "https://www.nasa.gov/requests-for-exhibits-artifacts-or-speakers/",
-    "http://www.nasa.gov/"
+    "http://www.nasa.gov/",
+    "https://www.nasa.gov/wp-content/uploads/2023/06/s119-e-008343.jpg?w=1024",
+    "https://www.nasa.gov/wp-content/uploads/2025/12/iss074-s-002b-mission-hero.jpg?w=1024",
+    "https://www.nasa.gov/wp-content/uploads/2025/10/iss067e149651.jpg?w=1024",
+    "https://www.nasa.gov/wp-content/uploads/2016/01/meatball_hires.jpg?w=946",
+    "https://www.nasa.gov/section-508-accessibility-at-nasa/",
+    "https://www.nasa.gov/search/?search=Climate+Change&search_page=7",
+    "https://www.springernature.com/gp/open-research/journals-books/journal-pricing-faqs",
+    "https://www.springernature.com/gp/open-research/funding",
+    "https://www.springernature.com/gp/open-research/policies/journal-policies/apc-waiver-countries",
+    "https://www.springernature.com/gp/open-research/policies/journal-policies",
+    "https://support.nature.com/en/support/solutions/articles/6000214118-corresponding-author-defined",
+    "https://www.springernature.com/gp/researchers/the-researchers-source/open-science-blogpost/navigating-oa-apcs/27784632",
+    "https://www.springernature.com/gp/open-science/oa-agreements/southern-africa",
+    "https://www.springernature.com/gp/open-science/oa-agreements/egypt",
+    "https://www.springernature.com/gp/open-science/oa-agreements/southern-africa",
+    "https://www.springernature.com/gp/open-science/oa-agreements/southern-africa",
+    "https://www.springernature.com/gp/open-science/oa-agreements/oman",
+    "https://www.springernature.com/gp/open-science/oa-agreements/qatar",
+    "https://www.springernature.com/gp/open-science/oa-agreements/saudi-arabia",
+    "http://www.nature.com/info/privacy.html](https:/www.nature.com/info/privacy.html)",
+    "https://solutions.researchgate.net/advertising/",
+    "https://www.researchgate.net/privacy-policy",
+    "https://urldefense.com/v3/__https:/www.hubspot.com/__;!!NLFGqXoFfo8MMQ!tJK9XN9NmVcz7NOPNY6av4BfiYqOnQMPPysHZNgB-P0emGFEHQT6UpqFGXmuvAmkp0dr4fq6LgjZ6g6AFSDLGyFNsvv248bFTeeO17AN0fbj%24",
+    "https://urldefense.com/v3/__https:/www.braze.com/company/legal/privacy__;!!NLFGqXoFfo8MMQ!qt7H_Wvw5_fjM6yw7WIiuyaF-k_I1kqMOWrA0APH01i4QbrqOouvFaok3KT-CGWvhUGmaKFeO52nULs_BEasKvEEyjRN5LTi0zFprBYh7mKa$",
+    "https://urldefense.com/v3/__http:/tools.google.com/dlpage/gaoptout__;!!NLFGqXoFfo8MMQ!s4WTm6jD7ZztIuxYT8fV1TjWuE9yeS5E0e_Oe10xPiiGwPeTvkjK9ajIX_2WKaDg2vZSf6HEUP1s6r1Yacs5ASMWc-aKCtpJwEpwhGHcyF2n%24",
+    "https://urldefense.com/v3/__https:/policies.google.com/privacy__;!!NLFGqXoFfo8MMQ!s4WTm6jD7ZztIuxYT8fV1TjWuE9yeS5E0e_Oe10xPiiGwPeTvkjK9ajIX_2WKaDg2vZSf6HEUP1s6r1Yacs5ASMWc-aKCtpJwEpwhK3SOG6j%24",
+    "https://geodesy.science/repo",
+    "https://geodesy.science/repo/?area=education",
+    "https://geodesy.science/iag/about-iag/",
+    "https://geodesy.science/iag/structure/",
+    "https://geodesy.science/ecs/",
+    "https://geodesy.science/idea/",
+    "https://geodesy.science/com1/",
+    "https://geodesy.science/com2/"
   ],
   "visited": {
     "https://www.isro.gov.in/": {
@@ -14846,147 +14856,83 @@
     "https://d2pn8kiwq2w21t.cloudfront.net/images/E6_The_Promise_of_Perseverance.2e16d0ba.fill-400x400-c50.jpg": {
       "at": "2026-12-01T11:56:57+00:00",
       "status": "robots_disallow"
+    },
+    "https://www.nasa.gov/wp-content/uploads/2015/12/15-239c.jpg?w=1024": {
+      "at": "2026-12-02T10:36:14+00:00",
+      "status": "ok",
+      "hash": "55491cd57e13f80218399dace73f79412da18d77dc3fc61f719c1774edd8745f"
+    },
+    "https://www.nasa.gov/wp-content/uploads/2023/03/exp01-portrait.jpg?w=1024": {
+      "at": "2026-12-02T10:36:18+00:00",
+      "status": "ok",
+      "hash": "76d46e0f11f8a9734ffc0317e4662cc22154ea703b7623a2622c5576292565fc"
+    },
+    "https://www.nature.com/nature-research/open-access/guided-open-access": {
+      "at": "2026-12-02T10:36:22+00:00",
+      "status": "ok",
+      "hash": "addb88840de7c38034cbda1d7738b0eab46b5ea29aa46d81e4b2db8c78c70216"
+    },
+    "https://www.springernature.com/gp/open-research/institutional-agreements": {
+      "at": "2026-12-02T10:36:26+00:00",
+      "status": "ok",
+      "hash": "8b5257c46e689d84db1690aa52f4e195093e6c3f4e23fcae52399d893355a19c"
+    },
+    "http://www.nature.com/info/privacy.html](https://www.nature.com/info/privacy.html)": {
+      "at": "2026-12-02T10:36:31+00:00",
+      "status": "ok",
+      "hash": "d76a13451bf3e847434f05aef0615889b83e90194503bcbdada37ca6bb147968"
+    },
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/E5_v2-01_copy.2e16d0ba.fill-400x400-c50.jpg": {
+      "at": "2026-12-02T10:36:32+00:00",
+      "status": "robots_disallow"
+    },
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/E4_Lifetime_on_Mars_v2-01_copy.2e16d0ba.fill-400x400-c50.jpg": {
+      "at": "2026-12-02T10:36:32+00:00",
+      "status": "robots_disallow"
+    },
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/E3_Twins_Cleanroom_Alt-01_copy.2e16d0ba.fill-400x400-c50.jpg": {
+      "at": "2026-12-02T10:36:32+00:00",
+      "status": "robots_disallow"
+    },
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/PIA26725.2e16d0ba.fill-512x288-c70.format-jpeg.jpg": {
+      "at": "2026-12-02T10:36:32+00:00",
+      "status": "robots_disallow"
+    },
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/1_SPHEREx_Cygnus_H.2e16d0ba.fill-512x288-c70.format-jpeg.jpg": {
+      "at": "2026-12-02T10:36:32+00:00",
+      "status": "robots_disallow"
+    },
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/PIA26748_figA.2e16d0ba.fill-512x288-c70.format-jpeg.jpg": {
+      "at": "2026-12-02T10:36:32+00:00",
+      "status": "robots_disallow"
+    },
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/Lyrid_slworking2_v.2e16d0ba.fill-512x288-c70.format-jpeg.jpg": {
+      "at": "2026-12-02T10:36:32+00:00",
+      "status": "robots_disallow"
+    },
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/Blood_Moon_Trevor_.2e16d0ba.fill-512x288-c70.format-jpeg.jpg": {
+      "at": "2026-12-02T10:36:32+00:00",
+      "status": "robots_disallow"
+    },
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/Andromeda_above_Mo.2e16d0ba.fill-512x288-c70.format-jpeg.jpg": {
+      "at": "2026-12-02T10:36:32+00:00",
+      "status": "robots_disallow"
+    },
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/M31_BlackHole_Wide.2e16d0ba.fill-512x288-c70.format-jpeg.jpg": {
+      "at": "2026-12-02T10:36:32+00:00",
+      "status": "robots_disallow"
+    },
+    "https://geodesy.science/ggos/products/earth-orientation-parameter-products/": {
+      "at": "2026-12-02T10:36:42+00:00",
+      "status": "ok",
+      "hash": "148568d44d23c48d21c35b986f51cfccf78225bfd12792d7cb7d1e83d775abec"
+    },
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/vk_may_shakebake.2e16d0ba.fill-400x400-c50.jpg": {
+      "at": "2026-12-02T10:36:42+00:00",
+      "status": "robots_disallow"
     }
   },
   "memory": [
-    {
-      "url": "http://cdaweb.gsfc.nasa.gov/images/search--white.svg",
-      "title": "search--white.svg",
-      "summary": "Title: search--white.svg URL Source: http://cdaweb.gsfc.nasa.gov/images/search--white.svg Final URL: https://cdaweb.gsfc.nasa.gov/images/search--white.svg Published Time: Tue, 20 Oct 2026 12:02:52 GMT Markdown Content: A 24x24 small image, likely a logo, icon or avatar",
-      "keywords": [
-        "search--white",
-        "svg",
-        "cdaweb",
-        "gov",
-        "gsfc",
-        "images",
-        "nasa",
-        "url",
-        "2026",
-        "24x24",
-        "avatar",
-        "content",
-        "final",
-        "gmt"
-      ],
-      "hash": "d5315208445d824dc68ec9b712befdb631a986fdc6556f68a7323733330cbe0a",
-      "learned_at": "2026-11-06T10:29:47+00:00"
-    },
-    {
-      "url": "http://ipnpr.jpl.nasa.gov/progress_report/42-196/196C.pdf",
-      "title": "The Planetary and Lunar Ephemerides DE430 and DE431",
-      "summary": "Title: The Planetary and Lunar Ephemerides DE430 and DE431 URL Source: http://ipnpr.jpl.nasa.gov/progress_report/42-196/196C.pdf Final URL: https://ipnpr.jpl.nasa.gov/progress_report/42-196/196C.pdf Published Time: Wed, 05 Mar 2014 01:17:23 GMT Number of Pages: 81 Markdown Content: 1 IPN Progress Report 42-196 • February 15, 2014 # The Planetary and Lunar Ephemerides # DE430 and DE431 William M. Folkner,* James G. Williams, † Dale H. Boggs, † Ryan S. Park,* and Petr Kuchynka* > * Mission Design and Navigation Section. > † Tracking Systems and Applications Section. > The research described in this publication was carried out by the Jet Propulsion Laboratory, California Institute of > Technology, under a contract with the National Aeronautics and Space Administration. © 2014 California Institute > of Technology. U.S. Government sponsorship acknowledged. > abstract. — The planetary and luna",
-      "keywords": [
-        "lunar",
-        "de430",
-        "de431",
-        "orbits",
-        "fitting",
-        "orbit",
-        "2014",
-        "42-196",
-        "accuracy",
-        "data",
-        "ephemerides",
-        "planetary",
-        "planets",
-        "spacecraft"
-      ],
-      "hash": "973662a0304157665b1206ce03bac79fb67e5fb8104a6e20da40a7ffbdfaa852",
-      "learned_at": "2026-11-06T10:32:08+00:00"
-    },
-    {
-      "url": "http://ipnpr.jpl.nasa.gov/progress_report/42-178/178C.pdf",
-      "title": "The Planetary and Lunar Ephemeris DE 421",
-      "summary": "Title: The Planetary and Lunar Ephemeris DE 421 URL Source: http://ipnpr.jpl.nasa.gov/progress_report/42-178/178C.pdf Final URL: https://ipnpr.jpl.nasa.gov/progress_report/42-178/178C.pdf Published Time: Thu, 21 Jan 2010 00:22:55 GMT Number of Pages: 34 Markdown Content: 1 IPN Progress Report 42-178 • August 15, 2009 # The Planetary and Lunar Ephemeris DE 421 William M. Folkner,* James G. Williams, † and Dale H. Boggs † > * Guidance, Navigation, and Control Section. > † Tracking Systems and Applications Section. > 1W. M. Folkner, E. M. Standish, J. G. Williams, and D. H. Boggs, “Planetary and Lunar Ephemeris DE 418,” JPL Interof - > fice Memorandum 343R-07-005 (internal document), Jet Propulsion Laboratory, Pasadena, California, 2007. > The research described in this publication was carried out by the Jet Propulsion Laboratory, California Institute of > Technology, under a contract with ",
-      "keywords": [
-        "lunar",
-        "421",
-        "ephemeris",
-        "planetary",
-        "orbit",
-        "orbits",
-        "42-178",
-        "accuracy",
-        "california",
-        "data",
-        "jpl",
-        "mars",
-        "ranging",
-        "space"
-      ],
-      "hash": "3aaa20a413a5df8f2f8c73b0571eac28a895693fc27ac321a40a95c394d793cf",
-      "learned_at": "2026-11-06T10:32:14+00:00"
-    },
-    {
-      "url": "https://heliophysicsdata.gsfc.nasa.gov/",
-      "title": "Heliophysics Data Portal- Solar Space Physics Product Finder",
-      "summary": "Title: Heliophysics Data Portal- Solar Space Physics Product Finder URL Source: https://heliophysicsdata.gsfc.nasa.gov/ Final URL: https://heliophysicsdata.gsfc.nasa.gov/websearch/dispatcher Markdown Content: | Title | [![Image 1](https://heliophysicsdata.gsfc.nasa.gov/websearch/images/close-icon.gif)](https://heliophysicsdata.gsfc.nasa.gov/websearch/dispatcher#) | | :--- | ---: | | Text | | Title | | :--- | | Text | [![Image 2: NASA Logo, National Aeronautics and Space Administration](https://heliophysicsdata.gsfc.nasa.gov/websearch/images/gsfc.gif)](http://spdf.gsfc.nasa.gov/) * [+ Visit NASA.gov](https://www.nasa.gov/) * [+ Web Services API for HDP](https://heliophysicsdata.gsfc.nasa.gov/WebServices/) ![Image 3](https://heliophysicsdata.gsfc.nasa.gov/websearch/images/vspo-header.jpg)[![Image 4](https://heliophysicsdata.gsfc.nasa.gov/websearch/images/vspo-header-right.gif)](http://www.",
-      "keywords": [
-        "nasa",
-        "https",
-        "gov",
-        "gsfc",
-        "heliophysicsdata",
-        "websearch",
-        "image",
-        "images",
-        "dispatcher",
-        "gif",
-        "png",
-        "---",
-        "element",
-        "restriction"
-      ],
-      "hash": "debc371df4ddddaae1ecab697e6b9a3c242e72470d66c4e18f912c9fe10c3738",
-      "learned_at": "2026-11-06T17:39:26+00:00"
-    },
-    {
-      "url": "https://spdf.gsfc.nasa.gov/pub/data/imap/",
-      "title": "Index of /pub/data/imap",
-      "summary": "Title: Index of /pub/data/imap URL Source: https://spdf.gsfc.nasa.gov/pub/data/imap/ Markdown Content: | [Name](https://spdf.gsfc.nasa.gov/pub/data/imap/?C=N;O=D) | [Last modified](https://spdf.gsfc.nasa.gov/pub/data/imap/?C=M;O=A) | [Size](https://spdf.gsfc.nasa.gov/pub/data/imap/?C=S;O=A) | | --- | --- | --- | | [Parent Directory](https://spdf.gsfc.nasa.gov/pub/data/) | | - | | [00readme.txt](https://spdf.gsfc.nasa.gov/pub/data/imap/00readme.txt) | 2026-09-16 12:28 | 5.4K | | [codice/](https://spdf.gsfc.nasa.gov/pub/data/imap/codice/) | 2026-07-29 00:05 | - | | [coho1hr_magplasma/](https://spdf.gsfc.nasa.gov/pub/data/imap/coho1hr_magplasma/) | 2026-10-08 13:57 | - | | [documents/](https://spdf.gsfc.nasa.gov/pub/data/imap/documents/) | 2026-07-29 14:11 | - | | [ephemeris/](https://spdf.gsfc.nasa.gov/pub/data/imap/ephemeris/) | 2026-11-02 01:24 | - | | [glows/](https://spdf.gsfc.nasa.gov",
-      "keywords": [
-        "data",
-        "pub",
-        "gov",
-        "gsfc",
-        "https",
-        "imap",
-        "nasa",
-        "spdf",
-        "2026-07-29",
-        "---",
-        "2026-11-04",
-        "00readme",
-        "codice",
-        "coho1hr_magplasma"
-      ],
-      "hash": "69892c1b09f279c60b3a8aa7c06bf18ef918eac2e9175d3119c0e3fb5e9975c5",
-      "learned_at": "2026-11-06T17:39:28+00:00"
-    },
-    {
-      "url": "http://cdaweb.gsfc.nasa.gov/cdaweb/lunar/](http:/cdaweb.gsfc.nasa.gov/cdaweb/lunar/)",
-      "title": "404 Not Found",
-      "summary": "Title: 404 Not Found URL Source: http://cdaweb.gsfc.nasa.gov/cdaweb/lunar/](http:/cdaweb.gsfc.nasa.gov/cdaweb/lunar/) Final URL: https://cdaweb.gsfc.nasa.gov/cdaweb/lunar/](http:/cdaweb.gsfc.nasa.gov/cdaweb/lunar/) Warning: Target URL returned error 404: Not Found Markdown Content: # Not Found The requested URL was not found on this server.",
-      "keywords": [
-        "cdaweb",
-        "found",
-        "gov",
-        "gsfc",
-        "lunar",
-        "nasa",
-        "url",
-        "http",
-        "404",
-        "content",
-        "error",
-        "final",
-        "https",
-        "markdown"
-      ],
-      "hash": "c37fb37ee668ab20049774328a3a7dc6059563298a4116c1bdd334b2e17c7305",
-      "learned_at": "2026-11-06T17:39:29+00:00"
-    },
     {
       "url": "https://spdf.gsfc.nasa.gov/pub",
       "title": "Index of /pub",
@@ -28641,6 +28587,144 @@
       ],
       "hash": "73c9201d5ee34e8c1dbb98daf8d719cfe1422792c0d157389a3d82e43424c952",
       "learned_at": "2026-12-01T11:56:57+00:00"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2015/12/15-239c.jpg?w=1024",
+      "title": "15-239c.jpg",
+      "summary": "Title: 15-239c.jpg URL Source: https://www.nasa.gov/wp-content/uploads/2015/12/15-239c.jpg?w=1024 Published Time: Wed, 02 Dec 2026 10:36:10 GMT Markdown Content: A scatter plot of temperature increase (in degrees F) between 1970 and 2018",
+      "keywords": [
+        "15-239c",
+        "jpg",
+        "1024",
+        "1970",
+        "2015",
+        "2018",
+        "2026",
+        "between",
+        "content",
+        "dec",
+        "degrees",
+        "gmt",
+        "gov",
+        "https"
+      ],
+      "hash": "55491cd57e13f80218399dace73f79412da18d77dc3fc61f719c1774edd8745f",
+      "learned_at": "2026-12-02T10:36:14+00:00"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/03/exp01-portrait.jpg?w=1024",
+      "title": "exp01-portrait.jpg",
+      "summary": "Title: exp01-portrait.jpg URL Source: https://www.nasa.gov/wp-content/uploads/2023/03/exp01-portrait.jpg?w=1024 Published Time: Wed, 02 Dec 2026 10:36:16 GMT Markdown Content: several astronauts in white spacesuits sit together and there is a row of flags placed below them",
+      "keywords": [
+        "exp01-portrait",
+        "jpg",
+        "1024",
+        "2023",
+        "2026",
+        "astronauts",
+        "below",
+        "content",
+        "dec",
+        "flags",
+        "gmt",
+        "gov",
+        "https",
+        "markdown"
+      ],
+      "hash": "76d46e0f11f8a9734ffc0317e4662cc22154ea703b7623a2622c5576292565fc",
+      "learned_at": "2026-12-02T10:36:18+00:00"
+    },
+    {
+      "url": "https://www.nature.com/nature-research/open-access/guided-open-access",
+      "title": "Open access at Nature Portfolio",
+      "summary": "Title: Open access at Nature Portfolio URL Source: https://www.nature.com/nature-research/open-access/guided-open-access Final URL: https://www.nature.com/nature-portfolio/for-authors/openaccess Markdown Content: Open-access publishing makes research available to anyone, anywhere, from the moment it is published. Readers do not need a subscription to read, use and build on the work, subject to the terms of the licence chosen for the article. Nature Portfolio offers open-access publishing options across a wide range of journals, helping authors meet funder requirements, increase accessibility and support open research. ### Why choose open access at Nature Portfolio? * **Immediate access for readers.** Your article is available online when published, without readers needing a subscription to access it. * **Greater opportunities for discovery and reuse.** Open-access research can be shared,",
+      "keywords": [
+        "open-access",
+        "www",
+        "com",
+        "https",
+        "nature",
+        "open",
+        "access",
+        "journals",
+        "research",
+        "springernature",
+        "available",
+        "policies",
+        "portfolio",
+        "readers"
+      ],
+      "hash": "addb88840de7c38034cbda1d7738b0eab46b5ea29aa46d81e4b2db8c78c70216",
+      "learned_at": "2026-12-02T10:36:22+00:00"
+    },
+    {
+      "url": "https://www.springernature.com/gp/open-research/institutional-agreements",
+      "title": "Open access agreements | Open science",
+      "summary": "Title: Open access agreements | Open science URL Source: https://www.springernature.com/gp/open-research/institutional-agreements Final URL: https://www.springernature.com/gp/open-science/oa-agreements Markdown Content: ## Your privacy, your choice We use essential cookies to make sure the site can function. We also use optional cookies for advertising, personalisation of content, usage analysis, and social media, as well as to allow video information to be shared for both marketing, analytics and editorial purposes. By accepting optional cookies, you consent to the processing of your personal data - including transfers to third parties. Some third parties are outside of the European Economic Area, with varying standards of data protection. See our [privacy policy](https://www.springernature.com/gp/legal/privacy-statement/11033522) for more information on the use of your personal data. M",
+      "keywords": [
+        "https",
+        "com",
+        "springernature",
+        "www",
+        "cookies",
+        "nature",
+        "open",
+        "open-science",
+        "springer",
+        "data",
+        "information",
+        "optional",
+        "reviewers",
+        "science"
+      ],
+      "hash": "8b5257c46e689d84db1690aa52f4e195093e6c3f4e23fcae52399d893355a19c",
+      "learned_at": "2026-12-02T10:36:26+00:00"
+    },
+    {
+      "url": "http://www.nature.com/info/privacy.html](https://www.nature.com/info/privacy.html)",
+      "title": "Privacy Policy | Nature Info",
+      "summary": "Title: Privacy Policy | Nature Info URL Source: http://www.nature.com/info/privacy.html](https:/www.nature.com/info/privacy.html) Final URL: https://www.nature.com/info/privacy Markdown Content: This policy was last updated on 1 December 2026. This is the privacy policy (“policy”) for nature.com which is run and provided by Springer Nature Limited (**we, us**and**our**). Springer Nature Limited is located at The Campus, 4 Crinan Street, London N1 9XW. We can also be contacted at[feedback@nature.com](mailto:feedback@nature.com). We will only use the personal data gathered over this website as set out in this policy. Below you will find information on how we use your personal data, for which purposes your personal data is used, with whom it is shared and what control and information rights you may have. ## I. Summary of our processing activities We publish scholarly journals, books, news a",
+      "keywords": [
+        "nature",
+        "data",
+        "information",
+        "com",
+        "personal",
+        "policy",
+        "privacy",
+        "content",
+        "info",
+        "use",
+        "website",
+        "assistant",
+        "limited",
+        "may"
+      ],
+      "hash": "d76a13451bf3e847434f05aef0615889b83e90194503bcbdada37ca6bb147968",
+      "learned_at": "2026-12-02T10:36:31+00:00"
+    },
+    {
+      "url": "https://geodesy.science/ggos/products/earth-orientation-parameter-products/",
+      "title": "Earth Orientation Parameters – Earth's Rotation & Orientation",
+      "summary": "Title: Earth Orientation Parameters – Earth's Rotation & Orientation URL Source: https://geodesy.science/ggos/products/earth-orientation-parameter-products/ Markdown Content: * [Link to LinkedIn](https://www.linkedin.com/company/iag-geodesy/ \"Link to LinkedIn\") * [Link to Youtube](https://youtube.com/@iag-ggos \"Link to Youtube\") * [Link to Facebook](https://www.facebook.com/InternationalAssociationOfGeodesy \"Link to Facebook\") * [Link to Instagram](https://www.instagram.com/iag_geodesy/ \"Link to Instagram\") * [Link to X](https://twitter.com/iag_geodesy \"Link to X\") * [Link to Telegram](https://t.me/iag_geodesy \"Link to Telegram\") * [Link to Behance](https://bsky.app/profile/iag-ggos.bsky.social \"Link to Behance\") * [Link to Rss this site](https://geodesy.science/feed/ \"Link to Rss this site\") * [Link to Mail](https://geodesy.science/contact/ \"Link to Mail\") * [NEWS](https://geodesy.scien",
+      "keywords": [
+        "https",
+        "geodesy",
+        "science",
+        "link",
+        "iag",
+        "events",
+        "news",
+        "com",
+        "member",
+        "jobs",
+        "data",
+        "earth",
+        "facebook",
+        "iag_geodesy"
+      ],
+      "hash": "148568d44d23c48d21c35b986f51cfccf78225bfd12792d7cb7d1e83d775abec",
+      "learned_at": "2026-12-02T10:36:42+00:00"
     }
   ],
   "failures": [
@@ -28831,6 +28915,32 @@
     }
   ],
   "events": [
+    {
+      "at": "2026-12-02T10:36:42+00:00",
+      "kind": "core_promoted",
+      "message": "Promoted evolved core v89",
+      "baseline": 0.944444,
+      "candidate": 0.944444,
+      "hosts": 24,
+      "genome": {
+        "query_weight": 3.0,
+        "trusted_bonus": 8.0,
+        "https_bonus": 0.2,
+        "title_bonus": 2.0,
+        "keyword_bonus": 2.0,
+        "summary_bonus": 1.0,
+        "keyword_min": 3,
+        "answer_top": 4,
+        "summary_chars": 360
+      }
+    },
+    {
+      "at": "2026-12-02T10:36:42+00:00",
+      "kind": "crawl",
+      "message": "Crawl cycle learned 6 new pages",
+      "attempted": 24,
+      "frontier": 2480
+    },
     {
       "at": "2026-12-01T11:56:57+00:00",
       "kind": "core_unchanged",
@@ -29741,28 +29851,13 @@
       "message": "Crawl cycle learned 8 new pages",
       "attempted": 14,
       "frontier": 2500
-    },
-    {
-      "at": "2026-11-15T02:51:34+00:00",
-      "kind": "core_unchanged",
-      "message": "No candidate beat the current core",
-      "score": 0.944444,
-      "hosts": 24,
-      "candidate_errors": []
-    },
-    {
-      "at": "2026-11-15T02:51:34+00:00",
-      "kind": "crawl",
-      "message": "Crawl cycle learned 8 new pages",
-      "attempted": 15,
-      "frontier": 2496
     }
   ],
   "metrics": {
-    "successful_fetches": 1957,
+    "successful_fetches": 1963,
     "failed_fetches": 37,
     "duplicate_pages": 2,
-    "candidate_promotions": 87,
+    "candidate_promotions": 88,
     "candidate_rejections": 214
   },
   "core_genome": {
@@ -29791,15 +29886,15 @@
     "nature.com",
     "science.org",
     "www.jpl.nasa.gov",
-    "science.nasa.gov",
     "www.nasa.gov",
+    "science.nasa.gov",
     "ssd.jpl.nasa.gov",
     "www.sebi.gov.in",
     "pds.nasa.gov",
-    "assets.science.nasa.gov",
     "pds-geosciences.wustl.edu",
     "ilrs.gsfc.nasa.gov",
-    "ssd-api.jpl.nasa.gov",
-    "spaceplace.nasa.gov"
+    "spaceplace.nasa.gov",
+    "pds.jpl.nasa.gov",
+    "pds-ppi.igpp.ucla.edu"
   ]
 }
