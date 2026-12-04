@@ -1,21 +1,12 @@
 {
   "schema": 2,
-  "generation": 307,
+  "generation": 308,
   "core_version": 90,
-  "runs": 306,
-  "pages_learned": 1987,
-  "last_run": "2026-12-04T17:05:23+00:00",
+  "runs": 307,
+  "pages_learned": 1993,
+  "last_run": "2026-12-04T23:52:01+00:00",
   "last_model_mutation": "2026-09-26T11:52:50+00:00",
   "frontier": [
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/vk-april-2024.2e16d0ba.fill-400x400-c50.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/PIA25968.06aa0c6c.fill-400x400-c50.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/Sol322B_DeckPan_crop-PIA07372.2e16d0ba.fill-400x400-c50.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/November_von_Karman.2e16d0ba.fill-400x400-c50.jpg",
-    "https://solicitation.nasaprs.com/ROSES2025",
-    "https://solicitation.nasaprs.com/ROSES2025table2",
-    "https://solicitation.nasaprs.com/ROSES2025table3",
-    "https://www.epa.gov/",
-    "https://www.waterboards.ca.gov/losangeles/",
     "https://geodesy.science/ggos/products/terrestrial-reference-frame/",
     "https://www.communicatemagazine.com/article/employer-brand-management-awards-2025-winners-announced/",
     "https://idp.springer.com/auth/personal/springernature?redirect_uri=https%3A%2F%2Flink.springer.com%2F",
@@ -73,7 +64,10 @@
     "https://d2pn8kiwq2w21t.cloudfront.net/images/laurenberger_portrait.width-640.jpg",
     "https://d2pn8kiwq2w21t.cloudfront.net/images/heatherlethcoe_action.width-640.jpg",
     "https://d2pn8kiwq2w21t.cloudfront.net/images/euclid20170509-full.height-1024.jpg",
-    "http://www.scientificamerican.com/",
+    "https://natureconferences.streamgo.live/the-human-mind-and-society-in-the-ai-era/lobby",
+    "https://natureconferences.streamgo.live/the-human-mind-and-society-in-the-ai-era/lobby",
+    "https://natureconferences.streamgo.live/ai-for-sustainable-materials/lobby",
+    "https://natureconferences.streamgo.live/the-human-mind-and-society-in-the-ai-era/lobby",
     "http://www.naturechina.com/",
     "http://www.msss.com/mars_images/moc/dec00_seds/",
     "http://www.nasaimages.org/",
@@ -156,10 +150,10 @@
     "https://curl.haxx.se/download.html",
     "https://www.spitzer.caltech.edu/",
     "https://esahubble.org/images/heic1215a/",
-    "https://natureconferences.streamgo.live/the-human-mind-and-society-in-the-ai-era/lobby",
-    "https://natureconferences.streamgo.live/the-human-mind-and-society-in-the-ai-era/lobby",
-    "https://natureconferences.streamgo.live/ai-for-sustainable-materials/lobby",
-    "https://natureconferences.streamgo.live/the-human-mind-and-society-in-the-ai-era/lobby",
+    "https://en.wikipedia.org/wiki/Main_Page",
+    "https://bkg.bund.de/en/bkg/events/ilrs-workshop",
+    "https://itrf.ign.fr/en/homepage",
+    "http://www.scientificamerican.com/",
     "http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=search&term=Alexandra+Witze",
     "http://www.ftc.gov/ogc/coppa1.htm",
     "http://www.section508.gov/",
@@ -173,6 +167,7 @@
     "http://www.youronlinechoices.com/uk/opt-out-help](http://www.youronlinechoices.com/uk/opt-out-help)",
     "http://www.adobe.com/products/acrobat/alternate.html",
     "http://www.palgrave.com/",
+    "http://planetarynames.wr.usgs.gov/Page/MOON/target",
     "https://en.wikipedia.org/wiki/Gregorian_calendar",
     "https://en.wikipedia.org/wiki/Gregorian_calendar](https://en.wikipedia.org/wiki/Gregorian_calendar)",
     "https://doi.org/10.3847/1538-3881/abd414",
@@ -186,7 +181,6 @@
     "https://doi.org/10.1016/j.actaastro.2016.04.026",
     "https://universe-of-learning.org/home",
     "https://arc.aiaa.org/doi/abs/10.2514/6.2018-0200",
-    "https://en.wikipedia.org/wiki/Main_Page",
     "https://geographiclib.sourceforge.io/cgi-bin/GeoidEval",
     "https://gmpg.org/xfn/11",
     "https://doi.org/10.1007/s10569-017-9805-5",
@@ -223,7 +217,6 @@
     "https://d2pn8kiwq2w21t.cloudfront.net/documents/February_2025_Monthly_PDF_.pdf",
     "https://d2pn8kiwq2w21t.cloudfront.net/documents/Universe_-_January_2025.pdf",
     "https://bkg.bund.de/en/das-bkg/veranstaltungen/ilrs-workshop/abstract-submission",
-    "https://bkg.bund.de/en/bkg/events/ilrs-workshop",
     "https://darts.isas.jaxa.jp/missions/akatsuki/index_en.html",
     "https://d2pn8kiwq2w21t.cloudfront.net/documents/2023-annual-report.pdf",
     "https://d2pn8kiwq2w21t.cloudfront.net/documents/AnnualReport2021.pdf",
@@ -247,12 +240,10 @@
     "https://lnkd.in/p/e6RgmTDC",
     "https://**/",
     "https://pwp.cityofpasadena.net/",
-    "https://itrf.ign.fr/en/homepage",
     "https://dtrf.dgfi.tum.de/en/",
     "https://spherex.caltech.edu/",
     "https://ec.europa.eu/consumers/odr/.",
     "http://astrogeology.usgs.gov/Projects/PlanetaryMapping/VenusMappers/TOC.html",
-    "http://planetarynames.wr.usgs.gov/Page/MOON/target",
     "http://planetarydata.org/",
     "http://announcements.surf.caltech.edu/index.cfm?event=ShowAOPublicList&type=SURF&formType=AO_JPL",
     "http://sat.gov.in/scripts/showdailyboard.asp",
@@ -292,21 +283,6 @@
     "http://webaim.org/intro/",
     "http://pa11y.org/",
     "http://wms.lroc.asu.edu/lroc/view_rdr/WAC_HAPKE_NORMALIZED",
-    "https://info.arxiv.org/about/accessibility.html",
-    "https://info.arxiv.org/help/index.html",
-    "https://info.arxiv.org/help/submit_tex.html",
-    "https://info.arxiv.org/help/submit_pdf.html",
-    "https://info.arxiv.org/help/submit_legacy_differences.html",
-    "https://info.arxiv.org/help/faq/index.html",
-    "https://info.arxiv.org/help/submit_status.html",
-    "https://info.arxiv.org/help/ancillary_files.html",
-    "https://info.arxiv.org/help/physics/index.html",
-    "https://info.arxiv.org/help/math/index.html",
-    "https://info.arxiv.org/help/cs/index.html",
-    "https://info.arxiv.org/help/q-bio/index.html",
-    "https://info.arxiv.org/help/q-fin/index.html",
-    "https://info.arxiv.org/help/statistics/index.html",
-    "https://info.arxiv.org/help/eess/index.html",
     "https://info.arxiv.org/help/econ/index.html",
     "https://info.arxiv.org/about/people/institutions_advisory_council.html",
     "https://info.arxiv.org/about/membership.html",
@@ -2503,7 +2479,34 @@
     "https://info.arxiv.org/help/policies/privacy_policy.html",
     "https://info.arxiv.org/help/policies/submission_agreement.html",
     "https://info.arxiv.org/help/policies/identity_and_affiliation.html",
-    "https://arxiv-org.atlassian.net/servicedesk/customer/portal/12/group/19/create/109"
+    "https://arxiv-org.atlassian.net/servicedesk/customer/portal/12/group/19/create/109",
+    "https://info.arxiv.org/about/accessible_HTML.html",
+    "https://info.arxiv.org/about/accessibility_research_report.html",
+    "https://info.arxiv.org/about/accessibility_terms.html",
+    "https://arxiv.org/abs/2402.08954",
+    "https://info.arxiv.org/help/arxiv_identifier_for_services.html",
+    "https://info.arxiv.org/help/submit_tex.html",
+    "https://info.arxiv.org/help/submit_pdf.html",
+    "https://info.arxiv.org/help/submit_legacy_differences.html",
+    "https://info.arxiv.org/help/faq/index.html",
+    "https://info.arxiv.org/help/submit_status.html",
+    "https://info.arxiv.org/help/ancillary_files.html",
+    "https://info.arxiv.org/help/physics/index.html",
+    "https://info.arxiv.org/help/math/index.html",
+    "https://info.arxiv.org/help/cs/index.html",
+    "https://info.arxiv.org/help/q-bio/index.html",
+    "https://info.arxiv.org/help/q-fin/index.html",
+    "https://info.arxiv.org/help/statistics/index.html",
+    "https://info.arxiv.org/help/eess/index.html",
+    "https://nspires.nasaprs.com/external/solicitations/solicitationAmmendments.do?solId=%7B2A1D139B-B9C7-CE8C-2E81-223FD08460F9%7D",
+    "https://nspires.nasaprs.com/external/viewrepositorydocument?cmdocumentid=1090972&solicitationId=%7B2A1D139B-B9C7-CE8C-2E81-223FD08460F9%7D&viewSolicitationDocument=1",
+    "https://www.nasa.gov/grants-policy-and-compliance-team/",
+    "https://nspires.nasaprs.com/external/viewrepositorydocument?cmdocumentid=1067062&solicitationId=%7B2A1D139B-B9C7-CE8C-2E81-223FD08460F9%7D&viewSolicitationDocument=1",
+    "https://nspires.nasaprs.com/external/solicitations/summary.do?solId=%7B2A1D139B-B9C7-CE8C-2E81-223FD08460F9%7D&method=init",
+    "https://solicitation.nasaprs.com/NNH25ZDA001N-HWOPSI",
+    "https://solicitation.nasaprs.com/ROSES2025table3",
+    "https://www.epa.gov/themes/epa_theme/images/us_flag_small.png",
+    "https://www.waterboards.ca.gov/images/cagov-logo-white.svg"
   ],
   "visited": {
     "https://www.isro.gov.in/": {
@@ -15088,147 +15091,55 @@
       "at": "2026-12-04T17:06:14+00:00",
       "status": "ok",
       "hash": "e74d893bf5525f79ef225699c7a71e17a49bdae45b2b2018ebcec6014edaa01a"
+    },
+    "https://info.arxiv.org/about/accessibility.html": {
+      "at": "2026-12-04T23:52:03+00:00",
+      "status": "ok",
+      "hash": "ff49e6badbf0edbec6b62ca7ea14fb34655bc551449b1a0e38c14915ab6631d7"
+    },
+    "https://info.arxiv.org/help/index.html": {
+      "at": "2026-12-04T23:52:04+00:00",
+      "status": "ok",
+      "hash": "92602176bfb8936c40cb2d019fff2edb781d2f3ccfaba856baeabc65f23216b0"
+    },
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/vk-april-2024.2e16d0ba.fill-400x400-c50.jpg": {
+      "at": "2026-12-04T23:52:05+00:00",
+      "status": "robots_disallow"
+    },
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/PIA25968.06aa0c6c.fill-400x400-c50.jpg": {
+      "at": "2026-12-04T23:52:05+00:00",
+      "status": "robots_disallow"
+    },
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/Sol322B_DeckPan_crop-PIA07372.2e16d0ba.fill-400x400-c50.jpg": {
+      "at": "2026-12-04T23:52:05+00:00",
+      "status": "robots_disallow"
+    },
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/November_von_Karman.2e16d0ba.fill-400x400-c50.jpg": {
+      "at": "2026-12-04T23:52:05+00:00",
+      "status": "robots_disallow"
+    },
+    "https://solicitation.nasaprs.com/ROSES2025": {
+      "at": "2026-12-04T23:52:07+00:00",
+      "status": "ok",
+      "hash": "8f98b5e74162458a4d3fea310581469c5c82ebd5550eff9529a9b0f6a2e029a4"
+    },
+    "https://solicitation.nasaprs.com/ROSES2025table2": {
+      "at": "2026-12-04T23:52:08+00:00",
+      "status": "ok",
+      "hash": "a338b6863f3f02a6268e02c765ceff828d1e259a3847cf6dd9bd551c114d59f5"
+    },
+    "https://www.epa.gov/": {
+      "at": "2026-12-04T23:52:11+00:00",
+      "status": "ok",
+      "hash": "c8e3a7de92791c46fd7eae4b1a31d43258416460d7c1472b772d89406fde8529"
+    },
+    "https://www.waterboards.ca.gov/losangeles/": {
+      "at": "2026-12-04T23:52:14+00:00",
+      "status": "ok",
+      "hash": "5a1b2f32136d565c399e8ebf8f85005694437d44136a0d7617b786a4cda9433b"
     }
   },
   "memory": [
-    {
-      "url": "https://history.nasa.gov/SP-424/sp424.htm",
-      "title": "History Publications and Resources - NASA",
-      "summary": "Title: History Publications and Resources - NASA URL Source: https://history.nasa.gov/SP-424/sp424.htm Final URL: https://www.nasa.gov/history/history-publications-and-resources/ Published Time: 2023-01-20T15:50:08Z Markdown Content: [![Image 10: NASA Logo](https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * Explore Search [![Image 11: NASA Logo](https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * News & Events ### [News & Events](https://www.nasa.gov/news/) * [News Releases](https://www.nasa.gov/2026-news-releases/) * [Recently Published](https://www.nasa.gov/news/recently-published/) * [Video Series on NASA+](https://plus.nasa.gov/series/) * [Podcasts & Audio](https://www.nasa.gov/podcasts-and-audio/) * [Blogs](https://www.nasa.gov/nasa-blogs/) * [Newsletters](https://www.nasa.gov/newsle",
-      "keywords": [
-        "nasa",
-        "gov",
-        "https",
-        "www",
-        "search",
-        "news",
-        "events",
-        "images",
-        "multimedia",
-        "science",
-        "history",
-        "image",
-        "plus",
-        "podcasts"
-      ],
-      "hash": "23e5581355ba37605a300153800fc19d00798204274171b18a6d79a0048af2fb",
-      "learned_at": "2026-11-07T08:51:24+00:00"
-    },
-    {
-      "url": "https://history.nasa.gov/SP-423/sp423.htm",
-      "title": "History Publications and Resources - NASA",
-      "summary": "Title: History Publications and Resources - NASA URL Source: https://history.nasa.gov/SP-423/sp423.htm Final URL: https://www.nasa.gov/history/history-publications-and-resources/ Published Time: 2023-01-20T15:50:08Z Markdown Content: [![Image 10: NASA Logo](https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * Explore Search [![Image 11: NASA Logo](https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * News & Events ### [News & Events](https://www.nasa.gov/news/) * [News Releases](https://www.nasa.gov/2026-news-releases/) * [Recently Published](https://www.nasa.gov/news/recently-published/) * [Video Series on NASA+](https://plus.nasa.gov/series/) * [Podcasts & Audio](https://www.nasa.gov/podcasts-and-audio/) * [Blogs](https://www.nasa.gov/nasa-blogs/) * [Newsletters](https://www.nasa.gov/newsle",
-      "keywords": [
-        "nasa",
-        "gov",
-        "https",
-        "www",
-        "search",
-        "news",
-        "events",
-        "images",
-        "multimedia",
-        "science",
-        "history",
-        "image",
-        "plus",
-        "podcasts"
-      ],
-      "hash": "e6a38832a628ba1dac1a06ed1a6d85bf7e819d95604ca66254cc58d2c707edf3",
-      "learned_at": "2026-11-07T08:51:28+00:00"
-    },
-    {
-      "url": "https://www.nasa.gov/live",
-      "title": "NASA Live - NASA",
-      "summary": "Title: NASA Live - NASA URL Source: https://www.nasa.gov/live Final URL: https://www.nasa.gov/live/ Published Time: 2022-12-07T13:25:24-05:00 Markdown Content: [![Image 1: NASA Logo](https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * Explore Search [![Image 2: NASA Logo](https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * News & Events ### [News & Events](https://www.nasa.gov/news/) * [News Releases](https://www.nasa.gov/2026-news-releases/) * [Recently Published](https://www.nasa.gov/news/recently-published/) * [Video Series on NASA+](https://plus.nasa.gov/series/) * [Podcasts & Audio](https://www.nasa.gov/podcasts-and-audio/) * [Blogs](https://www.nasa.gov/nasa-blogs/) * [Newsletters](https://www.nasa.gov/newsletters/) * [Social Media](https://www.nasa.gov/social-media/) * [Media Resour",
-      "keywords": [
-        "nasa",
-        "https",
-        "gov",
-        "www",
-        "search",
-        "news",
-        "science",
-        "live",
-        "events",
-        "images",
-        "multimedia",
-        "image",
-        "plus",
-        "podcasts"
-      ],
-      "hash": "75dad0d41dc7e052e6453578f0a7d57996b2c11dab6dd91b1753537da1da8e09",
-      "learned_at": "2026-11-07T08:51:29+00:00"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=5qqsMjy8Rx0",
-      "title": "Mission Overview: NASA's Perseverance Mars Rover",
-      "summary": "Title: Mission Overview: NASA's Perseverance Mars Rover URL Source: https://www.youtube.com/watch?v=5qqsMjy8Rx0 Warning: Target URL returned error 401: Unauthorized Markdown Content: Back [![Image 1](https://www.youtube.com/watch?v=5qqsMjy8Rx0)](https://www.youtube.com/ \"YouTube Home\") Skip navigation Search Search with your voice [](https://www.youtube.com/watch?v=5qqsMjy8Rx0) [Sign in](https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252Fwatch%253Fv%253D5qqsMjy8Rx0&hl=en&ec=65620) [![Image 2](https://www.youtube.com/watch?v=5qqsMjy8Rx0)](https://www.youtube.com/ \"YouTube Home\") [](https://www.youtube.com/watch?v=5qqsMjy8Rx0) [](https://www.youtube.com/watch?v=5qqsMjy8Rx0) [Video 2](https://www.youtube.com/watch",
-      "keywords": [
-        "youtube",
-        "com",
-        "https",
-        "watch",
-        "www",
-        "5qqsmjy8rx0",
-        "image",
-        "nasa",
-        "mars",
-        "perseverance",
-        "rover",
-        "ago",
-        "live",
-        "mission"
-      ],
-      "hash": "382feb75210a63f6cc4705fa175e6952ca45e0c789a0b57d5504182b3c1ee35f",
-      "learned_at": "2026-11-07T08:51:39+00:00"
-    },
-    {
-      "url": "https://i.ytimg.com/vi/OmKGvMp8rjs/hq720.jpg?sqp=-oaymwEnCOgCEMoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCK8DsgVgdtBnd0YxkgifPWlQrX3Q",
-      "title": "hq720.jpg",
-      "summary": "Title: hq720.jpg URL Source: https://i.ytimg.com/vi/OmKGvMp8rjs/hq720.jpg?sqp=-oaymwEnCOgCEMoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCK8DsgVgdtBnd0YxkgifPWlQrX3Q Markdown Content: This image depicts a person sitting on a blue couch",
-      "keywords": [
-        "hq720",
-        "jpg",
-        "-oaymwencogcemobsfryq4qpaxkiaruaaihcgahyaqhiaqoigbacgay4auab",
-        "aon4clck8dsgvgdtbnd0yxkgifpwlqrx3q",
-        "blue",
-        "com",
-        "content",
-        "couch",
-        "depicts",
-        "https",
-        "image",
-        "markdown",
-        "omkgvmp8rjs",
-        "person"
-      ],
-      "hash": "4c672e45b1fa4c69f848651852d63377d77d5d0b6c9967af3ea476219cb5eff3",
-      "learned_at": "2026-11-07T08:51:40+00:00"
-    },
-    {
-      "url": "https://www.jpl.nasa.gov/jpl-and-the-community/lecture-series/the-von-karman-lecture-series-2024/june-2024-nasa-in-your-home-how-space-based-technology-improves-our-daily-lives/",
-      "title": "June 2024 - NASA in Your Home: How Space-Based Technology Improves Our Daily Lives | NASA Jet Propulsion Laboratory (JPL)",
-      "summary": "Title: June 2024 - NASA in Your Home: How Space-Based Technology Improves Our Daily Lives | NASA Jet Propulsion Laboratory (JPL) URL Source: https://www.jpl.nasa.gov/jpl-and-the-community/lecture-series/the-von-karman-lecture-series-2024/june-2024-nasa-in-your-home-how-space-based-technology-improves-our-daily-lives/ Markdown Content: June 20 **Time:** 5 p.m. PDT (8 p.m. EDT; 0100 UTC) Did you know that the microchip in your cell phone’s camera was first developed at NASA’s Jet Propulsion Laboratory for use on spacecraft? The cell phone camera is one of many “spinoffs,” or commercialized products that incorporate NASA technology or expertise that benefit the general public. Spinoffs have been part of our lives for decades: improved GPS, assistive eyesight technology, advanced dental imaging, and even sophisticated videogame landscapes were all originally developed at JPL to study Earth a",
-      "keywords": [
-        "nasa",
-        "jpl",
-        "technology",
-        "live",
-        "camera",
-        "carbon",
-        "cell",
-        "developed",
-        "first",
-        "https",
-        "jet",
-        "june",
-        "laboratory",
-        "lives"
-      ],
-      "hash": "36d67b07c56a3278d778282ebb6f220dd0f1f8670d06f91b0d4c0f3bd88e8162",
-      "learned_at": "2026-11-07T15:17:40+00:00"
-    },
     {
       "url": "https://www.jpl.nasa.gov/jpl-and-the-community/lecture-series/the-von-karman-lecture-series-2024/july-2024-how-nasas-team-of-autonomous-mini-rovers-will-explore-the-moon/",
       "title": "July 2024 - How NASA’s Team of Autonomous Mini Rovers Will Explore the Moon | NASA Jet Propulsion Laboratory (JPL)",
@@ -28883,6 +28794,144 @@
       ],
       "hash": "e74d893bf5525f79ef225699c7a71e17a49bdae45b2b2018ebcec6014edaa01a",
       "learned_at": "2026-12-04T17:06:14+00:00"
+    },
+    {
+      "url": "https://info.arxiv.org/about/accessibility.html",
+      "title": "Accessibility - arXiv info",
+      "summary": "Title: Accessibility - arXiv info URL Source: https://info.arxiv.org/about/accessibility.html Markdown Content: [](https://github.com/arXiv/arxiv-docs/blob/develop/source/about/accessibility.md \"Edit this page\") Accessibility and access are not the same. Accessibility _ensures access regardless of disability_, and research is not truly open without it. arXiv can contribute to making academic publishing more accessible in several ways: We can make the content we host readable by screen readers and other technologies; we can promote and support discussions in the scientific community around the accessibility of research outputs; and we can help elevate the voices of scientists who directly face these barriers. Our current projects reflect these goals. ## Our Accessibility Projects ### Papers in HTML Format The request to offer arXiv-hosted papers in HTML format comes directly from scientis",
+      "keywords": [
+        "accessibility",
+        "arxiv",
+        "html",
+        "https",
+        "org",
+        "research",
+        "accessible",
+        "papers",
+        "content",
+        "info",
+        "make",
+        "open",
+        "barriers",
+        "community"
+      ],
+      "hash": "ff49e6badbf0edbec6b62ca7ea14fb34655bc551449b1a0e38c14915ab6631d7",
+      "learned_at": "2026-12-04T23:52:03+00:00"
+    },
+    {
+      "url": "https://info.arxiv.org/help/index.html",
+      "title": "arXiv Help Contents - arXiv info",
+      "summary": "Title: arXiv Help Contents - arXiv info URL Source: https://info.arxiv.org/help/index.html Published Time: Mon, 30 Nov 2026 19:25:10 GMT Markdown Content: - [x] - [x] [Skip to content](https://info.arxiv.org/help/index.html#arxiv-help-contents) [](https://arxiv.org/IgnoreMe)[![Image 1: archive](https://static.arxiv.org/static/design-system/latest/logos/arxiv-logo.svg)](https://arxiv.org/)[![Image 2: logo](https://info.arxiv.org/assets/arxiv-logo-one-color-white.svg)](https://arxiv.org/ \"arXiv info\") arXiv info arXiv Help Contents Initializing search [GitHub](https://github.com/arXiv/arxiv-docs \"Go to repository\") [![Image 3: logo](https://info.arxiv.org/assets/arxiv-logo-one-color-white.svg)](https://arxiv.org/ \"arXiv info\") arXiv info [GitHub](https://github.com/arXiv/arxiv-docs \"Go to repository\") * [Home](https://info.arxiv.org/index.html) * - [x] [About](https://info.arxiv.org/about/",
+      "keywords": [
+        "arxiv",
+        "https",
+        "org",
+        "info",
+        "html",
+        "help",
+        "index",
+        "governance",
+        "people",
+        "submit",
+        "advisory",
+        "github",
+        "council",
+        "image"
+      ],
+      "hash": "92602176bfb8936c40cb2d019fff2edb781d2f3ccfaba856baeabc65f23216b0",
+      "learned_at": "2026-12-04T23:52:04+00:00"
+    },
+    {
+      "url": "https://solicitation.nasaprs.com/ROSES2025",
+      "title": "NSPIRES - Solicitations Summary",
+      "summary": "Title: NSPIRES - Solicitations Summary URL Source: https://solicitation.nasaprs.com/ROSES2025 Final URL: https://nspires.nasaprs.com/external/solicitations/summary.do?solId={2A1D139B-B9C7-CE8C-2E81-223FD08460F9}&path=&method=init Markdown Content: [Scroll](https://nspires.nasaprs.com/external/solicitations/summary.do?solId={2A1D139B-B9C7-CE8C-2E81-223FD08460F9}&path=&method=init# \"Back to Top\") ## Research Opportunities in Space and Earth Sciences 2025 (ROSES-2025)[Close](https://nspires.nasaprs.com/external/solicitations/summary.do?solId={2A1D139B-B9C7-CE8C-2E81-223FD08460F9}&path=&method=init \"Close\") Number:**NNH25ZDA001N** Directorate:**Science Mission Directorate** Type:**NASA Research Announcement** Status:**Open** Dates ### Notices * NOTICE: Research security training required starting August 5, 2026. All PIs and any Co-Is that would spend ≥ 10% time on a proposed grants or cooper",
+      "keywords": [
+        "https",
+        "notice",
+        "nspires",
+        "research",
+        "com",
+        "nasaprs",
+        "solicitations",
+        "summary",
+        "training",
+        "2025",
+        "funding",
+        "lapse",
+        "nasa",
+        "roses-25"
+      ],
+      "hash": "8f98b5e74162458a4d3fea310581469c5c82ebd5550eff9529a9b0f6a2e029a4",
+      "learned_at": "2026-12-04T23:52:07+00:00"
+    },
+    {
+      "url": "https://solicitation.nasaprs.com/ROSES2025table2",
+      "title": "ROSES-2025 Table 2",
+      "summary": "Title: ROSES-2025 Table 2 URL Source: https://solicitation.nasaprs.com/ROSES2025table2 Final URL: https://nspires.nasaprs.com/external/viewrepositorydocument/cmdocumentid=1041497/solicitationId=%7b2A1D139B-B9C7-CE8C-2E81-223FD08460F9%7d/viewSolicitationDocument=1/Table%202%20ROSES-2025_Amend_84.html Published Time: Mon, 30 Dec 2024 18:51:29 GMT Markdown Content: ROSES-2025 TABLE 2: SOLICITED RESEARCH PROGRAMS (In (Step-2) Proposal Due Date Order) [1] APPENDIX PROGRAM NOI or Step-1 Due Date [2](Step-2) Proposal Due Date A.1[Earth Science Research Overview](https://nspires.nasaprs.com/external/viewrepositorydocument?cmdocumentid=1036498&solicitationId={B956BA32-22A3-1A3C-F9EE-0684736326E0}&viewSolicitationDocument=1)N/A N/A B.1[Heliophysics Research Program Overview](https://nspires.nasaprs.com/external/viewrepositorydocument?cmdocumentid=1036499&solicitationId={5F466EEA-6FC5-A5A1-F556-943",
+      "keywords": [
+        "com",
+        "https",
+        "nasaprs",
+        "external",
+        "nspires",
+        "research",
+        "cmdocumentid",
+        "solicitationid",
+        "viewrepositorydocument",
+        "viewsolicitationdocument",
+        "overview",
+        "2025",
+        "program",
+        "solicitations"
+      ],
+      "hash": "a338b6863f3f02a6268e02c765ceff828d1e259a3847cf6dd9bd551c114d59f5",
+      "learned_at": "2026-12-04T23:52:08+00:00"
+    },
+    {
+      "url": "https://www.epa.gov/",
+      "title": "U.S. Environmental Protection Agency | US EPA",
+      "summary": "Title: U.S. Environmental Protection Agency | US EPA URL Source: https://www.epa.gov/ Published Time: 2013-03-20T10:54:42-04:00 Markdown Content: [Skip to main content](https://www.epa.gov/#main) ![Image 1: U.S. flag](https://www.epa.gov/themes/epa_theme/images/us_flag_small.png) An official website of the United States government Here’s how you know Here’s how you know ![Image 2: Dot gov](https://www.epa.gov/themes/epa_theme/images/icon-dot-gov.svg) **Official websites use .gov** A **.gov** website belongs to an official government organization in the United States. ![Image 3: HTTPS](https://www.epa.gov/themes/epa_theme/images/icon-https.svg) **Secure .gov websites use HTTPS** A **lock** () or **https://** means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. [](https://www.epa.gov/ \"Home\")Menu Search Search * Environmental Top",
+      "keywords": [
+        "gov",
+        "https",
+        "epa",
+        "www",
+        "environmental-topics",
+        "environmental",
+        "regulations",
+        "laws",
+        "official",
+        "topics",
+        "compliance",
+        "enforcement",
+        "epa_theme",
+        "image"
+      ],
+      "hash": "c8e3a7de92791c46fd7eae4b1a31d43258416460d7c1472b772d89406fde8529",
+      "learned_at": "2026-12-04T23:52:11+00:00"
+    },
+    {
+      "url": "https://www.waterboards.ca.gov/losangeles/",
+      "title": "Home Page Los Angeles Regional Water Quality Control Board",
+      "summary": "Title: Home Page Los Angeles Regional Water Quality Control Board URL Source: https://www.waterboards.ca.gov/losangeles/ Markdown Content: [Skip to Main Content](https://www.waterboards.ca.gov/losangeles/#main-content) × Saving your location allows us to provide you with more relevant information. Set Location × Default High Contrast Reset Increase Font Size Font Decrease Font Size Font * [![Image 2: State of California](https://www.waterboards.ca.gov/images/cagov-logo-white.svg)](https://www.ca.gov/) * [![Image 3: CalEPA](https://www.waterboards.ca.gov/images/calepa_icon_white.png)](https://calepa.ca.gov/) * [About Us](https://www.waterboards.ca.gov/losangeles/about_us/) * [Contact Us](https://www.waterboards.ca.gov/losangeles/about_us/contact_us/) * [Subscribe](https://www.waterboards.ca.gov/resources/email_subscriptions/reg4_subscribe.html) * [Settings](https://www.waterboards.ca.gov/",
+      "keywords": [
+        "gov",
+        "https",
+        "www",
+        "waterboards",
+        "losangeles",
+        "html",
+        "index",
+        "board_info",
+        "about_us",
+        "font",
+        "board",
+        "calepa",
+        "image",
+        "images"
+      ],
+      "hash": "5a1b2f32136d565c399e8ebf8f85005694437d44136a0d7617b786a4cda9433b",
+      "learned_at": "2026-12-04T23:52:14+00:00"
     }
   ],
   "failures": [
@@ -29078,6 +29127,21 @@
     }
   ],
   "events": [
+    {
+      "at": "2026-12-04T23:52:14+00:00",
+      "kind": "core_unchanged",
+      "message": "No candidate beat the current core",
+      "score": 0.944444,
+      "hosts": 24,
+      "candidate_errors": []
+    },
+    {
+      "at": "2026-12-04T23:52:14+00:00",
+      "kind": "crawl",
+      "message": "Crawl cycle learned 6 new pages",
+      "attempted": 24,
+      "frontier": 2500
+    },
     {
       "at": "2026-12-04T17:06:14+00:00",
       "kind": "core_promoted",
@@ -29999,29 +30063,14 @@
       "message": "Crawl cycle learned 8 new pages",
       "attempted": 23,
       "frontier": 2486
-    },
-    {
-      "at": "2026-11-16T01:24:28+00:00",
-      "kind": "core_unchanged",
-      "message": "No candidate beat the current core",
-      "score": 0.944444,
-      "hosts": 24,
-      "candidate_errors": []
-    },
-    {
-      "at": "2026-11-16T01:24:28+00:00",
-      "kind": "crawl",
-      "message": "Crawl cycle learned 6 new pages",
-      "attempted": 24,
-      "frontier": 2473
     }
   ],
   "metrics": {
-    "successful_fetches": 1987,
+    "successful_fetches": 1993,
     "failed_fetches": 38,
     "duplicate_pages": 2,
     "candidate_promotions": 89,
-    "candidate_rejections": 216
+    "candidate_rejections": 217
   },
   "core_genome": {
     "query_weight": 3.0,
