@@ -1,18 +1,12 @@
 {
   "schema": 2,
-  "generation": 308,
+  "generation": 309,
   "core_version": 90,
-  "runs": 307,
-  "pages_learned": 1993,
-  "last_run": "2026-12-04T23:52:01+00:00",
+  "runs": 308,
+  "pages_learned": 1999,
+  "last_run": "2026-12-05T05:40:19+00:00",
   "last_model_mutation": "2026-09-26T11:52:50+00:00",
   "frontier": [
-    "https://geodesy.science/ggos/products/terrestrial-reference-frame/",
-    "https://www.communicatemagazine.com/article/employer-brand-management-awards-2025-winners-announced/",
-    "https://idp.springer.com/auth/personal/springernature?redirect_uri=https%3A%2F%2Flink.springer.com%2F",
-    "https://idp.springer.com/auth/personal/springernature?redirect_uri=https%3A%2F%2Flink.springer.com%2F",
-    "https://recruiter.naturecareers.com/",
-    "https://recruiter.naturecareers.com/",
     "https://www.fullstory.com/optout/",
     "https://www.criteo.com/privacy/",
     "https://www.instagram.com/reels/Dd_zDPwR7b5/",
@@ -68,6 +62,12 @@
     "https://natureconferences.streamgo.live/the-human-mind-and-society-in-the-ai-era/lobby",
     "https://natureconferences.streamgo.live/ai-for-sustainable-materials/lobby",
     "https://natureconferences.streamgo.live/the-human-mind-and-society-in-the-ai-era/lobby",
+    "https://www.itic.org/policy/accessibility/vpat",
+    "https://clasp.engin.umich.edu/research/theory-computational-methods/space-weather-modeling-framework/swmf-downloadable-software/](https://clasp.engin.umich.edu/research/theory-computational-methods/space-weather-modeling-framework/swmf-downloadable-software/)",
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/Caltech_5d27531cChristopherMi.2e16d0ba.fill-640x360-c100.jpg",
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/Caltech_5d27531cChristopherMi.2e16d0ba.fill-640x360-c100.jpg",
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/D2025_0714_RL0024757_Med.2e16d0ba.fill-640x360-c100.jpg",
+    "https://d2pn8kiwq2w21t.cloudfront.net/images/D2025_0714_RL0024757_Med.2e16d0ba.fill-640x360-c100.jpg",
     "http://www.naturechina.com/",
     "http://www.msss.com/mars_images/moc/dec00_seds/",
     "http://www.nasaimages.org/",
@@ -146,7 +146,6 @@
     "https://youtube.com/live/1JnQ27wN6cM",
     "https://www.w3.org/WAI/intro/aria.php",
     "https://www.w3.org/TR/WCAG22/",
-    "https://www.itic.org/policy/accessibility/vpat",
     "https://curl.haxx.se/download.html",
     "https://www.spitzer.caltech.edu/",
     "https://esahubble.org/images/heic1215a/",
@@ -243,6 +242,7 @@
     "https://dtrf.dgfi.tum.de/en/",
     "https://spherex.caltech.edu/",
     "https://ec.europa.eu/consumers/odr/.",
+    "https://doi.org/10.1029/2018GL077707",
     "http://astrogeology.usgs.gov/Projects/PlanetaryMapping/VenusMappers/TOC.html",
     "http://planetarydata.org/",
     "http://announcements.surf.caltech.edu/index.cfm?event=ShowAOPublicList&type=SURF&formType=AO_JPL",
@@ -283,30 +283,6 @@
     "http://webaim.org/intro/",
     "http://pa11y.org/",
     "http://wms.lroc.asu.edu/lroc/view_rdr/WAC_HAPKE_NORMALIZED",
-    "https://info.arxiv.org/help/econ/index.html",
-    "https://info.arxiv.org/about/people/institutions_advisory_council.html",
-    "https://info.arxiv.org/about/membership.html",
-    "https://info.arxiv.org/about/funding.html",
-    "https://info.arxiv.org/about/reports/index.html",
-    "http://svs.gsfc.nasa.gov/14811",
-    "http://svs.gsfc.nasa.gov/20400",
-    "http://svs.gsfc.nasa.gov/15114",
-    "http://svs.gsfc.nasa.gov/search?people=AJ+Christensen",
-    "http://svs.gsfc.nasa.gov/search?people=Joy+Ng",
-    "http://svs.gsfc.nasa.gov/search?people=Yingjuan+Ma",
-    "http://svs.gsfc.nasa.gov/vis/a000000/a005500/a005502/marsMagnetosphere_VelTracersExtended_9-6-2024a_jmag_normal_flightA_noAnnotation_4k_1080p30.mp4",
-    "http://svs.gsfc.nasa.gov/vis/a000000/a005500/a005502/marsMagnetosphere_VelTracersExtended_10-8-2024a_jmag_normal_flightB_noAnnotation_1080p30.mp4",
-    "https://doi.org/10.1029/2018GL077707",
-    "https://clasp.engin.umich.edu/research/theory-computational-methods/space-weather-modeling-framework/swmf-downloadable-software/](https://clasp.engin.umich.edu/research/theory-computational-methods/space-weather-modeling-framework/swmf-downloadable-software/)",
-    "http://svs.gsfc.nasa.gov/5425",
-    "http://svs.gsfc.nasa.gov/5196/",
-    "http://svs.gsfc.nasa.gov/20381/",
-    "http://svs.gsfc.nasa.gov/14217",
-    "http://svs.gsfc.nasa.gov/14202",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/Caltech_5d27531cChristopherMi.2e16d0ba.fill-640x360-c100.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/Caltech_5d27531cChristopherMi.2e16d0ba.fill-640x360-c100.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/D2025_0714_RL0024757_Med.2e16d0ba.fill-640x360-c100.jpg",
-    "https://d2pn8kiwq2w21t.cloudfront.net/images/D2025_0714_RL0024757_Med.2e16d0ba.fill-640x360-c100.jpg",
     "https://d2pn8kiwq2w21t.cloudfront.net/images/D2025_0715_RL0024765_Med-v2.2e16d0ba.fill-640x360-c100.jpg",
     "https://d2pn8kiwq2w21t.cloudfront.net/images/Matt_Wallace_2jOp16r.2e16d0ba.fill-640x360-c100.jpg",
     "https://d2pn8kiwq2w21t.cloudfront.net/documents/AR20_Sustainability_Addendum.pdf",
@@ -2506,7 +2482,27 @@
     "https://solicitation.nasaprs.com/NNH25ZDA001N-HWOPSI",
     "https://solicitation.nasaprs.com/ROSES2025table3",
     "https://www.epa.gov/themes/epa_theme/images/us_flag_small.png",
-    "https://www.waterboards.ca.gov/images/cagov-logo-white.svg"
+    "https://www.waterboards.ca.gov/images/cagov-logo-white.svg",
+    "https://info.arxiv.org/help/bulk_data_s3.html",
+    "https://info.arxiv.org/about/membership.html",
+    "https://info.arxiv.org/about/funding.html",
+    "https://info.arxiv.org/about/reports/index.html",
+    "http://svs.gsfc.nasa.gov/14802",
+    "http://svs.gsfc.nasa.gov/5502",
+    "http://svs.gsfc.nasa.gov/5514",
+    "http://svs.gsfc.nasa.gov/15114",
+    "http://svs.gsfc.nasa.gov/search?people=AJ+Christensen",
+    "http://svs.gsfc.nasa.gov/search?people=Joy+Ng",
+    "http://svs.gsfc.nasa.gov/search?people=Yingjuan+Ma",
+    "http://svs.gsfc.nasa.gov/vis/a000000/a005500/a005502/marsMagnetosphere_VelTracersExtended_9-6-2024a_jmag_normal_flightA_noAnnotation_4k_1080p30.mp4",
+    "http://svs.gsfc.nasa.gov/vis/a000000/a005500/a005502/marsMagnetosphere_VelTracersExtended_10-8-2024a_jmag_normal_flightB_noAnnotation_1080p30.mp4",
+    "http://svs.gsfc.nasa.gov/5425",
+    "http://svs.gsfc.nasa.gov/5196/",
+    "http://svs.gsfc.nasa.gov/20381/",
+    "http://svs.gsfc.nasa.gov/14217",
+    "http://svs.gsfc.nasa.gov/14202",
+    "https://geodesy.science/com3/",
+    "https://idp-personal-authenticator.springernature.com/gateway?response_type=code&redirect_uri=https%3A%2F%2Fidp.springernature.com%2Fauthed%2Fsso&state=4bcf38cc-890d-4209-8fc5-1774cbaa6324&target_redirect_uri=https%3A%2F%2Flink.springer.com%2F"
   ],
   "visited": {
     "https://www.isro.gov.in/": {
@@ -15137,147 +15133,47 @@
       "at": "2026-12-04T23:52:14+00:00",
       "status": "ok",
       "hash": "5a1b2f32136d565c399e8ebf8f85005694437d44136a0d7617b786a4cda9433b"
+    },
+    "https://info.arxiv.org/help/econ/index.html": {
+      "at": "2026-12-05T05:40:21+00:00",
+      "status": "ok",
+      "hash": "66b744a6b4fb26c398ea48a799c749c17a33283d1e0597893f6e462e1661bbf9"
+    },
+    "https://info.arxiv.org/about/people/institutions_advisory_council.html": {
+      "at": "2026-12-05T05:40:23+00:00",
+      "status": "ok",
+      "hash": "52e209851eed7b3181efb13c52d5cb9b3e0e409f4109ce4304b0b196cddce10f"
+    },
+    "http://svs.gsfc.nasa.gov/14811": {
+      "at": "2026-12-05T05:40:25+00:00",
+      "status": "ok",
+      "hash": "c3491a9f3f9ee168dfb19ca0d81e693d5f0276c180c5ccabfacc923cb7be3981"
+    },
+    "http://svs.gsfc.nasa.gov/20400": {
+      "at": "2026-12-05T05:40:31+00:00",
+      "status": "ok",
+      "hash": "1934a088c62c66e03646f2250a5dd86f1b2330782876a71661a790b5cd07e75d"
+    },
+    "https://geodesy.science/ggos/products/terrestrial-reference-frame/": {
+      "at": "2026-12-05T05:40:41+00:00",
+      "status": "ok",
+      "hash": "8e1cdae527e75f5019d610de15719c196b3c6927b84a205a624b4acb65f71ae1"
+    },
+    "https://www.communicatemagazine.com/article/employer-brand-management-awards-2025-winners-announced/": {
+      "at": "2026-12-05T05:40:41+00:00",
+      "status": "robots_disallow"
+    },
+    "https://idp.springer.com/auth/personal/springernature?redirect_uri=https%3A%2F%2Flink.springer.com%2F": {
+      "at": "2026-12-05T05:40:49+00:00",
+      "status": "ok",
+      "hash": "75ffa4efc591bc3deaab26f0c0497f46dc26a7d3407f3f79f7f63049bbf369f0"
+    },
+    "https://recruiter.naturecareers.com/": {
+      "at": "2026-12-05T05:40:49+00:00",
+      "status": "robots_disallow"
     }
   },
   "memory": [
-    {
-      "url": "https://www.jpl.nasa.gov/jpl-and-the-community/lecture-series/the-von-karman-lecture-series-2024/july-2024-how-nasas-team-of-autonomous-mini-rovers-will-explore-the-moon/",
-      "title": "July 2024 - How NASA’s Team of Autonomous Mini Rovers Will Explore the Moon | NASA Jet Propulsion Laboratory (JPL)",
-      "summary": "Title: July 2024 - How NASA’s Team of Autonomous Mini Rovers Will Explore the Moon | NASA Jet Propulsion Laboratory (JPL) URL Source: https://www.jpl.nasa.gov/jpl-and-the-community/lecture-series/the-von-karman-lecture-series-2024/july-2024-how-nasas-team-of-autonomous-mini-rovers-will-explore-the-moon/ Markdown Content: July 18 **Time:** 5 p.m. PDT (8 p.m. EDT; 0100 UTC) A team of rovers will soon be working together to explore the Moon – autonomously! NASA’s CADRE (Cooperative Autonomous Distributed Robotic Exploration) technology demonstration is sending three small rovers – each about the size of a carry-on suitcase – as an experiment to map and explore the lunar surface. The tech demo marks NASA’s first fully autonomous space mission involving multiple rovers working together. The solar-powered rovers will test novel, JPL-developed autonomy software, using it to elect a “leader,” ma",
-      "keywords": [
-        "nasa",
-        "jpl",
-        "cadre",
-        "rovers",
-        "autonomous",
-        "explore",
-        "comandur",
-        "croix",
-        "data",
-        "demo",
-        "each",
-        "https",
-        "investigator",
-        "jean-pierre"
-      ],
-      "hash": "a04940e479f40397a9cfddffe3ccd767c060d6f25b7d678651948ed542e81293",
-      "learned_at": "2026-11-07T15:17:44+00:00"
-    },
-    {
-      "url": "https://www.nasa.gov/apps/",
-      "title": "Mobile and Desktop Apps - NASA",
-      "summary": "Title: Mobile and Desktop Apps - NASA URL Source: https://www.nasa.gov/apps/ Published Time: 2014-12-08T21:48:13Z Markdown Content: [![Image 1: NASA Logo](https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * Explore Search [![Image 2: NASA Logo](https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * News & Events ### [News & Events](https://www.nasa.gov/news/) * [News Releases](https://www.nasa.gov/2026-news-releases/) * [Recently Published](https://www.nasa.gov/news/recently-published/) * [Video Series on NASA+](https://plus.nasa.gov/series/) * [Podcasts & Audio](https://www.nasa.gov/podcasts-and-audio/) * [Blogs](https://www.nasa.gov/nasa-blogs/) * [Newsletters](https://www.nasa.gov/newsletters/) * [Social Media](https://www.nasa.gov/social-media/) * [Media Resources](https://www.nasa.gov/ne",
-      "keywords": [
-        "nasa",
-        "gov",
-        "https",
-        "www",
-        "search",
-        "news",
-        "science",
-        "apps",
-        "events",
-        "images",
-        "multimedia",
-        "image",
-        "plus",
-        "podcasts"
-      ],
-      "hash": "869c19d1477d414026b5dee2e0a4fdff61708600e4d310308517f344c9cd5ab5",
-      "learned_at": "2026-11-07T15:17:45+00:00"
-    },
-    {
-      "url": "https://www.nasa.gov/podcasts/",
-      "title": "Podcasts - NASA",
-      "summary": "Title: Podcasts - NASA URL Source: https://www.nasa.gov/podcasts/ Markdown Content: [![Image 5: NASA Logo](https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * Explore Search [![Image 6: NASA Logo](https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * News & Events ### [News & Events](https://www.nasa.gov/news/) * [News Releases](https://www.nasa.gov/2026-news-releases/) * [Recently Published](https://www.nasa.gov/news/recently-published/) * [Video Series on NASA+](https://plus.nasa.gov/series/) * [Podcasts & Audio](https://www.nasa.gov/podcasts-and-audio/) * [Blogs](https://www.nasa.gov/nasa-blogs/) * [Newsletters](https://www.nasa.gov/newsletters/) * [Social Media](https://www.nasa.gov/social-media/) * [Media Resources](https://www.nasa.gov/news/media-contacts/) * [Events](https://www.nasa.",
-      "keywords": [
-        "nasa",
-        "gov",
-        "https",
-        "www",
-        "search",
-        "news",
-        "science",
-        "podcasts",
-        "events",
-        "images",
-        "multimedia",
-        "image",
-        "plus",
-        "aeronautics"
-      ],
-      "hash": "dd0e1ee3e672a221c9b0b5f394683daccc370f69cc8d58d0c0617a5e7f04ccd3",
-      "learned_at": "2026-11-07T15:17:51+00:00"
-    },
-    {
-      "url": "http://www.youtube.com/user/JPLnews?sub_confirmation=1",
-      "title": "NASA Jet Propulsion Laboratory",
-      "summary": "Title: NASA Jet Propulsion Laboratory URL Source: http://www.youtube.com/user/JPLnews?sub_confirmation=1 Final URL: https://www.youtube.com/user/JPLnews Warning: Target URL returned error 401: Unauthorized Markdown Content: Back [![Image 1](https://www.youtube.com/user/JPLnews)](https://www.youtube.com/ \"YouTube Home\") Skip navigation Search Search with your voice [](https://www.youtube.com/user/JPLnews) [Sign in](https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252Fuser%252FJPLnews%253Fsub_confirmation%253D1&hl=en&ec=65620) [![Image 2](https://www.youtube.com/user/JPLnews)](https://www.youtube.com/ \"YouTube Home\") [Home Home](https://www.youtube.com/ \"Home\")[Shorts Shorts](https://www.youtube.com/shorts/ \"Shorts",
-      "keywords": [
-        "com",
-        "youtube",
-        "https",
-        "www",
-        "jplnews",
-        "user",
-        "image",
-        "home",
-        "nasa",
-        "shorts",
-        "videos",
-        "jet",
-        "laboratory",
-        "propulsion"
-      ],
-      "hash": "b99f83c5dc4a9d8d6f60f8191d7ef5ccc17348c40dc01527c89d82c6aaf1f6ea",
-      "learned_at": "2026-11-07T15:18:07+00:00"
-    },
-    {
-      "url": "https://www.nature.com/documents/Press_release_archive_2006.zip",
-      "title": "www.nature.com/documents/Press_release_archive_2006.zip",
-      "summary": "PK\u0003\u0004\u0014\u0000\u0000\u0000\b\u0000�f\u000fO�eG��Q\u0000\u0000mn\u0000\u0000c\u0000\u0000\u00002006/A podcast for World Heart Day from Nature Clinical Practice and the World Heart Federation.pdfܺeT\\��6ڸK h�`!x��n��`��C�\u0004�\u0004w\u0002A��[p �\u0004wwwm<p�${�sv��������\u001a��5K�Ԭ�O�E�BL���� �jeup\u0014 ������Ȓ���I��\u0016d�h� 2!ca�#\u0003r\u00019��\u0014�XX��ɀ�� lL d@&UH\u00053\u001b+�\u0014�\u000e\u0019\u0017 \u0007\u0019��UO@\u0000 dk\u0002\u0019\u0006���\u0007 ��\u0011d�� ȁ����������Aca\u0006r�Fca�� ���7\u001a\u001b\u0007��i@��}� ��\u0005rs\u0001�Nc�\u0007�X������8~�������46��~�q���/;\u001b�o�p\u00009������\u001b���7\u001a\u0017\u0007�ozp����������w\u001ad���\u0017Ҋ��2\u0003��ܬ�ѸX����_m��hha rDC�8� ���Xٙ^8�\\ ����I��Ι�\u0005b32e&i[S;2��E1 >\u0016�AX$D���b�\"ܢ����ON�l\\b,b�\u0002| ,�l� ,b\"l��\u0010a\u0013\u0016\u0011a�\u0012\u0017\u0013\u0015c\u0011e���\u0004r <8,������O�dFC��\u0012W�@C��wY�~.���\u0001�5s6'c\u0001r2IXX;� �$� �Ab c;\u0013\u0010�4\u0019� !ˆ���I���]@���\u0011dh\u0003q�\u0019#\u0003\u0003\u0003�Lmxu��h�t(�K\u0002�7���D(��eF\u0006��&gJ\u00078��h��Dd��d�]��2�M�h�%h+h�oD�\u0010\b`8�lF��V��]�ik ��-��͘�H�1714x�\u000e5\"'d ��\b\u0015u�F8\u0001pl�\u0006\u0000\u0003�bOЀ� Y��d��J\u0018��R� gC\u0013CgC2� \u0006~ah\u0006r\"��QV��\u00071�B���~T�\u0019\u001a���� ,��ג��_��:�ًع�< ��\u0002$��\u0006�Az:�l��)jg� �r�\u0001��[2 �g��3c�����8~f�?� �\u0007� g��ɘ!��X\u0018��M\u0019�d��h Q",
-      "keywords": [
-        "heart",
-        "world",
-        "0fn",
-        "0ix",
-        "1714x",
-        "2006",
-        "3sg2",
-        "5s6",
-        "5zu",
-        "6ڸk",
-        "888",
-        "_ǥ_",
-        "aca",
-        "aft"
-      ],
-      "hash": "710103398c82789eaee061e491c652102ba7f9e988a4383230d317e422ab349f",
-      "learned_at": "2026-11-07T15:18:09+00:00"
-    },
-    {
-      "url": "https://www.nature.com/documents/Press_release_archive_2007.zip",
-      "title": "�����\u001e���\u0016���\\��S�\r\u0004[������\f���-�<���֍\rt�~2���\u0007�[U��e\f+\u0013\tM�N@r�]'ڄ��3�tEH\u000bV,�o\r\u001a\u0006�7\u0017�.��\u001a\u0010��8��c)����\\\u0012��hֵJ���'�l@Y8���FY�km\u001bd\u0016\u0019�o3�8�e��\u001bd���׶��h�oѾ��p�O�\u0000iZh�#����\r&�N\u0019h����#���I`�o���0\r�\u000e���b70;�\u0016���ڮ��\u000f��.<#,�|�4K�",
-      "summary": "PK\u0003\u0004\u0014\u0000\u0002\u0000\b\u0000�x\u0002O�@�N!M\u0000\u0000Oi\u0000\u0000$\u0000\u0000\u00002007/Announcing Nature Chemistry.pdf��w\\TI�0<��d����� \u0012f`�!眔��\u0010$Ð\u0005\u0004\u0015�(H�HΠ�(Y�d� J���7���g�����?�s~�9���BwUW�0��ᾘ\u0004 ��\u0013�a��A<l\u0010\b�\u000e�5z\b��c����\u001b:X��M� 69 \u0018� �fS\u0004�8�ā`v(7\u0017�\u0002\u0010̦�,�r�٤��@.n(\u0010 ��\u0015\u0010��ۘ ��\u00019�] ��(�!x�� (��\u0015h�; �\u000e��\u0015��k=0��\u0017\u0018'��\u0017\u00187\u0017��00\u0007�/��\\�_a ��\u0002��B�\u0003\u0004��\u0006\u0007\u0018� N\u0010�/�8!����p�*/�� �3��\u0003� �0��� ���\u000ft �\u0005\u0006���\u000f�\u0001�p�\u0004\u0003����_`�П�!\u0019�� \b\u0007C +�\u0003 6Rɔ��\u0005䀲�w�;_j\u0012 Ħdk�\u0000��2\u0002�ؤmLm� ���b�|Pa\u000e0�8'7X�SB \u0004\u0011疐��� �\u0004\u0017�\b\u0014\u0006\u0013�\u0013\u0003�%�E��\u00101NQn\u000eNv\u0018\u0014\"�!�-&*\"�!�!\"&p��؎\bC\u0007�wEd��f`\u0010W����IO9 �m��\u0014�6f\bs��s�IXX!�\u000el\u0012V�\b�\u0018���\u0004�& \u0004q\u0016\u0002�\u0000�)\u0003�\\\u0002\u0002�\b\u0007��5R�ǌ zM �\u0006\u0006\u0015&3fB\u0000�\u0014\\fBG9���w���� �̲B}��\u000e�>\u0002\b\u0007��,�\u0019\u0003Y0Z� �1`�E���\u0017=��@%����a���0��R�ု\u0018Q_�hr\\�i� >�'�\u0019}���9 'd�Ң��kQ\u0005�~|�\"�\u0018\u00050@@1���4�߸��4���w���\bC\u0013C�!��[G�74�;\u0002a��U���l��2+[�o\u0005r�Fp+G ��􇝃8�@&�`k'b�}9h\u0010n\b+\u0018 �q�u�� �6��Њ�� �O���o� \u0004s~�@�_��/\\�/��o�\u00019�)�.RK\u0010�\u0011\u0000�#�7�0�;�JpG['\u0007c�( � �\\��'�9��[C��!�\u0018����\u0006\u00019��\u0005Drje�lgh ���\u0011 \u0004�~+�@ʀ����� �w\u0002*�@\u0010��[dM��na@0�o�",
-      "keywords": [
-        "0ls",
-        "1nqn",
-        "1xp",
-        "2007",
-        "2cp",
-        "3fb",
-        "3td",
-        "6fȑ",
-        "6mվ",
-        "6rɔ",
-        "aki",
-        "announcing",
-        "awh",
-        "bwuw"
-      ],
-      "hash": "b3acdf1b182a941a2d64d43b18cbb275e333ecc3ff3e51642db68126fe425d0d",
-      "learned_at": "2026-11-07T15:18:11+00:00"
-    },
     {
       "url": "https://group.springernature.com/gp/group/media/press-releases",
       "title": "Press releases | Springer Nature Group",
@@ -28932,6 +28828,144 @@
       ],
       "hash": "5a1b2f32136d565c399e8ebf8f85005694437d44136a0d7617b786a4cda9433b",
       "learned_at": "2026-12-04T23:52:14+00:00"
+    },
+    {
+      "url": "https://info.arxiv.org/help/econ/index.html",
+      "title": "Economics archive - arXiv info",
+      "summary": "Title: Economics archive - arXiv info URL Source: https://info.arxiv.org/help/econ/index.html Markdown Content: - [x] - [x] [Skip to content](https://info.arxiv.org/help/econ/index.html#economics-archive) [](https://arxiv.org/IgnoreMe)[![Image 1: archive](https://static.arxiv.org/static/design-system/latest/logos/arxiv-logo.svg)](https://arxiv.org/)[![Image 2: logo](https://info.arxiv.org/assets/arxiv-logo-one-color-white.svg)](https://arxiv.org/ \"arXiv info\") arXiv info Economics archive Initializing search [GitHub](https://github.com/arXiv/arxiv-docs \"Go to repository\") [![Image 3: logo](https://info.arxiv.org/assets/arxiv-logo-one-color-white.svg)](https://arxiv.org/ \"arXiv info\") arXiv info [GitHub](https://github.com/arXiv/arxiv-docs \"Go to repository\") * [Home](https://info.arxiv.org/index.html) * - [x] [About](https://info.arxiv.org/about/index.html) About * [Who we are](https://i",
+      "keywords": [
+        "arxiv",
+        "https",
+        "org",
+        "info",
+        "html",
+        "help",
+        "index",
+        "governance",
+        "people",
+        "submit",
+        "advisory",
+        "github",
+        "archive",
+        "council"
+      ],
+      "hash": "66b744a6b4fb26c398ea48a799c749c17a33283d1e0597893f6e462e1661bbf9",
+      "learned_at": "2026-12-05T05:40:21+00:00"
+    },
+    {
+      "url": "https://info.arxiv.org/about/people/institutions_advisory_council.html",
+      "title": "Institutions Advisory Council - arXiv info",
+      "summary": "Title: Institutions Advisory Council - arXiv info URL Source: https://info.arxiv.org/about/people/institutions_advisory_council.html Markdown Content: [](https://github.com/arXiv/arxiv-docs/blob/develop/source/about/people/institutions_advisory_council.md \"Edit this page\") The Institutions Advisory Council represents the scholarly communications community, including librarians and information science and publishing professionals. The overall role of the Institutions Advisory Council is to represent the voice of the community and to provide advice and guidance to the Chief Executive Officer on issues guiding the sustainability and success of arXiv, including mission, vision, strategy and budget. The Institutions Advisory Council advises on issues related to scholarly communication, publishing, standards, open access and open science; issues related to membership program and policy; arXiv ",
+      "keywords": [
+        "open",
+        "arxiv",
+        "advisory",
+        "community",
+        "council",
+        "institutions",
+        "access",
+        "cern",
+        "library",
+        "alex",
+        "group",
+        "issues",
+        "maureen",
+        "scholarly"
+      ],
+      "hash": "52e209851eed7b3181efb13c52d5cb9b3e0e409f4109ce4304b0b196cddce10f",
+      "learned_at": "2026-12-05T05:40:23+00:00"
+    },
+    {
+      "url": "http://svs.gsfc.nasa.gov/14811",
+      "title": "IMAP: Mapping The Heliosphere & Sun",
+      "summary": "Title: IMAP: Mapping The Heliosphere & Sun URL Source: http://svs.gsfc.nasa.gov/14811 Published Time: 2025-04-02T00:00:00-04:00 Markdown Content: [![Image 1: NASA Home Page](http://svs.gsfc.nasa.gov/static/svs/images/nasa-meatball.svg)](https://www.nasa.gov/)[Scientific Visualization Studio](http://svs.gsfc.nasa.gov/) * [Galleries](http://svs.gsfc.nasa.gov/gallery/the-galleries/) * [Help](http://svs.gsfc.nasa.gov/help/) Search [14802: Earth to Space: A National Symphony Orchest...](http://svs.gsfc.nasa.gov/14802)[5502: Solar Storm Excites Martian Magnetosphere](http://svs.gsfc.nasa.gov/5502)[](http://svs.gsfc.nasa.gov/5689) # IMAP: Mapping The Heliosphere & Sun * **Released** Wednesday, April 2, 2025 * ID: 14811 * [](http://svs.gsfc.nasa.gov/api/14811 \"View this page in our API\") * [](https://twitter.com/intent/tweet \"Share this page on Twitter\") * [](https://www.facebook.com/share.php?u",
+      "keywords": [
+        "nasa",
+        "gov",
+        "svs",
+        "gsfc",
+        "http",
+        "imap",
+        "heliosphere",
+        "14811",
+        "14811_imap-lo_scanning_h264",
+        "https",
+        "a010000",
+        "a014800",
+        "a014811",
+        "neutral"
+      ],
+      "hash": "c3491a9f3f9ee168dfb19ca0d81e693d5f0276c180c5ccabfacc923cb7be3981",
+      "learned_at": "2026-12-05T05:40:25+00:00"
+    },
+    {
+      "url": "http://svs.gsfc.nasa.gov/20400",
+      "title": "Habitable Worlds Observatory Ultra-stable Telescope",
+      "summary": "Title: Habitable Worlds Observatory Ultra-stable Telescope URL Source: http://svs.gsfc.nasa.gov/20400 Published Time: 2025-04-07T00:00:00-04:00 Markdown Content: [![Image 1: NASA Home Page](http://svs.gsfc.nasa.gov/static/svs/images/nasa-meatball.svg)](https://www.nasa.gov/)[Scientific Visualization Studio](http://svs.gsfc.nasa.gov/) * [Galleries](http://svs.gsfc.nasa.gov/gallery/the-galleries/) * [Help](http://svs.gsfc.nasa.gov/help/) Search [5502: Solar Storm Excites Martian Magnetosphere](http://svs.gsfc.nasa.gov/5502)[5514: Solar Storm Excites Martian Magnetosphere fo...](http://svs.gsfc.nasa.gov/5514)[](http://svs.gsfc.nasa.gov/5689) # Habitable Worlds Observatory Ultra-stable Telescope * **Released** Monday, April 7, 2025 * ID: 20400 * [](http://svs.gsfc.nasa.gov/api/20400 \"View this page in our API\") * [](https://twitter.com/intent/tweet \"Share this page on Twitter\") * [](https://",
+      "keywords": [
+        "nasa",
+        "gov",
+        "svs",
+        "gsfc",
+        "http",
+        "a020400",
+        "mov",
+        "a020000",
+        "vis",
+        "20400",
+        "ultrastabletelescope_prores",
+        "habitable",
+        "page",
+        "search"
+      ],
+      "hash": "1934a088c62c66e03646f2250a5dd86f1b2330782876a71661a790b5cd07e75d",
+      "learned_at": "2026-12-05T05:40:31+00:00"
+    },
+    {
+      "url": "https://geodesy.science/ggos/products/terrestrial-reference-frame/",
+      "title": "Terrestrial Reference Frame – Earth's Precise Coordinate System",
+      "summary": "Title: Terrestrial Reference Frame – Earth's Precise Coordinate System URL Source: https://geodesy.science/ggos/products/terrestrial-reference-frame/ Markdown Content: * [Link to LinkedIn](https://www.linkedin.com/company/iag-geodesy/ \"Link to LinkedIn\") * [Link to Youtube](https://youtube.com/@iag-ggos \"Link to Youtube\") * [Link to Facebook](https://www.facebook.com/InternationalAssociationOfGeodesy \"Link to Facebook\") * [Link to Instagram](https://www.instagram.com/iag_geodesy/ \"Link to Instagram\") * [Link to X](https://twitter.com/iag_geodesy \"Link to X\") * [Link to Telegram](https://t.me/iag_geodesy \"Link to Telegram\") * [Link to Behance](https://bsky.app/profile/iag-ggos.bsky.social \"Link to Behance\") * [Link to Rss this site](https://geodesy.science/feed/ \"Link to Rss this site\") * [Link to Mail](https://geodesy.science/contact/ \"Link to Mail\") * [NEWS](https://geodesy.science/news",
+      "keywords": [
+        "https",
+        "geodesy",
+        "science",
+        "link",
+        "iag",
+        "events",
+        "news",
+        "com",
+        "member",
+        "jobs",
+        "data",
+        "facebook",
+        "iag_geodesy",
+        "instagram"
+      ],
+      "hash": "8e1cdae527e75f5019d610de15719c196b3c6927b84a205a624b4acb65f71ae1",
+      "learned_at": "2026-12-05T05:40:41+00:00"
+    },
+    {
+      "url": "https://idp.springer.com/auth/personal/springernature?redirect_uri=https%3A%2F%2Flink.springer.com%2F",
+      "title": "Springer Nature account - log in or register",
+      "summary": "Title: Springer Nature account - log in or register URL Source: https://idp.springer.com/auth/personal/springernature?redirect_uri=https://link.springer.com/ Final URL: https://idp-personal-authenticator.springernature.com/gateway?response_type=code&redirect_uri=https%3A%2F%2Fidp.springernature.com%2Fauthed%2Fsso&state=4bcf38cc-890d-4209-8fc5-1774cbaa6324&target_redirect_uri=https%3A%2F%2Flink.springer.com%2F Markdown Content: ## Your privacy, your choice We use essential cookies to make sure the site can function. We also use optional cookies for advertising, personalisation of content, usage analysis, and social media, as well as to allow video information to be shared for both marketing, analytics and editorial purposes. By accepting optional cookies, you consent to the processing of your personal data - including transfers to third parties. Some third parties are outside of the Europ",
+      "keywords": [
+        "com",
+        "https",
+        "springer",
+        "springernature",
+        "cookies",
+        "data",
+        "information",
+        "personal",
+        "use",
+        "content",
+        "optional",
+        "parties",
+        "privacy",
+        "redirect_uri"
+      ],
+      "hash": "75ffa4efc591bc3deaab26f0c0497f46dc26a7d3407f3f79f7f63049bbf369f0",
+      "learned_at": "2026-12-05T05:40:49+00:00"
     }
   ],
   "failures": [
@@ -29127,6 +29161,21 @@
     }
   ],
   "events": [
+    {
+      "at": "2026-12-05T05:40:49+00:00",
+      "kind": "core_unchanged",
+      "message": "No candidate beat the current core",
+      "score": 0.944444,
+      "hosts": 24,
+      "candidate_errors": []
+    },
+    {
+      "at": "2026-12-05T05:40:49+00:00",
+      "kind": "crawl",
+      "message": "Crawl cycle learned 6 new pages",
+      "attempted": 24,
+      "frontier": 2496
+    },
     {
       "at": "2026-12-04T23:52:14+00:00",
       "kind": "core_unchanged",
@@ -30037,40 +30086,14 @@
       "message": "Crawl cycle learned 8 new pages",
       "attempted": 16,
       "frontier": 2482
-    },
-    {
-      "at": "2026-11-16T08:21:06+00:00",
-      "kind": "core_promoted",
-      "message": "Promoted evolved core v74",
-      "baseline": 0.944444,
-      "candidate": 0.944444,
-      "hosts": 24,
-      "genome": {
-        "query_weight": 3.0,
-        "trusted_bonus": 8.0,
-        "https_bonus": 0.2,
-        "title_bonus": 2.0,
-        "keyword_bonus": 2.0,
-        "summary_bonus": 1.0,
-        "keyword_min": 3,
-        "answer_top": 4,
-        "summary_chars": 360
-      }
-    },
-    {
-      "at": "2026-11-16T08:21:06+00:00",
-      "kind": "crawl",
-      "message": "Crawl cycle learned 8 new pages",
-      "attempted": 23,
-      "frontier": 2486
     }
   ],
   "metrics": {
-    "successful_fetches": 1993,
+    "successful_fetches": 1999,
     "failed_fetches": 38,
     "duplicate_pages": 2,
     "candidate_promotions": 89,
-    "candidate_rejections": 217
+    "candidate_rejections": 218
   },
   "core_genome": {
     "query_weight": 3.0,
