@@ -1,12 +1,14 @@
 {
   "schema": 2,
-  "generation": 313,
+  "generation": 314,
   "core_version": 92,
-  "runs": 312,
-  "pages_learned": 2025,
-  "last_run": "2026-12-06T11:55:35+00:00",
+  "runs": 313,
+  "pages_learned": 2033,
+  "last_run": "2026-12-06T20:05:30+00:00",
   "last_model_mutation": "2026-09-26T11:52:50+00:00",
   "frontier": [
+    "http://ozonewatch.gsfc.nasa.gov/.](http:/svs.gsfc.nasa.gov/vis/a010000/a011600/a011648/Ozone_minimums_with_graph_nasaportal_web.png)](http:/svs.gsfc.nasa.gov/gallery/ozone-hole/",
+    "http://svs.gsfc.nasa.gov/search",
     "https://itunes.apple.com/us/app/spacecraft-ar/id1452909829?mt=8",
     "https://d2pn8kiwq2w21t.cloudfront.net/images/383_93-1-640.width-1024.jpg",
     "https://d2pn8kiwq2w21t.cloudfront.net/images/373-2323-640.width-1024.jpg",
@@ -107,7 +109,6 @@
     "https://twitter.com/en/privacy",
     "https://youtube.com/live/1JnQ27wN6cM",
     "https://en.wikipedia.org/wiki/Main_Page",
-    "https://bkg.bund.de/en/bkg/events/ilrs-workshop",
     "https://itrf.ign.fr/en/homepage",
     "https://opensource.org/osd",
     "https://opensource.org/osd](https://opensource.org/osd))",
@@ -116,8 +117,12 @@
     "https://itunes.apple.com/us/app/earth-now/id494633346?mt=8&ls=1",
     "https://iopscience.iop.org/article/10.3847/2041-8213/ad1ddd",
     "https://iopscience.iop.org/article/10.3847/2041-8213/ad1ddd",
+    "https://webbtelescope.org/glossary.html",
+    "https://webbtelescope.org/glossary.html",
+    "https://webbtelescope.org/glossary.html",
     "http://www.naturechina.com/",
     "http://planetarynames.wr.usgs.gov/Page/MOON/target",
+    "https://bkg.bund.de/en/bkg/events/ilrs-workshop",
     "https://esahubble.org/images/heic1215a/",
     "https://www.frontiersin.org/journals/cellular-and-infection-microbiology/articles/10.3389/fcimb.2025.1717696/full",
     "https://www.iau.org/static/resolutions/Resolution_GA26-5-6.pdf",
@@ -168,9 +173,6 @@
     "https://doi.org/10.1093/jn/nxaa188",
     "https://en.wikipedia.org/wiki/Right_ascension",
     "https://en.wikipedia.org/wiki/Declination",
-    "https://webbtelescope.org/glossary.html",
-    "https://webbtelescope.org/glossary.html",
-    "https://webbtelescope.org/glossary.html",
     "https://sdgs.un.org/goals",
     "https://roarmap.eprints.org/",
     "https://en.wikipedia.org/wiki/Subsolar_point",
@@ -283,30 +285,6 @@
     "http://webaim.org/intro/",
     "http://pa11y.org/",
     "http://wms.lroc.asu.edu/lroc/view_rdr/WAC_HAPKE_NORMALIZED",
-    "http://svs.gsfc.nasa.gov/vis/a000000/a002200/a002232/mdi0001_web.jpg",
-    "http://ozonewatch.gsfc.nasa.gov/.](http:/svs.gsfc.nasa.gov/vis/a010000/a011600/a011648/Ozone_minimums_with_graph_nasaportal_web.png)](http:/svs.gsfc.nasa.gov/gallery/ozone-hole/",
-    "https://ozonewatch.gsfc.nasa.gov/.](http:/svs.gsfc.nasa.gov/vis/a010000/a011600/a011648/Ozone_minimums_with_graph_nasaportal_web.png)](http:/svs.gsfc.nasa.gov/gallery/ozone-hole/",
-    "https://info.arxiv.org/help/submit_index.html",
-    "https://info.arxiv.org/help/tar.html",
-    "https://info.arxiv.org/help/tex.html",
-    "https://info.arxiv.org/help/third_party_submission.html",
-    "https://info.arxiv.org/help/translations.html",
-    "https://info.arxiv.org/help/versions.html",
-    "https://info.arxiv.org/help/faq/whytex.html",
-    "https://info.arxiv.org/help/withdraw.html",
-    "http://svs.gsfc.nasa.gov/search",
-    "https://www.nasa.gov/wp-content/uploads/2025/11/afrc2025-0168-045orig.jpg?w=1024",
-    "https://info.arxiv.org/help/find/index.html",
-    "https://info.arxiv.org/help/find.html",
-    "https://info.arxiv.org/help/view.html",
-    "https://info.arxiv.org/help/subscribe.html",
-    "https://info.arxiv.org/help/arxiv_identifier.html",
-    "https://info.arxiv.org/help/config_browser.html",
-    "https://info.arxiv.org/help/rss.html",
-    "https://info.arxiv.org/help/license/reuse.html",
-    "https://blog.arxiv.org/wp-content/uploads/2026/08/bg-solid-open-blue-og.png",
-    "https://blog.arxiv.org/wp-content/uploads/2026/10/arXiv-Monthly-Submissions-September-2026.png",
-    "https://www.nasa.gov/careers/pathways",
     "https://info.arxiv.org/help/mathjax.html",
     "https://info.arxiv.org/help/accounts/index.html",
     "https://info.arxiv.org/help/registerhelp.html",
@@ -2506,7 +2484,28 @@
     "http://svs.gsfc.nasa.gov/14984/",
     "http://svs.gsfc.nasa.gov/5622/",
     "http://svs.gsfc.nasa.gov/20412/",
-    "http://svs.gsfc.nasa.gov/14938/"
+    "http://svs.gsfc.nasa.gov/14938/",
+    "https://www.nasa.gov/careers/pathways/",
+    "https://www.nasa.gov/careers/pathways/",
+    "https://info.arxiv.org/help/contact.html",
+    "https://arxiv.org/abs/1205.2597v1",
+    "https://arxiv.org/abs/1108.3558v1",
+    "https://arxiv.org/abs/1205.2597v1",
+    "https://info.arxiv.org/help/utilities.html",
+    "https://info.arxiv.org/help/tex.html",
+    "https://info.arxiv.org/help/third_party_submission.html",
+    "https://info.arxiv.org/help/translations.html",
+    "https://info.arxiv.org/help/versions.html",
+    "https://info.arxiv.org/help/faq/whytex.html",
+    "https://info.arxiv.org/help/withdraw.html",
+    "https://info.arxiv.org/help/find/index.html",
+    "https://info.arxiv.org/help/find.html",
+    "https://info.arxiv.org/help/view.html",
+    "https://info.arxiv.org/help/subscribe.html",
+    "https://info.arxiv.org/help/arxiv_identifier.html",
+    "https://info.arxiv.org/help/config_browser.html",
+    "https://info.arxiv.org/help/rss.html",
+    "https://info.arxiv.org/help/license/reuse.html"
   ],
   "visited": {
     "https://www.isro.gov.in/": {
@@ -15366,193 +15365,49 @@
       "at": "2026-12-06T11:55:53+00:00",
       "status": "ok",
       "hash": "9329585c97e2b9210362d3cc64801edcee939ca089fb71252659294028eb7735"
+    },
+    "https://www.nasa.gov/wp-content/uploads/2025/11/afrc2025-0168-045orig.jpg?w=1024": {
+      "at": "2026-12-06T20:05:37+00:00",
+      "status": "ok",
+      "hash": "7520fefc500211cbd6c4d0a08dd70ae0d74dc16abb62717570cf10063ee2cb03"
+    },
+    "https://ozonewatch.gsfc.nasa.gov/.](http:/svs.gsfc.nasa.gov/vis/a010000/a011600/a011648/Ozone_minimums_with_graph_nasaportal_web.png)](http:/svs.gsfc.nasa.gov/gallery/ozone-hole/": {
+      "at": "2026-12-06T20:05:39+00:00",
+      "status": "ok",
+      "hash": "9e554570365797e8c7acdad13811a4191f0c47a0d4a952208b813fb0be9ba69d"
+    },
+    "https://blog.arxiv.org/wp-content/uploads/2026/08/bg-solid-open-blue-og.png": {
+      "at": "2026-12-06T20:05:41+00:00",
+      "status": "ok",
+      "hash": "e460b47d291fd0ac2bc5ed563c954d64730194fefadd4433e00dd6b33de2754d"
+    },
+    "https://www.nasa.gov/careers/pathways": {
+      "at": "2026-12-06T20:05:46+00:00",
+      "status": "ok",
+      "hash": "fba04c1f4f0c91ba9087f9b3b9946c28dab9293b33ba945c48eb47b1395b1775"
+    },
+    "http://svs.gsfc.nasa.gov/vis/a000000/a002200/a002232/mdi0001_web.jpg": {
+      "at": "2026-12-06T20:05:48+00:00",
+      "status": "ok",
+      "hash": "9979d06367fadd7f4039a3b0a1a6103f759bd9f5d24723f498869d722098dd47"
+    },
+    "https://info.arxiv.org/help/submit_index.html": {
+      "at": "2026-12-06T20:05:49+00:00",
+      "status": "ok",
+      "hash": "73dde1a57f2e7d586445f6b7804e10d3d1712227ee8fc2f514a2c74f9f0aa89f"
+    },
+    "https://info.arxiv.org/help/tar.html": {
+      "at": "2026-12-06T20:05:51+00:00",
+      "status": "ok",
+      "hash": "8cf86aa2c85b3faba0324cb4ee64662032c5ba69c65656a2bf5e6d1ba8a98c24"
+    },
+    "https://blog.arxiv.org/wp-content/uploads/2026/10/arXiv-Monthly-Submissions-September-2026.png": {
+      "at": "2026-12-06T20:05:54+00:00",
+      "status": "ok",
+      "hash": "85f0060b4e47b2545bb9eb3683aa02b05bd32d9320105a0844eef72526633d11"
     }
   },
   "memory": [
-    {
-      "url": "https://www.springernature.com/gp/librarians/products/journals/springer-journals",
-      "title": "Springer Journals | For Librarians",
-      "summary": "Title: Springer Journals | For Librarians URL Source: https://www.springernature.com/gp/librarians/products/journals/springer-journals Markdown Content: Spearhead of quality, cross discipline content since 1842 Accumulating over 2,900 journals, spanning all subject areas, Springer continues to be the leading research source that is read, referenced and written by experts in the field. Springer is committed to advancing the conversation among researchers and professionals around the world and is also home to the largest portfolio of open access titles from BioMed Central and SpringerOpen. ![Image 1: Download the Springer Journals brochure](https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/19055440/data/v2) ## Content that leads the conversation ![Image 2: People and Partners © David Copeman](https://cms-resources.apps.public.k8s.springernature.io/springe",
-      "keywords": [
-        "https",
-        "journals",
-        "springer",
-        "content",
-        "springernature",
-        "image",
-        "com",
-        "research",
-        "apps",
-        "cms-resources",
-        "data",
-        "k8s",
-        "public",
-        "rest"
-      ],
-      "hash": "98ba2722383545348891b8f075213adcf8ac402140e98db0e29aa5f21d30436d",
-      "learned_at": "2026-11-08T09:09:19+00:00"
-    },
-    {
-      "url": "https://www.nature.com/nature-portfolio/for-authors/write",
-      "title": "How to write your paper",
-      "summary": "Title: How to write your paper URL Source: https://www.nature.com/nature-portfolio/for-authors/write Markdown Content: Before you start writing for a Nature Portfolio journal, choose the journal you plan to submit to and read its author instructions (see all [Nature Portfolio journals here](https://www.nature.com/nature-portfolio/about-journals)). Each journal has its own scope, article types,length guidance, figure requirements and submission details. Following the guidelines outlined by the journal you have decided to submit your paper to can help ensure a smoother submission process and will make your paper easier to assess by the editors and also the reviewers should it be selected for external peer review. If you can't find the information you need in the journal's author guidance or the resources below, please contact the journal's editorial office before submitting. Contact detail",
-      "keywords": [
-        "journal",
-        "paper",
-        "information",
-        "make",
-        "nature",
-        "should",
-        "use",
-        "author",
-        "clear",
-        "each",
-        "figure",
-        "guidance",
-        "main",
-        "submit"
-      ],
-      "hash": "e3c81ffcf512805caea0f26bffac54f85afa03d761d7726279dbda5bb7d510f2",
-      "learned_at": "2026-11-08T09:09:23+00:00"
-    },
-    {
-      "url": "https://www.nature.com/nature-portfolio/for-authors/publish",
-      "title": "How to publish your paper",
-      "summary": "Title: How to publish your paper URL Source: https://www.nature.com/nature-portfolio/for-authors/publish Markdown Content: The publication process differs between journals, so always start with the author instructions for the journal you want to submit to. The steps below describe the usual path from preparation to publication in a Nature Portfolio journal. ### How the process works 1. **Choose the right journal.**Check the journal scope, article types, publishing model, fees where relevant, and recent papers. If you are unsure, use the [Springer Nature journal finder](https://link.springer.com/journals) or browse the list of journal on [nature.com](https://www.nature.com/siteindex). 2. **Prepare your manuscript.**Follow the journal instructions. Make sure the manuscript is complete,clear and ready for editorial assessment.For more information, see: [How to write your paper](https://www.",
-      "keywords": [
-        "journal",
-        "nature",
-        "com",
-        "https",
-        "paper",
-        "editor",
-        "information",
-        "manuscript",
-        "www",
-        "agreement",
-        "may",
-        "nature-portfolio",
-        "publishing",
-        "reviewers"
-      ],
-      "hash": "27269f48929e7abee522cefcfe9c935b13a89c1144a19c0b2c260582867d3094",
-      "learned_at": "2026-11-08T09:09:27+00:00"
-    },
-    {
-      "url": "https://www.natureindex.com/nature-index/country-outputs/generate/all/global",
-      "title": "Page not found | Nature Index",
-      "summary": "Title: Page not found | Nature Index URL Source: https://www.natureindex.com/nature-index/country-outputs/generate/all/global Final URL: https://www.nature.com/nature-index/nature-index/country-outputs/generate/all/global Published Time: Fri, 23 Oct 2026 01:48:49 GMT Markdown Content: ## Your privacy, your choice We use essential cookies to make sure the site can function. We also use optional cookies for advertising, personalisation of content, usage analysis, and social media, as well as to allow video information to be shared for both marketing, analytics and editorial purposes. By accepting optional cookies, you consent to the processing of your personal data - including transfers to third parties. Some third parties are outside of the European Economic Area, with varying standards of data protection. See our [privacy policy](https://www.nature.com/info/privacy) for more information ",
-      "keywords": [
-        "nature-index",
-        "nature",
-        "com",
-        "https",
-        "www",
-        "news",
-        "generate",
-        "global",
-        "news-section",
-        "cookies",
-        "country-outputs",
-        "data",
-        "index",
-        "content"
-      ],
-      "hash": "b8727c8bd1a1a58e3ee03c9ae1bc11af9c014e359497395f76550eb8a46abdd2",
-      "learned_at": "2026-11-08T09:09:34+00:00"
-    },
-    {
-      "url": "https://www.natureindex.com/nature-index/topics",
-      "title": "Page not found | Nature Index",
-      "summary": "Title: Page not found | Nature Index URL Source: https://www.natureindex.com/nature-index/topics Final URL: https://www.nature.com/nature-index/nature-index/topics Markdown Content: ## Your privacy, your choice We use essential cookies to make sure the site can function. We also use optional cookies for advertising, personalisation of content, usage analysis, and social media, as well as to allow video information to be shared for both marketing, analytics and editorial purposes. By accepting optional cookies, you consent to the processing of your personal data - including transfers to third parties. Some third parties are outside of the European Economic Area, with varying standards of data protection. See our [privacy policy](https://www.nature.com/info/privacy) for more information on the use of your personal data. Manage preferences for further information and to change your choices.",
-      "keywords": [
-        "nature-index",
-        "nature",
-        "com",
-        "https",
-        "www",
-        "news",
-        "news-section",
-        "cookies",
-        "data",
-        "index",
-        "topics",
-        "content",
-        "country",
-        "information"
-      ],
-      "hash": "b7fe5075d91f488256fe6f4b62a809a5de86ff0e66731c3fb0649a42248d5773",
-      "learned_at": "2026-11-08T09:09:40+00:00"
-    },
-    {
-      "url": "https://youtube.com/live/r0lUcm-h9UE",
-      "title": "Sulfur Crystals on Mars: Curiosity’s Happy Accident and Other Surprises (Live Public Talk)",
-      "summary": "Title: Sulfur Crystals on Mars: Curiosity’s Happy Accident and Other Surprises (Live Public Talk) URL Source: https://youtube.com/live/r0lUcm-h9UE Final URL: https://www.youtube.com/live/r0lUcm-h9UE Warning: Target URL returned error 401: Unauthorized Markdown Content: Back [![Image 1](https://www.youtube.com/live/r0lUcm-h9UE)](https://www.youtube.com/ \"YouTube Home\") Skip navigation Search Search with your voice [](https://www.youtube.com/live/r0lUcm-h9UE) [Sign in](https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252Flive%252Fr0lUcm-h9UE&hl=en&ec=65620) [![Image 2](https://www.youtube.com/live/r0lUcm-h9UE)](https://www.youtube.com/ \"YouTube Home\") [](https://www.youtube.com/live/r0lUcm-h9UE) [](https://www.yout",
-      "keywords": [
-        "youtube",
-        "com",
-        "https",
-        "live",
-        "www",
-        "r0lucm-h9ue",
-        "image",
-        "watch",
-        "mars",
-        "accident",
-        "crystals",
-        "curiosity",
-        "happy",
-        "other"
-      ],
-      "hash": "e9d2d0b135f32652c94cd0aa2ef5ceb4edb6c82d6d16c239e7567ea3edd84b70",
-      "learned_at": "2026-11-08T09:09:49+00:00"
-    },
-    {
-      "url": "https://support.springer.com/en/support/solutions/articles/6000206179-contact-us",
-      "title": "Contact Customer Support",
-      "summary": "Title: Contact Customer Support URL Source: https://support.springer.com/en/support/solutions/articles/6000206179-contact-us Final URL: https://support.springernature.com/en/support/solutions/articles/6000206179-contact-us Markdown Content: Select the option most applicable to your query: * [**Journal Publishing Support**](https://support.springernature.com/en/support/solutions/articles/6000206179-contact-us#Journal-Publishing-Support) * **[Authors and Readers](https://support.springernature.com/en/support/solutions/articles/6000206179-contact-us#Authors-and-Readers)** * **[Editors and Peer Reviewers](https://support.springernature.com/en/support/solutions/articles/6000206179-contact-us#Editors-and-Peer-Reviewers)** * **[Book Publishing Support](https://support.springernature.com/en/support/solutions/articles/6000206179-contact-us#Book-Publishing-Support)** * **[Institutional Support](ht",
-      "keywords": [
-        "support",
-        "https",
-        "com",
-        "solutions",
-        "articles",
-        "springernature",
-        "6000206179-contact-us",
-        "journal",
-        "contact",
-        "information",
-        "publishing",
-        "account",
-        "additional",
-        "additional-contact-information"
-      ],
-      "hash": "c5f49bd7ab70f36da10d61caf90136c85c686057c6f28568c519214ccf66130c",
-      "learned_at": "2026-11-08T09:09:53+00:00"
-    },
-    {
-      "url": "https://www.jpl.nasa.gov/events/tours/views",
-      "title": "JPL | Free Public Tours",
-      "summary": "Title: JPL | Free Public Tours URL Source: https://www.jpl.nasa.gov/events/tours/views Final URL: https://www.jpl.nasa.gov/events/tours/ Markdown Content: * [PUBLIC EVENTS](https://www.jpl.nasa.gov/events/) | * [Overview](https://www.jpl.nasa.gov/events/) * [Tours](https://www.jpl.nasa.gov/events/tours/) * [Lecture Series](https://www.jpl.nasa.gov/events/lectures.php) * [NASA Engages](https://stemgateway.nasa.gov/nasaengages/s/) ##### **Onsite Tours** The JPL Engagement & Partnerships team offers a limited number of onsite, in-person tours, free of charge, for groups and individuals on an advance reservation basis. Visitor parking is also available free of charge. All tours commonly include a multimedia presentation on JPL entitled \"Journey to the Planets and Beyond,\" which provides an overview of the Laboratory's activities and accomplishments. Guests may also visit the von Karman Visit",
-      "keywords": [
-        "tour",
-        "tours",
-        "jpl",
-        "nasa",
-        "events",
-        "gov",
-        "https",
-        "groups",
-        "www",
-        "individuals",
-        "finalized",
-        "onsite",
-        "roster",
-        "---"
-      ],
-      "hash": "a4dd4f3b7cbb0cb0fc0b593a106b385f0b3d9b0a5e15e328887d061013e974d8",
-      "learned_at": "2026-11-08T15:58:10+00:00"
-    },
     {
       "url": "https://www.jpl.nasa.gov/newsletter-signup/",
       "title": "NASA JPL Newsletter – Get Space News by Email | NASA Jet Propulsion Laboratory (JPL)",
@@ -29161,6 +29016,190 @@
       ],
       "hash": "9329585c97e2b9210362d3cc64801edcee939ca089fb71252659294028eb7735",
       "learned_at": "2026-12-06T11:55:53+00:00"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/11/afrc2025-0168-045orig.jpg?w=1024",
+      "title": "afrc2025-0168-045orig.jpg",
+      "summary": "Title: afrc2025-0168-045orig.jpg URL Source: https://www.nasa.gov/wp-content/uploads/2025/11/afrc2025-0168-045orig.jpg?w=1024 Published Time: Sun, 06 Dec 2026 20:05:34 GMT Markdown Content: NASA X-59 flying high in a desert as sunset and mountains in the back ground",
+      "keywords": [
+        "afrc2025-0168-045orig",
+        "jpg",
+        "nasa",
+        "1024",
+        "2025",
+        "2026",
+        "back",
+        "content",
+        "dec",
+        "desert",
+        "flying",
+        "gmt",
+        "gov",
+        "ground"
+      ],
+      "hash": "7520fefc500211cbd6c4d0a08dd70ae0d74dc16abb62717570cf10063ee2cb03",
+      "learned_at": "2026-12-06T20:05:37+00:00"
+    },
+    {
+      "url": "https://ozonewatch.gsfc.nasa.gov/.](http:/svs.gsfc.nasa.gov/vis/a010000/a011600/a011648/Ozone_minimums_with_graph_nasaportal_web.png)](http:/svs.gsfc.nasa.gov/gallery/ozone-hole/",
+      "title": "404 Not Found",
+      "summary": "Title: 404 Not Found URL Source: https://ozonewatch.gsfc.nasa.gov/.](http:/svs.gsfc.nasa.gov/vis/a010000/a011600/a011648/Ozone_minimums_with_graph_nasaportal_web.png)](http:/svs.gsfc.nasa.gov/gallery/ozone-hole/ Warning: Target URL returned error 404: Not Found Markdown Content: # Not Found The requested URL was not found on this server.",
+      "keywords": [
+        "found",
+        "gov",
+        "gsfc",
+        "nasa",
+        "url",
+        "404",
+        "http",
+        "svs",
+        "a010000",
+        "a011600",
+        "a011648",
+        "content",
+        "error",
+        "gallery"
+      ],
+      "hash": "9e554570365797e8c7acdad13811a4191f0c47a0d4a952208b813fb0be9ba69d",
+      "learned_at": "2026-12-06T20:05:39+00:00"
+    },
+    {
+      "url": "https://blog.arxiv.org/wp-content/uploads/2026/08/bg-solid-open-blue-og.png",
+      "title": "bg-solid-open-blue-og.png",
+      "summary": "Title: bg-solid-open-blue-og.png URL Source: https://blog.arxiv.org/wp-content/uploads/2026/08/bg-solid-open-blue-og.png Published Time: Wed, 26 Aug 2026 14:00:09 GMT Markdown Content: The text reads arXiv icon",
+      "keywords": [
+        "2026",
+        "arxiv",
+        "bg-solid-open-blue-og",
+        "png",
+        "aug",
+        "blog",
+        "content",
+        "gmt",
+        "https",
+        "icon",
+        "markdown",
+        "org",
+        "published",
+        "reads"
+      ],
+      "hash": "e460b47d291fd0ac2bc5ed563c954d64730194fefadd4433e00dd6b33de2754d",
+      "learned_at": "2026-12-06T20:05:41+00:00"
+    },
+    {
+      "url": "https://www.nasa.gov/careers/pathways",
+      "title": "NASA Careers: Pathways - NASA",
+      "summary": "Title: NASA Careers: Pathways - NASA URL Source: https://www.nasa.gov/careers/pathways Final URL: https://www.nasa.gov/careers/pathways/ Published Time: 2023-04-11T19:21:36Z Markdown Content: [![Image 1: NASA Logo](https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * Explore Search [![Image 2: NASA Logo](https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * News & Events ### [News & Events](https://www.nasa.gov/news/) * [News Releases](https://www.nasa.gov/2026-news-releases/) * [Recently Published](https://www.nasa.gov/news/recently-published/) * [Video Series on NASA+](https://plus.nasa.gov/series/) * [Podcasts & Audio](https://www.nasa.gov/podcasts-and-audio/) * [Blogs](https://www.nasa.gov/nasa-blogs/) * [Newsletters](https://www.nasa.gov/newsletters/) * [Social Media](https://www.nasa.go",
+      "keywords": [
+        "nasa",
+        "gov",
+        "https",
+        "www",
+        "search",
+        "news",
+        "science",
+        "events",
+        "images",
+        "multimedia",
+        "careers",
+        "image",
+        "pathways",
+        "plus"
+      ],
+      "hash": "fba04c1f4f0c91ba9087f9b3b9946c28dab9293b33ba945c48eb47b1395b1775",
+      "learned_at": "2026-12-06T20:05:46+00:00"
+    },
+    {
+      "url": "http://svs.gsfc.nasa.gov/vis/a000000/a002200/a002232/mdi0001_web.jpg",
+      "title": "mdi0001_web.jpg",
+      "summary": "Title: mdi0001_web.jpg URL Source: http://svs.gsfc.nasa.gov/vis/a000000/a002200/a002232/mdi0001_web.jpg Published Time: Thu, 06 Sep 2001 13:30:29 GMT Markdown Content: A whole different yellow sun in a black background",
+      "keywords": [
+        "jpg",
+        "mdi0001_web",
+        "2001",
+        "a000000",
+        "a002200",
+        "a002232",
+        "background",
+        "black",
+        "content",
+        "different",
+        "gmt",
+        "gov",
+        "gsfc",
+        "http"
+      ],
+      "hash": "9979d06367fadd7f4039a3b0a1a6103f759bd9f5d24723f498869d722098dd47",
+      "learned_at": "2026-12-06T20:05:48+00:00"
+    },
+    {
+      "url": "https://info.arxiv.org/help/submit_index.html",
+      "title": "Submit a Paper List for Conference Proceedings",
+      "summary": "Title: Submit a Paper List for Conference Proceedings URL Source: https://info.arxiv.org/help/submit_index.html Published Time: Mon, 30 Nov 2026 19:25:13 GMT Markdown Content: [](https://github.com/arXiv/arxiv-docs/blob/develop/source/help/submit_index.md \"Edit this page\") ## Submission of indexes for conference proceedings We encourage conference organizers to use arXiv as a way to distribute and archive conference papers. Conference proceedings may be made as a single submission (which is handled in the normal way), or as a set of individual papers with an index submission. **Note** individual papers within a proceedings must still conform to arXiv content policies and are moderated, as usual. Ideally, an index or overlay should provide information beyond what would be available from a keyword search on the [`Report-no`](https://info.arxiv.org/help/prep.html#report) metadata field. In ",
+      "keywords": [
+        "arxiv",
+        "papers",
+        "index",
+        "individual",
+        "conference",
+        "html",
+        "https",
+        "submission",
+        "org",
+        "help",
+        "info",
+        "proceedings",
+        "report",
+        "submit_index"
+      ],
+      "hash": "73dde1a57f2e7d586445f6b7804e10d3d1712227ee8fc2f514a2c74f9f0aa89f",
+      "learned_at": "2026-12-06T20:05:49+00:00"
+    },
+    {
+      "url": "https://info.arxiv.org/help/tar.html",
+      "title": "Creating tar and zip Files for Upload",
+      "summary": "Title: Creating tar and zip Files for Upload URL Source: https://info.arxiv.org/help/tar.html Markdown Content: [](https://github.com/arXiv/arxiv-docs/blob/develop/source/help/tar.md \"Edit this page\") Many submissions have multiple files and are much more convenient to upload if packaged in a single file. Two good utilities for doing this are [tar](https://info.arxiv.org/help/tar.html#tar) and [zip](https://info.arxiv.org/help/tar.html#zip). Note that arXiv does not currently support `rar` archives, or `bz` or `bz2` compression. Also, you must not simply concatenate files together since arXiv will have no way of sensibly unpacking them. ### `tar` files The utility `tar` (for Tape ARchive) is a good way to package up multiple files into a single package. `tar` is available for all platforms and is installed by default on most Linux/Unix systems and on Macs with OSX. See our [discussion of",
+      "keywords": [
+        "tar",
+        "files",
+        "arxiv",
+        "file",
+        "help",
+        "https",
+        "mystuff",
+        "zip",
+        "eps",
+        "html",
+        "info",
+        "org",
+        "create",
+        "foo"
+      ],
+      "hash": "8cf86aa2c85b3faba0324cb4ee64662032c5ba69c65656a2bf5e6d1ba8a98c24",
+      "learned_at": "2026-12-06T20:05:51+00:00"
+    },
+    {
+      "url": "https://blog.arxiv.org/wp-content/uploads/2026/10/arXiv-Monthly-Submissions-September-2026.png",
+      "title": "arXiv-Monthly-Submissions-September-2026.png",
+      "summary": "Title: arXiv-Monthly-Submissions-September-2026.png URL Source: https://blog.arxiv.org/wp-content/uploads/2026/10/arXiv-Monthly-Submissions-September-2026.png Published Time: Thu, 01 Oct 2026 15:02:38 GMT Markdown Content: Annual increase in submissions for health and welfare calls from 1989 to 2023",
+      "keywords": [
+        "2026",
+        "arxiv-monthly-submissions-september-2026",
+        "png",
+        "1989",
+        "2023",
+        "annual",
+        "arxiv",
+        "blog",
+        "calls",
+        "content",
+        "gmt",
+        "health",
+        "https",
+        "increase"
+      ],
+      "hash": "85f0060b4e47b2545bb9eb3683aa02b05bd32d9320105a0844eef72526633d11",
+      "learned_at": "2026-12-06T20:05:54+00:00"
     }
   ],
   "failures": [
@@ -29361,6 +29400,21 @@
     }
   ],
   "events": [
+    {
+      "at": "2026-12-06T20:05:54+00:00",
+      "kind": "core_unchanged",
+      "message": "No candidate beat the current core",
+      "score": 0.944444,
+      "hosts": 24,
+      "candidate_errors": []
+    },
+    {
+      "at": "2026-12-06T20:05:54+00:00",
+      "kind": "crawl",
+      "message": "Crawl cycle learned 8 new pages",
+      "attempted": 22,
+      "frontier": 2499
+    },
     {
       "at": "2026-12-06T11:55:53+00:00",
       "kind": "core_promoted",
@@ -30282,29 +30336,14 @@
       "message": "Crawl cycle learned 8 new pages",
       "attempted": 23,
       "frontier": 2496
-    },
-    {
-      "at": "2026-11-18T01:48:41+00:00",
-      "kind": "core_unchanged",
-      "message": "No candidate beat the current core",
-      "score": 0.944444,
-      "hosts": 24,
-      "candidate_errors": []
-    },
-    {
-      "at": "2026-11-18T01:48:41+00:00",
-      "kind": "crawl",
-      "message": "Crawl cycle learned 8 new pages",
-      "attempted": 12,
-      "frontier": 2496
     }
   ],
   "metrics": {
-    "successful_fetches": 2025,
+    "successful_fetches": 2033,
     "failed_fetches": 39,
     "duplicate_pages": 2,
     "candidate_promotions": 91,
-    "candidate_rejections": 220
+    "candidate_rejections": 221
   },
   "core_genome": {
     "query_weight": 3.0,
