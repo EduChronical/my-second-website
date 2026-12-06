@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generation": 311,
+  "generation": 312,
   "core_version": 91,
-  "runs": 310,
-  "pages_learned": 2013,
-  "last_run": "2026-12-05T22:01:24+00:00",
+  "runs": 311,
+  "pages_learned": 2018,
+  "last_run": "2026-12-06T03:09:47+00:00",
   "last_model_mutation": "2026-09-26T11:52:50+00:00",
   "frontier": [
     "https://d2pn8kiwq2w21t.cloudfront.net/images/383_93-1-640.width-1024.jpg",
@@ -244,11 +244,8 @@
     "http://www.adobe.com/products/acrobat/alternate.html",
     "http://www.palgrave.com/",
     "http://astrogeology.usgs.gov/Projects/PlanetaryMapping/VenusMappers/TOC.html",
-    "http://planetarydata.org/",
     "http://announcements.surf.caltech.edu/index.cfm?event=ShowAOPublicList&type=SURF&formType=AO_JPL",
     "http://sat.gov.in/scripts/showdailyboard.asp",
-    "http://polac.obspm.fr/llrdatae.html",
-    "http://aa.usno.navy.mil/data/index.php",
     "http://cypherpunks.faithweb.com/nomime.html",
     "http://cypherpunks.faithweb.com/nomime.html",
     "http://cypherpunks.faithweb.com/nomime.html",
@@ -256,6 +253,9 @@
     "http://cypherpunks.faithweb.com/nomime.html",
     "http://tools.google.com/",
     "http://authorservices.springernature.cn/",
+    "http://planetarydata.org/",
+    "http://polac.obspm.fr/llrdatae.html",
+    "http://aa.usno.navy.mil/data/index.php",
     "http://www.iau.org/static/resolutions/IAU2012_English.pdf",
     "http://www.mapaplanet.org/explorer/moon.html",
     "http://www.nineplanets.org/luna.html",
@@ -283,30 +283,6 @@
     "http://webaim.org/intro/",
     "http://pa11y.org/",
     "http://wms.lroc.asu.edu/lroc/view_rdr/WAC_HAPKE_NORMALIZED",
-    "https://jpl.nasa.gov/who-we-are/jpl-annual-reports",
-    "https://www.nasa.gov/wp-content/uploads/2025/12/featured-image.png?w=1024",
-    "https://www.nasa.gov/wp-content/uploads/2024/12/ipa-ssdif-1124-copy-2.jpg?w=819",
-    "https://www.nasa.gov/wp-content/uploads/2025/08/k-bisci-portraits-0002.jpg?w=1024",
-    "https://svs.gsfc.nasa.gov/vis/a000000/a003000/a003032/frames/1024x512/background-pacific-bluemarble.png",
-    "https://svs.gsfc.nasa.gov/vis/a000000/a003000/a003032/frames/1024x512/cld_f.0001.png",
-    "https://svs.gsfc.nasa.gov/vis/a000000/a003000/a003032/frames/1024x512/cld_f.0002.png",
-    "https://svs.gsfc.nasa.gov/vis/a000000/a003000/a003032/frames/1024x512/cld_f.0003.png",
-    "https://svs.gsfc.nasa.gov/vis/a000000/a003000/a003032/frames/1024x512/cld_f.0004.png",
-    "https://svs.gsfc.nasa.gov/vis/a000000/a003000/a003032/frames/1024x512/cld_f.0005.png",
-    "https://svs.gsfc.nasa.gov/vis/a000000/a003000/a003032/frames/1024x512/cld_f.0006.png",
-    "https://svs.gsfc.nasa.gov/vis/a000000/a003000/a003032/frames/1024x512/cld_f.0007.png",
-    "https://svs.gsfc.nasa.gov/vis/a010000/a014900/a014934/ARTEMIS_II_BANNER_english2.jpeg",
-    "https://svs.gsfc.nasa.gov/gallery/artemis-iiscience/",
-    "https://svs.gsfc.nasa.gov/vis/a020000/a020400/a020412/Artemis-II-Trajectory-Thumbnail_Small.jpg",
-    "https://svs.gsfc.nasa.gov/search/?search=Apollo",
-    "https://svs.gsfc.nasa.gov/search/?search=Apollo",
-    "https://svs.gsfc.nasa.gov/search/?search=Apollo",
-    "https://www.nasa.gov/mission/artemis-ii/",
-    "https://www.nasa.gov/stem-content/artemis-ii-observe-the-moon/",
-    "https://science.nasa.gov/directorates/smd/avatars-for-astronaut-health-nasa-artemis-ii/",
-    "https://www3.nasa.gov/send-your-name-with-artemis/",
-    "https://www.nasa.gov/wp-content/uploads/2026/01/artemis-ii-press-kit.pdf?emrc=18e51f",
-    "https://www.nasa.gov/hrp/ongoing-hrp-research/",
     "http://svs.gsfc.nasa.gov/api/search/?limit=100&offset=100&search=Apollo",
     "http://svs.gsfc.nasa.gov/14983/",
     "http://svs.gsfc.nasa.gov/14995/",
@@ -2494,7 +2470,32 @@
     "https://d2abighoujyq4g.cloudfront.net/uploads/8954f6d9-aedf-43e6-8be3-f7e4cb823091.png",
     "https://indico.pku.edu.cn/event/71/",
     "https://d2abighoujyq4g.cloudfront.net/uploads/8ff76ab5-06d8-4446-9931-e8d5280c1aaf.png",
-    "https://website.iceriverbj.com/mobile/"
+    "https://website.iceriverbj.com/mobile/",
+    "https://www.nasa.gov/wp-content/uploads/2025/12/featured-image.png?w=1024",
+    "https://svs.gsfc.nasa.gov/vis/a000000/a003000/a003032/frames/1024x512/cld_f.0001.png",
+    "https://svs.gsfc.nasa.gov/vis/a000000/a003000/a003032/frames/1024x512/cld_f.0002.png",
+    "https://svs.gsfc.nasa.gov/vis/a000000/a003000/a003032/frames/1024x512/cld_f.0003.png",
+    "https://svs.gsfc.nasa.gov/vis/a000000/a003000/a003032/frames/1024x512/cld_f.0004.png",
+    "https://svs.gsfc.nasa.gov/vis/a000000/a003000/a003032/frames/1024x512/cld_f.0005.png",
+    "https://svs.gsfc.nasa.gov/vis/a000000/a003000/a003032/frames/1024x512/cld_f.0006.png",
+    "https://svs.gsfc.nasa.gov/vis/a000000/a003000/a003032/frames/1024x512/cld_f.0007.png",
+    "https://svs.gsfc.nasa.gov/vis/a010000/a014900/a014934/ARTEMIS_II_BANNER_english2.jpeg",
+    "https://svs.gsfc.nasa.gov/gallery/artemis-iiscience/",
+    "https://svs.gsfc.nasa.gov/search/?search=Apollo",
+    "https://svs.gsfc.nasa.gov/search/?search=Apollo",
+    "https://svs.gsfc.nasa.gov/search/?search=Apollo",
+    "https://www.nasa.gov/mission/artemis-ii/",
+    "https://www.nasa.gov/stem-content/artemis-ii-observe-the-moon/",
+    "https://science.nasa.gov/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fscience.nasa.gov%2Fdirectorates%2Fsmd%2Favatars-for-astronaut-health-nasa-artemis-ii%2F",
+    "https://science.nasa.gov/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fscience.nasa.gov%2Fdirectorates%2Fsmd%2Favatars-for-astronaut-health-nasa-artemis-ii%2F",
+    "https://science.nasa.gov/wp-content/plugins/nasa-hds-core-setup/assets/favicons/apple-touch-icon-144x144.png",
+    "https://science.nasa.gov/wp-content/plugins/nasa-hds-core-setup/assets/favicons/apple-touch-icon-152x152.png",
+    "https://science.nasa.gov/wp-content/plugins/nasa-hds-core-setup/assets/favicons/apple-touch-icon-180x180.png",
+    "https://science.nasa.gov/wp-content/plugins/nasa-hds-core-setup/assets/favicons/favicon-16x16.png",
+    "https://science.nasa.gov/wp-content/plugins/nasa-hds-core-setup/assets/favicons/favicon-32x32.png",
+    "https://science.nasa.gov/wp-content/plugins/nasa-hds-core-setup/assets/favicons/favicon-57x57.png",
+    "https://www.nasa.gov/wp-content/uploads/2026/01/artemis-ii-press-kit.pdf?emrc=18e51f",
+    "https://www.nasa.gov/hrp/ongoing-hrp-research/"
   ],
   "visited": {
     "https://www.isro.gov.in/": {
@@ -15285,124 +15286,43 @@
     "https://d2pn8kiwq2w21t.cloudfront.net/images/directions3.width-1024.jpg": {
       "at": "2026-12-05T22:01:44+00:00",
       "status": "robots_disallow"
+    },
+    "https://jpl.nasa.gov/who-we-are/jpl-annual-reports": {
+      "at": "2026-12-06T03:09:47+00:00",
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "https://www.nasa.gov/wp-content/uploads/2024/12/ipa-ssdif-1124-copy-2.jpg?w=819": {
+      "at": "2026-12-06T03:09:49+00:00",
+      "status": "ok",
+      "hash": "688768886ac3c824d706c5b76da49831aea66d2cd9b60f4f08da8901f5ef6f42"
+    },
+    "https://www.nasa.gov/wp-content/uploads/2025/08/k-bisci-portraits-0002.jpg?w=1024": {
+      "at": "2026-12-06T03:09:52+00:00",
+      "status": "ok",
+      "hash": "ffa4af8019605e15df5e3ba99c1901dfa6034766529ff910bf7342480bf4ae65"
+    },
+    "https://svs.gsfc.nasa.gov/vis/a020000/a020400/a020412/Artemis-II-Trajectory-Thumbnail_Small.jpg": {
+      "at": "2026-12-06T03:09:53+00:00",
+      "status": "ok",
+      "hash": "f80a07caef4806c12c6d02ad196dc83a8a83d27bd7a7a32aab5179359341761f"
+    },
+    "https://svs.gsfc.nasa.gov/vis/a000000/a003000/a003032/frames/1024x512/background-pacific-bluemarble.png": {
+      "at": "2026-12-06T03:09:54+00:00",
+      "status": "ok",
+      "hash": "aacf3295594f84719ac0e1dc4fafa90701cc20775106473ffb8c2357cb7fd56b"
+    },
+    "https://science.nasa.gov/directorates/smd/avatars-for-astronaut-health-nasa-artemis-ii/": {
+      "at": "2026-12-06T03:09:55+00:00",
+      "status": "ok",
+      "hash": "8e31757c141f7711a16eb25659c796c887a0abab54b0f2192d7b775f8118fe1c"
+    },
+    "https://www3.nasa.gov/send-your-name-with-artemis/": {
+      "at": "2026-12-06T03:09:56+00:00",
+      "status": "robots_disallow"
     }
   },
   "memory": [
-    {
-      "url": "https://thejplstore.com/collections/space-humor-series",
-      "title": "Space Humor Series",
-      "summary": "Title: Space Humor Series URL Source: https://thejplstore.com/collections/space-humor-series Warning: Target URL returned error 403: Forbidden Markdown Content: [Skip to content](https://thejplstore.com/collections/space-humor-series#MainContent) Exclusive JPL merchandise: Celebrating our 90th anniversary! Stay tuned for new arrivals. Submit Get Your Space Fix [![Image 1: The JPL Store](https://thejplstore.com/cdn/shop/files/JPL-Store-Logo_550x.png?v=1712965434)](https://thejplstore.com/)[![Image 2: The JPL Store](https://thejplstore.com/cdn/shop/files/JPL-Store-Logo_550x.png?v=1712965434)](https://thejplstore.com/) [Account](https://thejplstore.com/account) [Search](https://thejplstore.com/search) Close Search Loading... * [![Image 3](https://thejplstore.com/collections/space-humor-series) ### Mars](https://thejplstore.com/collections/mars) * [![Image 4](https://thejplstore.com/collecti",
-      "keywords": [
-        "https",
-        "com",
-        "thejplstore",
-        "collections",
-        "image",
-        "space-humor-series",
-        "pages",
-        "apparel",
-        "jpl",
-        "search",
-        "space",
-        "1712965434",
-        "accessories",
-        "account"
-      ],
-      "hash": "8913ca72e7a80eed36a1679178f1f199a35fb555e06b375183b2cac75f1973b0",
-      "learned_at": "2026-11-07T22:57:38+00:00"
-    },
-    {
-      "url": "https://thejplstore.com/collections/mars-rover",
-      "title": "Mars Rover",
-      "summary": "Title: Mars Rover URL Source: https://thejplstore.com/collections/mars-rover Warning: Target URL returned error 403: Forbidden Markdown Content: [Skip to content](https://thejplstore.com/collections/mars-rover#MainContent) Exclusive JPL merchandise: Celebrating our 90th anniversary! Stay tuned for new arrivals. Submit Get Your Space Fix [![Image 1: The JPL Store](https://thejplstore.com/cdn/shop/files/JPL-Store-Logo_550x.png?v=1712965434)](https://thejplstore.com/)[![Image 2: The JPL Store](https://thejplstore.com/cdn/shop/files/JPL-Store-Logo_550x.png?v=1712965434)](https://thejplstore.com/) [Account](https://thejplstore.com/account) [Search](https://thejplstore.com/search) Close Search Loading... * [![Image 3](https://thejplstore.com/collections/mars-rover) ### Mars](https://thejplstore.com/collections/mars) * [![Image 4](https://thejplstore.com/collections/mars-rover) ### Accessories]",
-      "keywords": [
-        "com",
-        "https",
-        "thejplstore",
-        "collections",
-        "image",
-        "mars-rover",
-        "pages",
-        "apparel",
-        "jpl",
-        "mars",
-        "search",
-        "1712965434",
-        "accessories",
-        "account"
-      ],
-      "hash": "05376ce46c392b82139b38efd32155531eae7a603cd2bfbae6fe6a6ef92cd8ed",
-      "learned_at": "2026-11-07T22:57:49+00:00"
-    },
-    {
-      "url": "https://www.natureasia.com/ja-jp",
-      "title": "Nature Portfolio",
-      "summary": "Title: Nature Portfolio URL Source: https://www.natureasia.com/ja-jp Published Time: Thu, 08 May 2025 23:15:48 GMT Markdown Content: ## プライバシーの選択 弊社ではサイトが確実に機能するように必須クッキーを使用しています。また、広告、コンテンツのパーソナライズ、使用状況の分析、ソーシャルメディア用にオプションのクッキーも使用しています。 オプションのクッキーの使用に同意する場合、サードパーティへの転送も含む、個人情報の処理に同意したものとみなされます。一部のサードパーティは欧州経済領域外にあり、データ保護の基準はそれぞれ異なります。個人データの使用に関する詳細については、[プライバシーポリシー](https://www.natureasia.com/ja-jp/info/privacy) をご覧ください。 さらなる情報の参照や選択内容の変更は、設定の管理 で行ってください。 すべてのクッキーに同意する オプションのクッキーを拒否する * [nature.com](http://www.nature.com/ \"opens in a new window\") * [サイト登録](https://www.natureasia.com/secure/ja-jp/register) * [ログイン](https://www.natureasia.com/secure/ja-jp/login) * [日本語](https://www.natureasia.com/ja-jp#) * [English](https://www.natureasia.com/en) * [中文（简体）](http://www.naturechina.com/?utm_source=natureasiajp \"opens in a new window\") [![Image 1: natureasia.com](https://www.natureasia.com/s",
-      "keywords": [
-        "com",
-        "www",
-        "natureasia",
-        "https",
-        "ja-jp",
-        "nature",
-        "http",
-        "biology",
-        "common",
-        "english",
-        "header",
-        "image",
-        "img",
-        "natureasiajp"
-      ],
-      "hash": "9bf9fe79f843b0e778d88e49ae744f99f4980cf894a7c41bf91af1911f295366",
-      "learned_at": "2026-11-07T22:58:00+00:00"
-    },
-    {
-      "url": "https://idp.nature.com/auth/personal/springernature?redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnature-index%2F",
-      "title": "Springer Nature account - log in or register",
-      "summary": "Title: Springer Nature account - log in or register URL Source: https://idp.nature.com/auth/personal/springernature?redirect_uri=https://www.nature.com/nature-index/ Final URL: https://idp-personal-authenticator.springernature.com/gateway?response_type=code&redirect_uri=https%3A%2F%2Fidp.springernature.com%2Fauthed%2Fsso&state=df5cfa3f-611c-4baa-a88b-cdc710aa8fb8&target_redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnature-index%2F Markdown Content: ## Your privacy, your choice We use essential cookies to make sure the site can function. We also use optional cookies for advertising, personalisation of content, usage analysis, and social media, as well as to allow video information to be shared for both marketing, analytics and editorial purposes. By accepting optional cookies, you consent to the processing of your personal data - including transfers to third parties. Some third parties are ",
-      "keywords": [
-        "com",
-        "https",
-        "nature",
-        "springernature",
-        "cookies",
-        "data",
-        "information",
-        "personal",
-        "use",
-        "content",
-        "optional",
-        "parties",
-        "privacy",
-        "redirect_uri"
-      ],
-      "hash": "e2f368f13062b6872046e0df18147b2f9505795236118e75a67ed7ac0b46f634",
-      "learned_at": "2026-11-08T02:14:21+00:00"
-    },
-    {
-      "url": "https://www.jpl.nasa.gov/images/mars-jpl-travel-poster",
-      "title": "Mars - JPL Travel Poster",
-      "summary": "Title: Mars - JPL Travel Poster URL Source: https://www.jpl.nasa.gov/images/mars-jpl-travel-poster Final URL: https://www.jpl.nasa.gov/images/mars-jpl-travel-poster/ Markdown Content: [](https://www.jpl.nasa.gov/images/mars-jpl-travel-poster/) Skip to main content [JPL](https://www.jpl.nasa.gov/) [Careers](https://www.jpl.jobs/) [Education](https://www.jpl.nasa.gov/edu/) [Science & Technology](https://www.jpl.nasa.gov/science-and-technology/) [](https://www.nasa.gov/ \"NASA\") [](https://www.jpl.nasa.gov/ \"JPL Home\") ![Image 1: JPL Logo](https://www.jpl.nasa.gov/_nuxt/logo-tribrand-color.CrK_FdfP.svg) About JPL Missions News Galleries Events Visit Topics [](https://www.nasa.gov/ \"NASA\") [](https://www.jpl.nasa.gov/ \"JPL Home\") ![Image 2: JPL Logo](https://www.jpl.nasa.gov/_nuxt/logo-tribrand-color.CrK_FdfP.svg) [Image](https://www.jpl.nasa.gov/images/) # Mars - JPL Travel Poster Jet Propul",
-      "keywords": [
-        "jpl",
-        "https",
-        "nasa",
-        "www",
-        "gov",
-        "mars",
-        "who-we-are",
-        "images",
-        "exploration",
-        "image",
-        "jpg",
-        "poster",
-        "cloudfront",
-        "d2pn8kiwq2w21t"
-      ],
-      "hash": "ce1dd16fc1becece8067afc7483d34734b7fff39e6593779426dbfad12ac817b",
-      "learned_at": "2026-11-08T02:14:24+00:00"
-    },
     {
       "url": "https://www.jpl.nasa.gov/who-we-are/slice-of-history/",
       "title": "Slice of History",
@@ -29080,6 +29000,121 @@
       ],
       "hash": "5fc6f70c89dac68f1174560ccdcd4c438670fe455248a14b61cd97531601e5a8",
       "learned_at": "2026-12-05T22:01:43+00:00"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/12/ipa-ssdif-1124-copy-2.jpg?w=819",
+      "title": "www.nasa.gov/wp-content/uploads/2024/12/ipa-ssdif-1124-copy-2.jpg",
+      "summary": "����\u0000\u0010JFIF\u0000\u0001\u0001\u0000\u0000\u0001\u0000\u0001\u0000\u0000��-�http://ns.adobe.com/xap/1.0/\u0000<?xpacket begin=\"﻿\" id=\"W5M0MpCehiHzreSzNTczkc9d\"?> <x:xmpmeta xmlns:x=\"adobe:ns:meta/\" x:xmptk=\"XMP Core 4.4.0-Exiv2\"> <rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"> <rdf:Description rdf:about=\"\" xmlns:xmp=\"http://ns.adobe.com/xap/1.0/\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\" xmlns:xml=\"http://www.w3.org/XML/1998/namespace\" xmlns:aux=\"http://ns.adobe.com/exif/1.0/aux/\" xmlns:exifEX=\"http://cipa.jp/exif/1.0/\" xmlns:photoshop=\"http://ns.adobe.com/photoshop/1.0/\" xmlns:xmpMM=\"http://ns.adobe.com/xap/1.0/mm/\" xmlns:stEvt=\"http://ns.adobe.com/xap/1.0/sType/ResourceEvent#\" xmlns:stRef=\"http://ns.adobe.com/xap/1.0/sType/ResourceRef#\" xmlns:xmpDM=\"http://ns.adobe.com/xmp/1.0/DynamicMedia/\" xmlns:crs=\"http://ns.adobe.com/camera-raw-settings/1.0/\" xmp:CreatorTool=\"Adobe Photoshop Lightroom Classic 14.0.1 (Macintosh)\" xmp:",
+      "keywords": [
+        "crs",
+        "http",
+        "xmlns",
+        "adobe",
+        "com",
+        "photoshop",
+        "xmp",
+        "aux",
+        "rdf",
+        "xap",
+        "xmpmm",
+        "exifex",
+        "org",
+        "true"
+      ],
+      "hash": "688768886ac3c824d706c5b76da49831aea66d2cd9b60f4f08da8901f5ef6f42",
+      "learned_at": "2026-12-06T03:09:49+00:00"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/08/k-bisci-portraits-0002.jpg?w=1024",
+      "title": "www.nasa.gov/wp-content/uploads/2025/08/k-bisci-portraits-0002.jpg",
+      "summary": "����\u0000\u0010JFIF\u0000\u0001\u0001\u0000\u0000\u0001\u0000\u0001\u0000\u0000��l�http://ns.adobe.com/xap/1.0/\u0000<?xpacket begin=\"﻿\" id=\"W5M0MpCehiHzreSzNTczkc9d\"?> <x:xmpmeta xmlns:x=\"adobe:ns:meta/\" x:xmptk=\"XMP Core 4.4.0-Exiv2\"> <rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"> <rdf:Description rdf:about=\"\" xmlns:xmp=\"http://ns.adobe.com/xap/1.0/\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\" xmlns:xml=\"http://www.w3.org/XML/1998/namespace\" xmlns:aux=\"http://ns.adobe.com/exif/1.0/aux/\" xmlns:exifEX=\"http://cipa.jp/exif/1.0/\" xmlns:photoshop=\"http://ns.adobe.com/photoshop/1.0/\" xmlns:xmpMM=\"http://ns.adobe.com/xap/1.0/mm/\" xmlns:stEvt=\"http://ns.adobe.com/xap/1.0/sType/ResourceEvent#\" xmlns:stRef=\"http://ns.adobe.com/xap/1.0/sType/ResourceRef#\" xmlns:xmpRights=\"http://ns.adobe.com/xap/1.0/rights/\" xmlns:xmpDM=\"http://ns.adobe.com/xmp/1.0/DynamicMedia/\" xmlns:exif=\"http://ns.adobe.com/exif/1.0/\" xmlns:crs=\"http://ns.adobe.com/came",
+      "keywords": [
+        "xmlns",
+        "http",
+        "adobe",
+        "com",
+        "crs",
+        "xmp",
+        "exif",
+        "aux",
+        "photoshop",
+        "xap",
+        "rdf",
+        "xmpmm",
+        "org",
+        "stype"
+      ],
+      "hash": "ffa4af8019605e15df5e3ba99c1901dfa6034766529ff910bf7342480bf4ae65",
+      "learned_at": "2026-12-06T03:09:52+00:00"
+    },
+    {
+      "url": "https://svs.gsfc.nasa.gov/vis/a020000/a020400/a020412/Artemis-II-Trajectory-Thumbnail_Small.jpg",
+      "title": "svs.gsfc.nasa.gov/vis/a020000/a020400/a020412/Artemis-II-Trajectory-Thumbnail_Small.jpg",
+      "summary": "���� XICC_PROFILE\u0000\u0001\u0001\u0000\u0000 HLino\u0002\u0010\u0000\u0000mntrRGB XYZ \u0007�\u0000\u0002\u0000 \u0000\u0006\u00001\u0000\u0000acspMSFT\u0000\u0000\u0000\u0000IEC sRGB\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000��\u0000\u0001\u0000\u0000\u0000\u0000�-HP \u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0011cprt\u0000\u0000\u0001P\u0000\u0000\u00003desc\u0000\u0000\u0001�\u0000\u0000\u0000lwtpt\u0000\u0000\u0001�\u0000\u0000\u0000\u0014bkpt\u0000\u0000\u0002\u0004\u0000\u0000\u0000\u0014rXYZ\u0000\u0000\u0002\u0018\u0000\u0000\u0000\u0014gXYZ\u0000\u0000\u0002,\u0000\u0000\u0000\u0014bXYZ\u0000\u0000\u0002@\u0000\u0000\u0000\u0014dmnd\u0000\u0000\u0002T\u0000\u0000\u0000pdmdd\u0000\u0000\u0002�\u0000\u0000\u0000�vued\u0000\u0000\u0003L\u0000\u0000\u0000�view\u0000\u0000\u0003�\u0000\u0000\u0000$lumi\u0000\u0000\u0003�\u0000\u0000\u0000\u0014meas\u0000\u0000\u0004 \u0000\u0000\u0000$tech\u0000\u0000\u00040\u0000\u0000\u0000 rTRC\u0000\u0000\u0004<\u0000\u0000\b gTRC\u0000\u0000\u0004<\u0000\u0000\b bTRC\u0000\u0000\u0004<\u0000\u0000\b text\u0000\u0000\u0000\u0000Copyright (c) 1998 Hewlett-Packard Company\u0000\u0000desc\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0012sRGB IEC61966-2.1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0012sRGB IEC61966-2.1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000XYZ \u0000\u0000\u0000\u0000\u0000\u0000�Q\u0000\u0001\u0000\u0000\u0000\u0001\u0016�XYZ \u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000XYZ \u0000\u0000\u0000\u0000\u0000\u0000o�\u0000\u00008�\u0000\u0000\u0003�XYZ \u0000\u0000\u0000\u0000\u0000\u0000b�\u0000\u0000��\u0000\u0000\u0018�XYZ \u0000\u0000\u0000\u0000\u0000\u0000$�\u0000\u0000\u000f�\u0000\u0000��desc\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0016IEC http://www.iec.ch\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0016IEC http://www.iec.ch\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000desc\u0000\u0000\u0000\u0000\u0000\u0000\u0000.IEC 61966-2.1 Default RGB colour space - sRGB\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000.IEC 61966-2.1 Default RGB colour space - sRGB\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000desc\u0000\u0000\u0000\u0000\u0000\u0000\u0000,Reference Viewing Conditi",
+      "keywords": [
+        "iec",
+        "xyz",
+        "srgb",
+        "desc",
+        "iec61966-2",
+        "61966-2",
+        "colour",
+        "condition",
+        "default",
+        "http",
+        "ici",
+        "meas",
+        "reference",
+        "rgb"
+      ],
+      "hash": "f80a07caef4806c12c6d02ad196dc83a8a83d27bd7a7a32aab5179359341761f",
+      "learned_at": "2026-12-06T03:09:53+00:00"
+    },
+    {
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a003000/a003032/frames/1024x512/background-pacific-bluemarble.png",
+      "title": "svs.gsfc.nasa.gov/vis/a000000/a003000/a003032/frames/1024x512/background-pacific-bluemarble.png",
+      "summary": "�PNG \u001a \u0000\u0000\u0000 IHDR\u0000\u0000\u0004\u0000\u0000\u0000\u0002\u0000\u0010\u0002\u0000\u0000\u0000�?U�\u0000\u0000�\u0000IDATx���e�\u0014ٖ/���H�rw�p�pw�ơq�� \u001ak������ݡp�*�]�%\"��!���;sߙ;s��\u0013�|�����*2232c���\"*�JU�:D\"�H$\u0012�D\"�H$\u0012�D\"�H$\u0012��0� \u0010�D\"�H$\u0012�D\"�H$\u0012�D\"�H�_OL\u0000�D\"�H$\u0012�D\"�H$\u0012�D\"�H�'$&\u0000D\"�H$\u0012�D\"�H$\u0012�D\"�H$�\u0013\u0012\u0013\u0000\"�H$\u0012�D\"�H$\u0012�D\"�H$\u0012� � \u0000�H$\u0012�D\"�H$\u0012�D\"�H$\u0012����\u0004�H$\u0012�D\"�H$\u0012�D\"�H$\u0012�DBb\u0002@$\u0012�D\"�H$\u0012�D\"�H$\u0012�D�?!1\u0001 \u0012�D\"�H$\u0012�D\"�H$\u0012�D\"џ��\u0000\u0010�D\"�H$\u0012�D\"�H$\u0012�D\"��OHL\u0000�D\"�H$\u0012�D\"�H$\u0012�D\"�H�'$&\u0000D\"�H$\u0012�D\"�H$\u0012�D\"�H$�\u0013\u0012\u0013\u0000\"�H$\u0012�D\"�H$\u0012�D\"�H$\u0012� � \u0000�H$\u0012�D\"�H$\u0012�D\"�H$\u0012����\u0004�H$\u0012�D\"�H$\u0012�D\"�H$\u0012�DB���\u0006�D\"�H$\u0012�D\"�H$\u0012�D\"�� \u0005\u0005\u0005\u0001\u0001��k\\\\�s���]((\u00040`�B�\u0000 \u0001\u0002\u0004\u0010\u00108��� r�!+���\u0000\u0001�\u000ez��\u000e7h��\\\u0014A\u00019d\bD t�@\u0002\u0002\u0019d``� \u0002 P\u0000;�pB� v���\u0013 TPC\u0003\u0006 (�0�\b\u000e (��N\u0005*��#�0��P�\u0005�+��e!�\u0004\u00120`���_�w�?\u0005q\u0005�H$\u0012�D\"�H$\u0012�D\"����\u0015p�>���߆�\u0006\u001b�� \u00135S3L�DM0�\u0002 l�� + p�VvK\u0007 �ʾ�a��o��`���Ya-���ﮱ|��u���6W�\u0007\u000f�l����迎k�;�({\u0004 �����\u0017+5S3le�\u0007�W9d��2*!\u0010�\b�7�\u0010\u0006ϲ�} �A\u0015x�\u0013��Gl1\u0016c<Z�%j�\u0016j\"\u000eiH�%�� \u0003\u0018?Ɨ\\%��DR�i�4a��)�\u0014�#��$1k���DF��bg��\u0000I\u0000;FB$��))')�N`g7�r�\u001b��Ld?�o�:l5�\u0012s�\u0019� `j1M�f",
+      "keywords": [
+        "-f1",
+        "-ԍѹ",
+        "0rh",
+        "2232c",
+        "3qlu",
+        "4cj1u",
+        "4dct",
+        "5s3l",
+        "5s3le",
+        "7q8",
+        "9üa",
+        "_ol",
+        "dm0",
+        "dҕt"
+      ],
+      "hash": "aacf3295594f84719ac0e1dc4fafa90701cc20775106473ffb8c2357cb7fd56b",
+      "learned_at": "2026-12-06T03:09:54+00:00"
+    },
+    {
+      "url": "https://science.nasa.gov/directorates/smd/avatars-for-astronaut-health-nasa-artemis-ii/",
+      "title": "science.nasa.gov/directorates/smd/avatars-for-astronaut-health-nasa-artemis-ii/",
+      "summary": "Avatars for Astronaut Health to Fly on NASA’s Artemis II - NASA Science Explore Search News & Events News & Events Recently Published Video Series on NASA+ Podcasts & Audio Blogs Newsletters Social Media Media Resources Multimedia Multimedia NASA+ Images NASA Live NASA Apps Podcasts Image of the Day e-Books 3D Resources Interactives STEM Multimedia NASA Brand & Usage Guidelines NASA+ Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Highlights 1 min read NASA’s Europa Clipper Successfully Completes Earth Gravity Assist article 2 days ago 5 min read NASA’s Webb Shows How Supernova Dust Chronicles Star Evolution article 2 weeks ago 3 min read What’s Up: December 2026 Skywatching Tips from NA",
+      "keywords": [
+        "nasa",
+        "science",
+        "space",
+        "earth",
+        "missions",
+        "multimedia",
+        "technology",
+        "resources",
+        "search",
+        "aeronautics",
+        "ago",
+        "artemis",
+        "article",
+        "events"
+      ],
+      "hash": "8e31757c141f7711a16eb25659c796c887a0abab54b0f2192d7b775f8118fe1c",
+      "learned_at": "2026-12-06T03:09:55+00:00"
     }
   ],
   "failures": [
@@ -29272,9 +29307,29 @@
       "at": "2026-12-04T08:13:40+00:00",
       "url": "https://planetquest.jpl.nasa.gov/",
       "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'planetquest.jpl.nasa.gov'. (_ssl.c:1011)>"
+    },
+    {
+      "at": "2026-12-06T03:09:47+00:00",
+      "url": "https://jpl.nasa.gov/who-we-are/jpl-annual-reports",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     }
   ],
   "events": [
+    {
+      "at": "2026-12-06T03:09:56+00:00",
+      "kind": "core_unchanged",
+      "message": "No candidate beat the current core",
+      "score": 0.944444,
+      "hosts": 24,
+      "candidate_errors": []
+    },
+    {
+      "at": "2026-12-06T03:09:56+00:00",
+      "kind": "crawl",
+      "message": "Crawl cycle learned 5 new pages",
+      "attempted": 24,
+      "frontier": 2489
+    },
     {
       "at": "2026-12-05T22:01:44+00:00",
       "kind": "core_unchanged",
@@ -30185,40 +30240,14 @@
       "message": "Crawl cycle learned 8 new pages",
       "attempted": 9,
       "frontier": 2500
-    },
-    {
-      "at": "2026-11-17T10:42:09+00:00",
-      "kind": "core_promoted",
-      "message": "Promoted evolved core v75",
-      "baseline": 0.944444,
-      "candidate": 0.944444,
-      "hosts": 24,
-      "genome": {
-        "query_weight": 3.0,
-        "trusted_bonus": 8.0,
-        "https_bonus": 0.2,
-        "title_bonus": 2.0,
-        "keyword_bonus": 2.0,
-        "summary_bonus": 1.0,
-        "keyword_min": 3,
-        "answer_top": 4,
-        "summary_chars": 360
-      }
-    },
-    {
-      "at": "2026-11-17T10:42:09+00:00",
-      "kind": "crawl",
-      "message": "Crawl cycle learned 8 new pages",
-      "attempted": 22,
-      "frontier": 2499
     }
   ],
   "metrics": {
-    "successful_fetches": 2013,
-    "failed_fetches": 38,
+    "successful_fetches": 2018,
+    "failed_fetches": 39,
     "duplicate_pages": 2,
     "candidate_promotions": 90,
-    "candidate_rejections": 219
+    "candidate_rejections": 220
   },
   "core_genome": {
     "query_weight": 3.0,
