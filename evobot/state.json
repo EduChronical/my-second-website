@@ -1,12 +1,13 @@
 {
   "schema": 2,
-  "generation": 312,
-  "core_version": 91,
-  "runs": 311,
-  "pages_learned": 2018,
-  "last_run": "2026-12-06T03:09:47+00:00",
+  "generation": 313,
+  "core_version": 92,
+  "runs": 312,
+  "pages_learned": 2025,
+  "last_run": "2026-12-06T11:55:35+00:00",
   "last_model_mutation": "2026-09-26T11:52:50+00:00",
   "frontier": [
+    "https://itunes.apple.com/us/app/spacecraft-ar/id1452909829?mt=8",
     "https://d2pn8kiwq2w21t.cloudfront.net/images/383_93-1-640.width-1024.jpg",
     "https://d2pn8kiwq2w21t.cloudfront.net/images/373-2323-640.width-1024.jpg",
     "https://d2pn8kiwq2w21t.cloudfront.net/images/293_2752b-copy-640.width-1024.jpg",
@@ -45,7 +46,6 @@
     "https://d2pn8kiwq2w21t.cloudfront.net/images/D2025_0714_RL0024757_Med.2e16d0ba.fill-640x360-c100.jpg",
     "https://d2pn8kiwq2w21t.cloudfront.net/images/D2025_0715_RL0024765_Med-v2.2e16d0ba.fill-640x360-c100.jpg",
     "https://d2pn8kiwq2w21t.cloudfront.net/images/Matt_Wallace_2jOp16r.2e16d0ba.fill-640x360-c100.jpg",
-    "https://itunes.apple.com/us/app/spacecraft-ar/id1452909829?mt=8",
     "https://d2pn8kiwq2w21t.cloudfront.net/images/earthnow2.width-1024.jpg",
     "https://d2pn8kiwq2w21t.cloudfront.net/images/eyes_earth_app2.width-1024.jpg",
     "https://d2pn8kiwq2w21t.cloudfront.net/images/atomic-clock-red_dVjcFPU.width-1024.jpg",
@@ -106,7 +106,6 @@
     "https://usabilla.com/privacy/",
     "https://twitter.com/en/privacy",
     "https://youtube.com/live/1JnQ27wN6cM",
-    "https://esahubble.org/images/heic1215a/",
     "https://en.wikipedia.org/wiki/Main_Page",
     "https://bkg.bund.de/en/bkg/events/ilrs-workshop",
     "https://itrf.ign.fr/en/homepage",
@@ -115,10 +114,11 @@
     "https://doi.org/10.1016/j.jfp.2023.100185",
     "https://d2pn8kiwq2w21t.cloudfront.net/documents/2023-annual-report.pdf",
     "https://itunes.apple.com/us/app/earth-now/id494633346?mt=8&ls=1",
+    "https://iopscience.iop.org/article/10.3847/2041-8213/ad1ddd",
+    "https://iopscience.iop.org/article/10.3847/2041-8213/ad1ddd",
     "http://www.naturechina.com/",
-    "http://www.msss.com/mars_images/moc/dec00_seds/",
-    "http://www.nasaimages.org/",
     "http://planetarynames.wr.usgs.gov/Page/MOON/target",
+    "https://esahubble.org/images/heic1215a/",
     "https://www.frontiersin.org/journals/cellular-and-infection-microbiology/articles/10.3389/fcimb.2025.1717696/full",
     "https://www.iau.org/static/resolutions/Resolution_GA26-5-6.pdf",
     "https://www.stunnel.org/downloads.html",
@@ -149,8 +149,6 @@
     "https://www.w3.org/TR/WCAG22/",
     "https://curl.haxx.se/download.html",
     "https://www.spitzer.caltech.edu/",
-    "https://iopscience.iop.org/article/10.3847/2041-8213/ad1ddd",
-    "https://iopscience.iop.org/article/10.3847/2041-8213/ad1ddd",
     "https://en.wikipedia.org/wiki/Gregorian_calendar",
     "https://en.wikipedia.org/wiki/Gregorian_calendar](https://en.wikipedia.org/wiki/Gregorian_calendar)",
     "https://doi.org/10.3847/1538-3881/abd414",
@@ -229,6 +227,8 @@
     "https://d2pn8kiwq2w21t.cloudfront.net/documents/2018.pdf",
     "https://d2pn8kiwq2w21t.cloudfront.net/documents/2017.pdf",
     "https://d2pn8kiwq2w21t.cloudfront.net/documents/2016.pdf",
+    "http://www.msss.com/mars_images/moc/dec00_seds/",
+    "http://www.nasaimages.org/",
     "http://www.scientificamerican.com/",
     "http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=search&term=Alexandra+Witze",
     "http://www.ftc.gov/ogc/coppa1.htm",
@@ -283,30 +283,6 @@
     "http://webaim.org/intro/",
     "http://pa11y.org/",
     "http://wms.lroc.asu.edu/lroc/view_rdr/WAC_HAPKE_NORMALIZED",
-    "http://svs.gsfc.nasa.gov/api/search/?limit=100&offset=100&search=Apollo",
-    "http://svs.gsfc.nasa.gov/14983/",
-    "http://svs.gsfc.nasa.gov/14995/",
-    "http://svs.gsfc.nasa.gov/14934/",
-    "http://svs.gsfc.nasa.gov/14984/",
-    "http://svs.gsfc.nasa.gov/5622/",
-    "http://svs.gsfc.nasa.gov/20412/",
-    "http://svs.gsfc.nasa.gov/14938/",
-    "https://nasa.gov/webbCredit:Producer",
-    "https://science.nasa.gov/science-research/heliophysics/new-nasa-mission-to-reveal-earths-invisible-haloLearn",
-    "https://science.nasa.gov/mission/carruthers-geocorona-observatory/",
-    "https://science.nasa.gov/mission/carruthers-geocorona-observatory/",
-    "https://svs.gsfc.nasa.gov/api/search/?missions=James+Webb+Space+Telescope&limit=15",
-    "https://svs.gsfc.nasa.gov/api/search/?limit=15&missions=James+Webb+Space+Telescope&offset=15",
-    "https://svs.gsfc.nasa.gov/api/search/?studio=SVS&made_for=EIC",
-    "https://svs.gsfc.nasa.gov/5101/",
-    "https://info.arxiv.org/help/availability.html",
-    "https://info.arxiv.org/help/cross.html",
-    "https://info.arxiv.org/help/endorsement.html",
-    "https://info.arxiv.org/help/jref.html",
-    "https://info.arxiv.org/help/license/index.html",
-    "https://info.arxiv.org/help/prep.html",
-    "https://info.arxiv.org/help/replace.html",
-    "https://info.arxiv.org/help/sizes.html",
     "http://svs.gsfc.nasa.gov/vis/a000000/a002200/a002232/mdi0001_web.jpg",
     "http://ozonewatch.gsfc.nasa.gov/.](http:/svs.gsfc.nasa.gov/vis/a010000/a011600/a011648/Ozone_minimums_with_graph_nasaportal_web.png)](http:/svs.gsfc.nasa.gov/gallery/ozone-hole/",
     "https://ozonewatch.gsfc.nasa.gov/.](http:/svs.gsfc.nasa.gov/vis/a010000/a011600/a011648/Ozone_minimums_with_graph_nasaportal_web.png)](http:/svs.gsfc.nasa.gov/gallery/ozone-hole/",
@@ -2495,7 +2471,42 @@
     "https://science.nasa.gov/wp-content/plugins/nasa-hds-core-setup/assets/favicons/favicon-32x32.png",
     "https://science.nasa.gov/wp-content/plugins/nasa-hds-core-setup/assets/favicons/favicon-57x57.png",
     "https://www.nasa.gov/wp-content/uploads/2026/01/artemis-ii-press-kit.pdf?emrc=18e51f",
-    "https://www.nasa.gov/hrp/ongoing-hrp-research/"
+    "https://www.nasa.gov/hrp/ongoing-hrp-research/",
+    "http://svs.gsfc.nasa.gov/api/search/?limit=15&missions=James+Webb+Space+Telescope&offset=15",
+    "http://svs.gsfc.nasa.gov/15115/",
+    "http://svs.gsfc.nasa.gov/14911/",
+    "http://svs.gsfc.nasa.gov/31393/",
+    "http://svs.gsfc.nasa.gov/31369/",
+    "http://svs.gsfc.nasa.gov/31363/",
+    "http://svs.gsfc.nasa.gov/14891/",
+    "http://svs.gsfc.nasa.gov/14947/",
+    "https://nasa.gov/webbCredit:Producer:",
+    "https://science.nasa.gov/asset/webb/observatory-comparison-hubble-spitzer-webb/",
+    "https://webbtelescope.org/images\\",
+    "https://nasa.gov/webbCredit:Producer:",
+    "http://svs.gsfc.nasa.gov/api/search/?limit=15&missions=James+Webb+Space+Telescope&offset=30",
+    "http://svs.gsfc.nasa.gov/api/search/?limit=15&missions=James+Webb+Space+Telescope",
+    "http://svs.gsfc.nasa.gov/5530/",
+    "http://svs.gsfc.nasa.gov/14843/",
+    "https://www.nasa.gov/webbCredit:Producer",
+    "https://svs.gsfc.nasa.gov/api/search/?studio=SVS&made_for=EIC",
+    "https://svs.gsfc.nasa.gov/5101/",
+    "https://arxiv.org/localtime",
+    "https://info.arxiv.org/help/api/index.html",
+    "https://info.arxiv.org/help/endorsement.html",
+    "https://info.arxiv.org/help/jref.html",
+    "https://info.arxiv.org/help/license/index.html",
+    "https://info.arxiv.org/help/prep.html",
+    "https://info.arxiv.org/help/replace.html",
+    "https://info.arxiv.org/help/sizes.html",
+    "http://svs.gsfc.nasa.gov/api/search/?limit=100&offset=100&search=Apollo",
+    "http://svs.gsfc.nasa.gov/14983/",
+    "http://svs.gsfc.nasa.gov/14995/",
+    "http://svs.gsfc.nasa.gov/14934/",
+    "http://svs.gsfc.nasa.gov/14984/",
+    "http://svs.gsfc.nasa.gov/5622/",
+    "http://svs.gsfc.nasa.gov/20412/",
+    "http://svs.gsfc.nasa.gov/14938/"
   ],
   "visited": {
     "https://www.isro.gov.in/": {
@@ -15320,170 +15331,44 @@
     "https://www3.nasa.gov/send-your-name-with-artemis/": {
       "at": "2026-12-06T03:09:56+00:00",
       "status": "robots_disallow"
+    },
+    "https://science.nasa.gov/science-research/heliophysics/new-nasa-mission-to-reveal-earths-invisible-haloLearn": {
+      "at": "2026-12-06T11:55:37+00:00",
+      "status": "ok",
+      "hash": "7c5520ad3686e94209acd0c470071721beef1c401136ae422aef2fd4ddd00c0e"
+    },
+    "https://science.nasa.gov/mission/carruthers-geocorona-observatory/": {
+      "at": "2026-12-06T11:55:40+00:00",
+      "status": "ok",
+      "hash": "ad3081a6c33ad2df78255a4e56f31bc76fa0bf8cc36574e78b225f02f4f40b0e"
+    },
+    "https://svs.gsfc.nasa.gov/api/search/?missions=James+Webb+Space+Telescope&limit=15": {
+      "at": "2026-12-06T11:55:41+00:00",
+      "status": "ok",
+      "hash": "c056b8b8281e7085e51d7e8de0a7675d5a9b3709fef3fea788cb1fb7199dcf77"
+    },
+    "https://svs.gsfc.nasa.gov/api/search/?limit=15&missions=James+Webb+Space+Telescope&offset=15": {
+      "at": "2026-12-06T11:55:42+00:00",
+      "status": "ok",
+      "hash": "3b514d53152279f65b18c37a9cada903c2ae3a5e7803e59b0f2b2dd58048aaf8"
+    },
+    "https://nasa.gov/webbCredit:Producer": {
+      "at": "2026-12-06T11:55:47+00:00",
+      "status": "ok",
+      "hash": "e1ad752d7ea93a09d259513645222a4a01cccf07961c641ac40a1e970e7f461d"
+    },
+    "https://info.arxiv.org/help/availability.html": {
+      "at": "2026-12-06T11:55:49+00:00",
+      "status": "ok",
+      "hash": "f20f0dd01b1fdfb178534fed00ff664419269d933478874d0de5d246a2b8dedd"
+    },
+    "https://info.arxiv.org/help/cross.html": {
+      "at": "2026-12-06T11:55:53+00:00",
+      "status": "ok",
+      "hash": "9329585c97e2b9210362d3cc64801edcee939ca089fb71252659294028eb7735"
     }
   },
   "memory": [
-    {
-      "url": "https://www.jpl.nasa.gov/who-we-are/slice-of-history/",
-      "title": "Slice of History",
-      "summary": "Title: Slice of History URL Source: https://www.jpl.nasa.gov/who-we-are/slice-of-history/ Markdown Content: On this page, the JPL Archivists share historical photos from the JPL Archives. The JPL Archives' mission is to document the rich organizational, mission, and cultural histories of the institution by identifying, collecting, preserving, and making available primary source materials that have value for research by users at JPL/Caltech/NASA and the wider public. The content presented here should be viewed in the context of the time period. Our intent is to present the history of JPL in a factual manner that uses primary resources and historical context. We recognize that some information or images do not reflect the current values, policies, and mission of JPL. We may be contacted for research services at [archives@jpl.nasa.gov](mailto:archives@jpl.nasa.gov). ![Image 1](https://d2pn8",
-      "keywords": [
-        "jpl",
-        "https",
-        "image",
-        "images",
-        "mission",
-        "nasa",
-        "2e16d0ba",
-        "cloudfront",
-        "d2pn8kiwq2w21t",
-        "fill-430x430-c70",
-        "format-jpeg",
-        "jpg",
-        "net",
-        "archives"
-      ],
-      "hash": "fab78c72cc55e31e80414130cc55a3b16eadf9a0431eb875b69a752edae7c907",
-      "learned_at": "2026-11-08T02:14:27+00:00"
-    },
-    {
-      "url": "https://www.nature.com/nature-portfolio/about-journals",
-      "title": "About our journals | Nature Portfolio",
-      "summary": "Title: About our journals | Nature Portfolio URL Source: https://www.nature.com/nature-portfolio/about-journals Markdown Content: Learn more about our journals. ### [Nature](https://www.nature.com/nature-portfolio/about-journals/nature) The foremost international weekly scientific journal in the world and the flagship journal for Nature Portfolio. ### [Nature Research Journals](https://www.nature.com/nature-portfolio/about-journals/research-journals) A series of journals spanning the natural and social sciences, as well as engineering, publishing cutting-edge research that represent major advances in their field. ### [Nature Reviews Journals](https://www.nature.com/nature-portfolio/about-journals/nature-reviews) A series of journals publishing high-quality content that highlights and reviews the latest information across a broad range of disciplines. ### [Nature Communications](https://w",
-      "keywords": [
-        "nature",
-        "journals",
-        "about-journals",
-        "com",
-        "https",
-        "nature-portfolio",
-        "www",
-        "series",
-        "research",
-        "open-access",
-        "publishing",
-        "journal",
-        "portfolio",
-        "scientific"
-      ],
-      "hash": "3c07cf9685e3b5ff4d9044ffda1caa80bf9175aeab8623356aa5afb1694be015",
-      "learned_at": "2026-11-08T02:14:32+00:00"
-    },
-    {
-      "url": "https://www.nature.com/nature-portfolio/about-journals/nature-reviews",
-      "title": "Nature Reviews Journals | Nature Portfolio",
-      "summary": "Title: Nature Reviews Journals | Nature Portfolio URL Source: https://www.nature.com/nature-portfolio/about-journals/nature-reviews Markdown Content: With the expanding volume of data generated by the research community, it is becoming increasingly difficult for researchers to find the information they need in a format that is reliable and immediately useful. The Nature Reviews journals address these needs, publishing high-quality content that highlights and reviews the latest information for a broad range of disciplines, in a way that addresses the inter- and multi-disciplinary nature of research today. ## Journals * [_Nature Reviews Biodiversity_](https://www.nature.com/nrbd/) * [_Nature Reviews Bioengineering_](https://www.nature.com/natrevbioeng/) * [_Nature Reviews Cancer_](https://www.nature.com/nrc/) * [_Nature Reviews Cardiology_](https://www.nature.com/nrcardio/) * [_Nature Revi",
-      "keywords": [
-        "nature",
-        "reviews",
-        "com",
-        "https",
-        "www",
-        "_nature",
-        "journals",
-        "research",
-        "content",
-        "information",
-        "primers_",
-        "protocols",
-        "about-journals",
-        "address"
-      ],
-      "hash": "a90648d877c09c1b52eec1e9d6abfd1b02352e897fbbbd17a97b4922aa537a42",
-      "learned_at": "2026-11-08T02:14:37+00:00"
-    },
-    {
-      "url": "https://media.springernature.com/w735h400/nature-cms/uploads/cms/pages/12255/top_item_image/joan_de_la_malla-1200x675-54c54c31f3271ebe3a3c7dc73a0d671d.jpg",
-      "title": "joan_de_la_malla-1200x675-54c54c31f3271ebe3a3c7dc73a0d671d.jpg",
-      "summary": "Title: joan_de_la_malla-1200x675-54c54c31f3271ebe3a3c7dc73a0d671d.jpg URL Source: https://media.springernature.com/w735h400/nature-cms/uploads/cms/pages/12255/top_item_image/joan_de_la_malla-1200x675-54c54c31f3271ebe3a3c7dc73a0d671d.jpg Published Time: Thu, 23 Mar 2023 10:59:47 GMT Markdown Content: Two men walk in the mist and lighted their way with small lights in their heads",
-      "keywords": [
-        "joan_de_la_malla-1200x675-54c54c31f3271ebe3a3c7dc73a0d671d",
-        "jpg",
-        "12255",
-        "2023",
-        "cms",
-        "com",
-        "content",
-        "gmt",
-        "heads",
-        "https",
-        "lighted",
-        "lights",
-        "mar",
-        "markdown"
-      ],
-      "hash": "e52eb3a03f41f272bf414c503a0aecf29d9ec70fc88356a717c256f62ad617bd",
-      "learned_at": "2026-11-08T02:14:39+00:00"
-    },
-    {
-      "url": "https://www.natureindex.com/nature-index/dist/img/header-logo.f428d335.svg",
-      "title": "Page not found | Nature Index",
-      "summary": "Title: Page not found | Nature Index URL Source: https://www.natureindex.com/nature-index/dist/img/header-logo.f428d335.svg Final URL: https://www.nature.com/nature-index/nature-index/dist/img/header-logo.f428d335.svg Markdown Content: ## Your privacy, your choice We use essential cookies to make sure the site can function. We also use optional cookies for advertising, personalisation of content, usage analysis, and social media, as well as to allow video information to be shared for both marketing, analytics and editorial purposes. By accepting optional cookies, you consent to the processing of your personal data - including transfers to third parties. Some third parties are outside of the European Economic Area, with varying standards of data protection. See our [privacy policy](https://www.nature.com/info/privacy) for more information on the use of your personal data. Manage preferenc",
-      "keywords": [
-        "nature-index",
-        "nature",
-        "com",
-        "https",
-        "www",
-        "news",
-        "news-section",
-        "cookies",
-        "dist",
-        "f428d335",
-        "header-logo",
-        "img",
-        "svg",
-        "data"
-      ],
-      "hash": "90a502e58e9331ec582472a04f4902705aa000ab89506dfc73e87a09c2deb00a",
-      "learned_at": "2026-11-08T02:14:45+00:00"
-    },
-    {
-      "url": "https://www.natureindex.com/nature-index/",
-      "title": "Page not found | Nature Index",
-      "summary": "Title: Page not found | Nature Index URL Source: https://www.natureindex.com/nature-index/ Final URL: https://www.nature.com/nature-index/nature-index/ Markdown Content: ## Your privacy, your choice We use essential cookies to make sure the site can function. We also use optional cookies for advertising, personalisation of content, usage analysis, and social media, as well as to allow video information to be shared for both marketing, analytics and editorial purposes. By accepting optional cookies, you consent to the processing of your personal data - including transfers to third parties. Some third parties are outside of the European Economic Area, with varying standards of data protection. See our [privacy policy](https://www.nature.com/info/privacy) for more information on the use of your personal data. Manage preferences for further information and to change your choices. Accept all ",
-      "keywords": [
-        "nature-index",
-        "nature",
-        "com",
-        "https",
-        "www",
-        "news",
-        "news-section",
-        "cookies",
-        "data",
-        "index",
-        "content",
-        "country",
-        "information",
-        "institution"
-      ],
-      "hash": "4464dd9d7b4c37e344e23b56a3ccb38255be0d2912a21d44a0cf4a9808b91185",
-      "learned_at": "2026-11-08T02:14:49+00:00"
-    },
-    {
-      "url": "https://www.springernature.com/gp/librarians/products/journals",
-      "title": "Journals | For Librarians | Springer Nature",
-      "summary": "Title: Journals | For Librarians | Springer Nature URL Source: https://www.springernature.com/gp/librarians/products/journals Markdown Content: [![Image 9: Springer Nature](https://www.springernature.com/app-sn/public/images/logo-springernature.svg)](https://www.springernature.com/gp \"Springer Nature\") [![Image 10: Springer Nature](https://www.springernature.com/app-sn/public/images/logo-springernature-mobile.svg)](https://www.springernature.com/gp \"Springer Nature\") * Search Search EN * [CN (Chinese)](https://www.springernature.com/cn) * [DE (German)](https://www.springernature.com/de) * [ES (Spanish)](https://www.springernature.com/la) * [FR (Français)](https://www.springernature.com/fr) * [JP (Japanese)](https://www.springernature.com/jp) * [Librarians](https://www.springernature.com/gp/librarians/products/journals#/gp/librarians) * * [Home](https://www.springernature.com/gp) * [Produ",
-      "keywords": [
-        "https",
-        "com",
-        "springernature",
-        "www",
-        "librarians",
-        "journals",
-        "products",
-        "springer",
-        "nature",
-        "group",
-        "reviewers",
-        "support",
-        "app-sn",
-        "authors"
-      ],
-      "hash": "62bcb0d3aa6c286cfcbb399f6b3081d53ccd0f5b3a56417e915da5cd99344093",
-      "learned_at": "2026-11-08T09:09:16+00:00"
-    },
     {
       "url": "https://www.springernature.com/gp/librarians/products/journals/springer-journals",
       "title": "Springer Journals | For Librarians",
@@ -29115,6 +29000,167 @@
       ],
       "hash": "8e31757c141f7711a16eb25659c796c887a0abab54b0f2192d7b775f8118fe1c",
       "learned_at": "2026-12-06T03:09:55+00:00"
+    },
+    {
+      "url": "https://science.nasa.gov/science-research/heliophysics/new-nasa-mission-to-reveal-earths-invisible-haloLearn",
+      "title": "Page not found - NASA Science",
+      "summary": "Title: Page not found - NASA Science URL Source: https://science.nasa.gov/science-research/heliophysics/new-nasa-mission-to-reveal-earths-invisible-haloLearn Warning: Target URL returned error 404: Not Found Markdown Content: [![Image 1: NASA Logo](https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * Explore Search [![Image 2: NASA Logo](https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * News & Events ### [News & Events](https://www.nasa.gov/news/) * [Recently Published](https://www.nasa.gov/news/recently-published/) * [Video Series on NASA+](https://www.nasa.gov/plus/) * [Podcasts & Audio](https://www.nasa.gov/podcasts-and-audio/) * [Blogs](https://www.nasa.gov/nasa-blogs/) * [Newsletters](https://www.nasa.gov/newsletters/) * [Social Media](https://www.nasa.gov/socialm",
+      "keywords": [
+        "nasa",
+        "https",
+        "gov",
+        "science",
+        "www",
+        "search",
+        "news",
+        "images",
+        "multimedia",
+        "image",
+        "plus",
+        "podcasts",
+        "resources",
+        "aeronautics"
+      ],
+      "hash": "7c5520ad3686e94209acd0c470071721beef1c401136ae422aef2fd4ddd00c0e",
+      "learned_at": "2026-12-06T11:55:37+00:00"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/carruthers-geocorona-observatory/",
+      "title": "Carruthers Geocorona Observatory - NASA Science",
+      "summary": "Title: Carruthers Geocorona Observatory - NASA Science URL Source: https://science.nasa.gov/mission/carruthers-geocorona-observatory/ Published Time: 2023-06-15T15:08:19-04:00 Markdown Content: [![Image 1: NASA Logo](https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * Explore Search [![Image 2: NASA Logo](https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * News & Events ### [News & Events](https://www.nasa.gov/news/) * [Recently Published](https://www.nasa.gov/news/recently-published/) * [Video Series on NASA+](https://www.nasa.gov/plus/) * [Podcasts & Audio](https://www.nasa.gov/podcasts-and-audio/) * [Blogs](https://www.nasa.gov/nasa-blogs/) * [Newsletters](https://www.nasa.gov/newsletters/) * [Social Media](https://www.nasa.gov/socialmedia/) * [Media Resources](https",
+      "keywords": [
+        "nasa",
+        "gov",
+        "https",
+        "science",
+        "www",
+        "search",
+        "news",
+        "images",
+        "multimedia",
+        "image",
+        "plus",
+        "podcasts",
+        "resources",
+        "aeronautics"
+      ],
+      "hash": "ad3081a6c33ad2df78255a4e56f31bc76fa0bf8cc36574e78b225f02f4f40b0e",
+      "learned_at": "2026-12-06T11:55:40+00:00"
+    },
+    {
+      "url": "https://svs.gsfc.nasa.gov/api/search/?missions=James+Webb+Space+Telescope&limit=15",
+      "title": "URL Source: https://svs.gsfc.nasa.gov/api/search/?missions=James+Webb+Space+Telescope&limit=15",
+      "summary": "Title: URL Source: https://svs.gsfc.nasa.gov/api/search/?missions=James+Webb+Space+Telescope&limit=15 Markdown Content: { \"count\": 302, \"next\": \"http://svs.gsfc.nasa.gov/api/search/?limit=15&missions=James+Webb+Space+Telescope&offset=15\", \"previous\": null, \"results\": [ { \"id\": 15115, \"url\": \"http://svs.gsfc.nasa.gov/15115/\", \"result_type\": \"Produced Video\", \"release_date\": \"2026-10-29T09:55:00-04:00\", \"title\": \"Giant Cosmic Cat Spotted!\", \"description\": \"Pspspsp! Just in time for Halloween, NASA’s Hubble and James Webb Space Telescopes recently stared at an eerie star-forming scene within the Carina Nebula, a massive gas and dust cloud located approximately 7,500 light-years away from Earth.The two telescopes offer complementary views of the shadowy form, nicknamed the Cat’s Head Nebula, which reflects the “magical” process of star formation.Hubble’s visible-light view shows the cat as a",
+      "keywords": [
+        "nasa",
+        "gov",
+        "webb",
+        "gsfc",
+        "space",
+        "svs",
+        "http",
+        "james",
+        "title",
+        "url",
+        "cat",
+        "description",
+        "music",
+        "prs"
+      ],
+      "hash": "c056b8b8281e7085e51d7e8de0a7675d5a9b3709fef3fea788cb1fb7199dcf77",
+      "learned_at": "2026-12-06T11:55:41+00:00"
+    },
+    {
+      "url": "https://svs.gsfc.nasa.gov/api/search/?limit=15&missions=James+Webb+Space+Telescope&offset=15",
+      "title": "URL Source: https://svs.gsfc.nasa.gov/api/search/?limit=15&missions=James+Webb+Space+Telescope&offset=15",
+      "summary": "Title: URL Source: https://svs.gsfc.nasa.gov/api/search/?limit=15&missions=James+Webb+Space+Telescope&offset=15 Markdown Content: { \"count\": 302, \"next\": \"http://svs.gsfc.nasa.gov/api/search/?limit=15&missions=James+Webb+Space+Telescope&offset=30\", \"previous\": \"http://svs.gsfc.nasa.gov/api/search/?limit=15&missions=James+Webb+Space+Telescope\", \"results\": [ { \"id\": 5530, \"url\": \"http://svs.gsfc.nasa.gov/5530/\", \"result_type\": \"Visualization\", \"release_date\": \"2025-05-14T08:00:59-04:00\", \"title\": \"Webb Confirms Seasonal Variations in Titan Climate Model\", \"description\": \"This global circulation model simulates a year of weather on Titan, depicting seasonal variations in wind currents, methane cloud cover, and sunlight over the course of a Saturn year (approximately 29.5 Earth years). New observations from the James Webb Science Telescope confirm this seasonal variation.\", \"hits\": 215 }, { ",
+      "keywords": [
+        "webb",
+        "nasa",
+        "gov",
+        "gsfc",
+        "svs",
+        "telescope",
+        "http",
+        "james",
+        "space",
+        "titan",
+        "title",
+        "url",
+        "1280x720",
+        "api"
+      ],
+      "hash": "3b514d53152279f65b18c37a9cada903c2ae3a5e7803e59b0f2b2dd58048aaf8",
+      "learned_at": "2026-12-06T11:55:42+00:00"
+    },
+    {
+      "url": "https://nasa.gov/webbCredit:Producer",
+      "title": "Page Not Found - NASA",
+      "summary": "Title: Page Not Found - NASA URL Source: https://nasa.gov/webbCredit:Producer Final URL: https://www.nasa.gov/webbCredit:Producer Warning: Target URL returned error 404: Not Found Markdown Content: [![Image 1: NASA Logo](https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * Explore Search [![Image 2: NASA Logo](https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * News & Events ### [News & Events](https://www.nasa.gov/news/) * [News Releases](https://www.nasa.gov/2026-news-releases/) * [Recently Published](https://www.nasa.gov/news/recently-published/) * [Video Series on NASA+](https://plus.nasa.gov/series/) * [Podcasts & Audio](https://www.nasa.gov/podcasts-and-audio/) * [Blogs](https://www.nasa.gov/nasa-blogs/) * [Newsletters](https://www.nasa.gov/newsletters/) * [Social Media](https://www.n",
+      "keywords": [
+        "nasa",
+        "gov",
+        "https",
+        "www",
+        "search",
+        "news",
+        "science",
+        "events",
+        "images",
+        "multimedia",
+        "image",
+        "plus",
+        "podcasts",
+        "url"
+      ],
+      "hash": "e1ad752d7ea93a09d259513645222a4a01cccf07961c641ac40a1e970e7f461d",
+      "learned_at": "2026-12-06T11:55:47+00:00"
+    },
+    {
+      "url": "https://info.arxiv.org/help/availability.html",
+      "title": "Availability of submissions - arXiv info",
+      "summary": "Title: Availability of submissions - arXiv info URL Source: https://info.arxiv.org/help/availability.html Markdown Content: [](https://github.com/arXiv/arxiv-docs/blob/develop/source/help/availability.md \"Edit this page\") Work submitted to arXiv undergoes a series of quality assurance checks as part of [moderation](https://info.arxiv.org/help/moderation/index.html). This helps authors by ensuring their work will be discoverable and archivable and helps readers find relevant research that is in a consistent, readable format. Quality assurance checks can take between one to four days to resolve, sometimes longer. Authors will be notified by email if any issues are found in the submission. Authors will also receive an email when the submission is posted publicly. Submissions to arXiv are typically posted publicly Sunday through Thursday, with no announcements Friday or Saturday. You can che",
+      "keywords": [
+        "arxiv",
+        "https",
+        "help",
+        "info",
+        "org",
+        "html",
+        "thursday",
+        "submissions",
+        "wednesday",
+        "authors",
+        "availability",
+        "identifier",
+        "morning",
+        "night"
+      ],
+      "hash": "f20f0dd01b1fdfb178534fed00ff664419269d933478874d0de5d246a2b8dedd",
+      "learned_at": "2026-12-06T11:55:49+00:00"
+    },
+    {
+      "url": "https://info.arxiv.org/help/cross.html",
+      "title": "Category cross listing - arXiv info",
+      "summary": "Title: Category cross listing - arXiv info URL Source: https://info.arxiv.org/help/cross.html Markdown Content: - [x] - [x] [Skip to content](https://info.arxiv.org/help/cross.html#crosslisting-articles) [](https://arxiv.org/IgnoreMe)[![Image 1: archive](https://static.arxiv.org/static/design-system/latest/logos/arxiv-logo.svg)](https://arxiv.org/)[![Image 2: logo](https://info.arxiv.org/assets/arxiv-logo-one-color-white.svg)](https://arxiv.org/ \"arXiv info\") arXiv info Category cross listing Initializing search [GitHub](https://github.com/arXiv/arxiv-docs \"Go to repository\") [![Image 3: logo](https://info.arxiv.org/assets/arxiv-logo-one-color-white.svg)](https://arxiv.org/ \"arXiv info\") arXiv info [GitHub](https://github.com/arXiv/arxiv-docs \"Go to repository\") * [Home](https://info.arxiv.org/index.html) * - [x] [About](https://info.arxiv.org/about/index.html) About * [Who we are](https",
+      "keywords": [
+        "arxiv",
+        "https",
+        "org",
+        "info",
+        "html",
+        "help",
+        "index",
+        "cross",
+        "governance",
+        "people",
+        "submit",
+        "advisory",
+        "category",
+        "github"
+      ],
+      "hash": "9329585c97e2b9210362d3cc64801edcee939ca089fb71252659294028eb7735",
+      "learned_at": "2026-12-06T11:55:53+00:00"
     }
   ],
   "failures": [
@@ -29315,6 +29361,32 @@
     }
   ],
   "events": [
+    {
+      "at": "2026-12-06T11:55:53+00:00",
+      "kind": "core_promoted",
+      "message": "Promoted evolved core v92",
+      "baseline": 0.944444,
+      "candidate": 0.944444,
+      "hosts": 24,
+      "genome": {
+        "query_weight": 3.0,
+        "trusted_bonus": 8.0,
+        "https_bonus": 0.2,
+        "title_bonus": 2.0,
+        "keyword_bonus": 2.0,
+        "summary_bonus": 1.0,
+        "keyword_min": 3,
+        "answer_top": 4,
+        "summary_chars": 360
+      }
+    },
+    {
+      "at": "2026-12-06T11:55:53+00:00",
+      "kind": "crawl",
+      "message": "Crawl cycle learned 7 new pages",
+      "attempted": 24,
+      "frontier": 2500
+    },
     {
       "at": "2026-12-06T03:09:56+00:00",
       "kind": "core_unchanged",
@@ -30225,28 +30297,13 @@
       "message": "Crawl cycle learned 8 new pages",
       "attempted": 12,
       "frontier": 2496
-    },
-    {
-      "at": "2026-11-17T19:26:01+00:00",
-      "kind": "core_unchanged",
-      "message": "No candidate beat the current core",
-      "score": 0.944444,
-      "hosts": 24,
-      "candidate_errors": []
-    },
-    {
-      "at": "2026-11-17T19:26:01+00:00",
-      "kind": "crawl",
-      "message": "Crawl cycle learned 8 new pages",
-      "attempted": 9,
-      "frontier": 2500
     }
   ],
   "metrics": {
-    "successful_fetches": 2018,
+    "successful_fetches": 2025,
     "failed_fetches": 39,
     "duplicate_pages": 2,
-    "candidate_promotions": 90,
+    "candidate_promotions": 91,
     "candidate_rejections": 220
   },
   "core_genome": {
@@ -30276,14 +30333,14 @@
     "science.org",
     "www.jpl.nasa.gov",
     "www.nasa.gov",
-    "ssd.jpl.nasa.gov",
     "science.nasa.gov",
+    "ssd.jpl.nasa.gov",
     "pds.nasa.gov",
     "pds-geosciences.wustl.edu",
     "ilrs.gsfc.nasa.gov",
+    "svs.gsfc.nasa.gov",
     "pds.jpl.nasa.gov",
     "pds-ppi.igpp.ucla.edu",
-    "www.sebi.gov.in",
-    "assets.science.nasa.gov"
+    "info.arxiv.org"
   ]
 }
