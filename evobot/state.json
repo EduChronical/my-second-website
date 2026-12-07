@@ -1,15 +1,12 @@
 {
   "schema": 2,
-  "generation": 314,
+  "generation": 315,
   "core_version": 92,
-  "runs": 313,
-  "pages_learned": 2033,
-  "last_run": "2026-12-06T20:05:30+00:00",
+  "runs": 314,
+  "pages_learned": 2040,
+  "last_run": "2026-12-07T01:50:54+00:00",
   "last_model_mutation": "2026-09-26T11:52:50+00:00",
   "frontier": [
-    "http://ozonewatch.gsfc.nasa.gov/.](http:/svs.gsfc.nasa.gov/vis/a010000/a011600/a011648/Ozone_minimums_with_graph_nasaportal_web.png)](http:/svs.gsfc.nasa.gov/gallery/ozone-hole/",
-    "http://svs.gsfc.nasa.gov/search",
-    "https://itunes.apple.com/us/app/spacecraft-ar/id1452909829?mt=8",
     "https://d2pn8kiwq2w21t.cloudfront.net/images/383_93-1-640.width-1024.jpg",
     "https://d2pn8kiwq2w21t.cloudfront.net/images/373-2323-640.width-1024.jpg",
     "https://d2pn8kiwq2w21t.cloudfront.net/images/293_2752b-copy-640.width-1024.jpg",
@@ -62,7 +59,6 @@
     "https://www.federalregister.gov/citation/57-FR-4928",
     "https://www.federalregister.gov/citation/77-FR-60621",
     "https://www.govinfo.gov/link/uscode/5/552a",
-    "https://www.itic.org/policy/accessibility/vpat",
     "https://app.icontact.com/icp/core/signup/tracking.gif?id=1&cid=1389932&lid=11365",
     "https://jpl.jobs/",
     "https://jpl.jobs/university-recruiting",
@@ -108,8 +104,6 @@
     "https://usabilla.com/privacy/",
     "https://twitter.com/en/privacy",
     "https://youtube.com/live/1JnQ27wN6cM",
-    "https://en.wikipedia.org/wiki/Main_Page",
-    "https://itrf.ign.fr/en/homepage",
     "https://opensource.org/osd",
     "https://opensource.org/osd](https://opensource.org/osd))",
     "https://doi.org/10.1016/j.jfp.2023.100185",
@@ -122,6 +116,12 @@
     "https://webbtelescope.org/glossary.html",
     "http://www.naturechina.com/",
     "http://planetarynames.wr.usgs.gov/Page/MOON/target",
+    "http://www.whitehouse.gov/sites/default/files/omb/memoranda/",
+    "http://astrogeology.usgs.gov/Projects/PlanetaryMapping/VenusMappers/TOC.html",
+    "http://www.bcg.com/x/bcg-x-ai-science-institute",
+    "https://www.itic.org/policy/accessibility/vpat",
+    "https://en.wikipedia.org/wiki/Main_Page",
+    "https://itrf.ign.fr/en/homepage",
     "https://bkg.bund.de/en/bkg/events/ilrs-workshop",
     "https://esahubble.org/images/heic1215a/",
     "https://www.frontiersin.org/journals/cellular-and-infection-microbiology/articles/10.3389/fcimb.2025.1717696/full",
@@ -235,7 +235,6 @@
     "http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=search&term=Alexandra+Witze",
     "http://www.ftc.gov/ogc/coppa1.htm",
     "http://www.section508.gov/",
-    "http://www.whitehouse.gov/sites/default/files/omb/memoranda/",
     "http://www.biomedcentral.com/",
     "http://www.google.com/policies/technologies/ads/",
     "http://www.icontact.com/",
@@ -245,7 +244,6 @@
     "http://www.youronlinechoices.com/uk/opt-out-help](http://www.youronlinechoices.com/uk/opt-out-help)",
     "http://www.adobe.com/products/acrobat/alternate.html",
     "http://www.palgrave.com/",
-    "http://astrogeology.usgs.gov/Projects/PlanetaryMapping/VenusMappers/TOC.html",
     "http://announcements.surf.caltech.edu/index.cfm?event=ShowAOPublicList&type=SURF&formType=AO_JPL",
     "http://sat.gov.in/scripts/showdailyboard.asp",
     "http://cypherpunks.faithweb.com/nomime.html",
@@ -285,28 +283,6 @@
     "http://webaim.org/intro/",
     "http://pa11y.org/",
     "http://wms.lroc.asu.edu/lroc/view_rdr/WAC_HAPKE_NORMALIZED",
-    "https://info.arxiv.org/help/mathjax.html",
-    "https://info.arxiv.org/help/accounts/index.html",
-    "https://info.arxiv.org/help/registerhelp.html",
-    "https://info.arxiv.org/help/author_identifiers.html",
-    "https://info.arxiv.org/help/orcid.html",
-    "https://info.arxiv.org/help/authority.html",
-    "https://info.arxiv.org/help/not-registered.html",
-    "https://info.arxiv.org/help/bulk_data/index.html",
-    "https://info.arxiv.org/people/science_advisory_council.html",
-    "https://info.arxiv.org/ourmembers.html",
-    "https://info.arxiv.org/help/submit/index.html",
-    "https://info.arxiv.org/help/moderation/index.html",
-    "https://blog.arxiv.org/2026/06/30/arxivs-next-chapter/",
-    "https://info.arxiv.org/about/people/staff.html",
-    "https://info.arxiv.org/about/ourmembers.html",
-    "https://info.arxiv.org/about/index.html",
-    "https://info.arxiv.org/about/people/index.html",
-    "https://blog.arxiv.org/2026/10/21/scheduled-database-maintenance/",
-    "https://blog.arxiv.org/2026/10/17/modernizing-arxiv-technology-updates-on-the-arxiv-ce-project/",
-    "https://blog.arxiv.org/2026/10/08/announcement_schedule_holiday_change/",
-    "https://blog.arxiv.org/2026/10/01/updated-rate-limit-policy/",
-    "http://www.bcg.com/x/bcg-x-ai-science-institute",
     "https://errors.edgesuite.net/18.e618d017.1793870513.5076cf0",
     "https://www.youtube.com/",
     "https://www.jpl.nasa.gov/edu",
@@ -2505,7 +2481,32 @@
     "https://info.arxiv.org/help/arxiv_identifier.html",
     "https://info.arxiv.org/help/config_browser.html",
     "https://info.arxiv.org/help/rss.html",
-    "https://info.arxiv.org/help/license/reuse.html"
+    "https://info.arxiv.org/help/license/reuse.html",
+    "https://info.arxiv.org/help/ir.html",
+    "https://info.arxiv.org/help/bib_feed.html",
+    "https://blog.arxiv.org/subscribe",
+    "https://blog.arxiv.org/2025/11/24/arxiv-receives-7-million-in-gifts-and-grants-from-schmidt-sciences-and-nasa/",
+    "https://blog.arxiv.org/2026/10/17/modernizing-arxiv-technology-updates-on-the-arxiv-ce-project/",
+    "https://blog.arxiv.org/2026/10/08/announcement_schedule_holiday_change/",
+    "https://blog.arxiv.org/2026/10/01/updated-rate-limit-policy/",
+    "https://mathjax.org/",
+    "https://info.arxiv.org/help/accounts/index.html",
+    "https://info.arxiv.org/help/registerhelp.html",
+    "https://info.arxiv.org/help/author_identifiers.html",
+    "https://info.arxiv.org/help/orcid.html",
+    "https://info.arxiv.org/help/authority.html",
+    "https://info.arxiv.org/help/not-registered.html",
+    "https://info.arxiv.org/help/bulk_data/index.html",
+    "https://info.arxiv.org/ourmembers.html",
+    "https://info.arxiv.org/help/submit/index.html",
+    "https://info.arxiv.org/help/moderation/index.html",
+    "https://info.arxiv.org/about/people/staff.html",
+    "https://info.arxiv.org/about/ourmembers.html",
+    "https://info.arxiv.org/about/index.html",
+    "https://info.arxiv.org/about/people/index.html",
+    "http://svs.gsfc.nasa.gov/search/",
+    "http://svs.gsfc.nasa.gov/search/",
+    "https://apps.apple.com/us/app/spacecraft-ar/id1452909829"
   ],
   "visited": {
     "https://www.isro.gov.in/": {
@@ -15405,170 +15406,44 @@
       "at": "2026-12-06T20:05:54+00:00",
       "status": "ok",
       "hash": "85f0060b4e47b2545bb9eb3683aa02b05bd32d9320105a0844eef72526633d11"
+    },
+    "https://info.arxiv.org/people/science_advisory_council.html": {
+      "at": "2026-12-07T01:50:56+00:00",
+      "status": "ok",
+      "hash": "58aada66c0b9d102472a61eeae5bea0d15b0c704b871594bfee1584ab96c405c"
+    },
+    "https://blog.arxiv.org/2026/06/30/arxivs-next-chapter/": {
+      "at": "2026-12-07T01:50:58+00:00",
+      "status": "ok",
+      "hash": "e00c091f64e9b89e3ee65caf3f968a99516a5c957b620a94a53883aa1a5aa66e"
+    },
+    "https://blog.arxiv.org/2026/10/21/scheduled-database-maintenance/": {
+      "at": "2026-12-07T01:51:00+00:00",
+      "status": "ok",
+      "hash": "c18327d4ed80551304a35587ddc54255f4d60e8006cc0bc53509be34ef1ee1fd"
+    },
+    "https://info.arxiv.org/help/mathjax.html": {
+      "at": "2026-12-07T01:51:02+00:00",
+      "status": "ok",
+      "hash": "21f7adc06fae0adb232737cd31f265383b5a2b52db8fd64c6185c216aefd1ca5"
+    },
+    "http://ozonewatch.gsfc.nasa.gov/.](http:/svs.gsfc.nasa.gov/vis/a010000/a011600/a011648/Ozone_minimums_with_graph_nasaportal_web.png)](http:/svs.gsfc.nasa.gov/gallery/ozone-hole/": {
+      "at": "2026-12-07T01:51:04+00:00",
+      "status": "ok",
+      "hash": "be918704a230c37ca8b4b2e91c0828a9d1da45ddb44caa57d7b155e93136be9d"
+    },
+    "http://svs.gsfc.nasa.gov/search": {
+      "at": "2026-12-07T01:51:06+00:00",
+      "status": "ok",
+      "hash": "c8343b5f5c25954278646b06a90c6f3c7236f92427c023ebeac63dae9e05605f"
+    },
+    "https://itunes.apple.com/us/app/spacecraft-ar/id1452909829?mt=8": {
+      "at": "2026-12-07T01:51:09+00:00",
+      "status": "ok",
+      "hash": "5b5c39376634f94a52dec1de6bc147645d161a6c22aea0a96f85f1cfb78fde84"
     }
   },
   "memory": [
-    {
-      "url": "https://www.jpl.nasa.gov/newsletter-signup/",
-      "title": "NASA JPL Newsletter – Get Space News by Email | NASA Jet Propulsion Laboratory (JPL)",
-      "summary": "Title: NASA JPL Newsletter – Get Space News by Email | NASA Jet Propulsion Laboratory (JPL) URL Source: https://www.jpl.nasa.gov/newsletter-signup/ Markdown Content: [](https://www.jpl.nasa.gov/newsletter-signup/) Skip to main content [JPL](https://www.jpl.nasa.gov/) [Careers](https://www.jpl.jobs/) [Education](https://www.jpl.nasa.gov/edu/) [Science & Technology](https://www.jpl.nasa.gov/science-and-technology/) [](https://www.nasa.gov/ \"NASA\") [](https://www.jpl.nasa.gov/ \"JPL Home\") ![Image 1: JPL Logo](https://www.jpl.nasa.gov/_nuxt/logo-tribrand-color.CrK_FdfP.svg) About JPL Missions News Galleries Events Visit Topics [](https://www.nasa.gov/ \"NASA\") [](https://www.jpl.nasa.gov/ \"JPL Home\") ![Image 2: JPL Logo](https://www.jpl.nasa.gov/_nuxt/logo-tribrand-color.CrK_FdfP.svg) JPL NEWS. # JPL Newsletter Sign Up [![Image 3](https://d2pn8kiwq2w21t.cloudfront.net/images/Newsletter_signup",
-      "keywords": [
-        "jpl",
-        "https",
-        "nasa",
-        "www",
-        "gov",
-        "news",
-        "email",
-        "missions",
-        "who-we-are",
-        "image",
-        "summary",
-        "mission_status",
-        "review",
-        "_nuxt"
-      ],
-      "hash": "0b10ae22d65593ce59815c5330e727c50250114b55eaea2d4653f071d84afc7b",
-      "learned_at": "2026-11-08T15:58:12+00:00"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=VQEQ0BuHNEY",
-      "title": "Welcome to Our Universe: Explore JPL 2026",
-      "summary": "Title: Welcome to Our Universe: Explore JPL 2026 URL Source: https://www.youtube.com/watch?v=VQEQ0BuHNEY Warning: Target URL returned error 401: Unauthorized Markdown Content: Back [![Image 1](https://www.youtube.com/watch?v=VQEQ0BuHNEY)](https://www.youtube.com/ \"YouTube Home\") Skip navigation Search Search with your voice [](https://www.youtube.com/watch?v=VQEQ0BuHNEY) [Sign in](https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252Fwatch%253Fv%253DVQEQ0BuHNEY&hl=en&ec=65620) [![Image 2](https://www.youtube.com/watch?v=VQEQ0BuHNEY)](https://www.youtube.com/ \"YouTube Home\") [](https://www.youtube.com/watch?v=VQEQ0BuHNEY) [](https://www.youtube.com/watch?v=VQEQ0BuHNEY) [Video 2](https://www.youtube.com/watch?v=VQEQ",
-      "keywords": [
-        "youtube",
-        "com",
-        "https",
-        "watch",
-        "www",
-        "vqeq0buhney",
-        "image",
-        "2026",
-        "nasa",
-        "ago",
-        "explore",
-        "jpl",
-        "live",
-        "playlist"
-      ],
-      "hash": "6670c453385e0c716a251f04f6eb78c2a843db440097471931247220cef3c488",
-      "learned_at": "2026-11-08T15:58:33+00:00"
-    },
-    {
-      "url": "https://www.nature.com/aps/",
-      "title": "Acta Pharmacologica Sinica",
-      "summary": "Title: Acta Pharmacologica Sinica URL Source: https://www.nature.com/aps/ Markdown Content: ## Your privacy, your choice We use essential cookies to make sure the site can function. We also use optional cookies for advertising, personalisation of content, usage analysis, and social media, as well as to allow video information to be shared for both marketing, analytics and editorial purposes. By accepting optional cookies, you consent to the processing of your personal data - including transfers to third parties. Some third parties are outside of the European Economic Area, with varying standards of data protection. See our [privacy policy](https://www.nature.com/info/privacy) for more information on the use of your personal data. Manage preferences for further information and to change your choices. Accept all cookies Reject optional cookies [Skip to main content](https://www.nature.com/",
-      "keywords": [
-        "com",
-        "https",
-        "nature",
-        "www",
-        "aps",
-        "content",
-        "search",
-        "cookies",
-        "use",
-        "articles",
-        "authors",
-        "data",
-        "explore",
-        "information"
-      ],
-      "hash": "d29b50a057a06cd5f661cd471ea0ebafd447351c7e957a65136de80348706c01",
-      "learned_at": "2026-11-08T15:58:37+00:00"
-    },
-    {
-      "url": "https://www.nature.com/bdjinpractice/",
-      "title": "BDJ In Practice",
-      "summary": "Title: BDJ In Practice URL Source: https://www.nature.com/bdjinpractice/ Markdown Content: ## Your privacy, your choice We use essential cookies to make sure the site can function. We also use optional cookies for advertising, personalisation of content, usage analysis, and social media, as well as to allow video information to be shared for both marketing, analytics and editorial purposes. By accepting optional cookies, you consent to the processing of your personal data - including transfers to third parties. Some third parties are outside of the European Economic Area, with varying standards of data protection. See our [privacy policy](https://www.nature.com/info/privacy) for more information on the use of your personal data. for further information and to change your choices. ![Image 1: Dental professionals working in patient's mouth](https://media.springernature.com/w735h400/nature-",
-      "keywords": [
-        "https",
-        "2026",
-        "com",
-        "image",
-        "oct",
-        "media",
-        "springernature",
-        "jpg",
-        "nature",
-        "news",
-        "springer-static",
-        "w290h158",
-        "www",
-        "1038"
-      ],
-      "hash": "59c164f36f991f129ed2d7851a2cadd4712c821b2d9258ab50f644d10f6d9e86",
-      "learned_at": "2026-11-08T15:58:42+00:00"
-    },
-    {
-      "url": "http://eyes.nasa.gov/",
-      "title": "Eyes - NASA Science",
-      "summary": "Title: Eyes - NASA Science URL Source: http://eyes.nasa.gov/ Final URL: https://science.nasa.gov/eyes/ Published Time: 2024-03-15T16:46:47-04:00 Markdown Content: [![Image 13: NASA Logo](https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * Explore Search [![Image 14: NASA Logo](https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * News & Events ### [News & Events](https://www.nasa.gov/news/) * [Recently Published](https://www.nasa.gov/news/recently-published/) * [Video Series on NASA+](https://www.nasa.gov/plus/) * [Podcasts & Audio](https://www.nasa.gov/podcasts-and-audio/) * [Blogs](https://www.nasa.gov/nasa-blogs/) * [Newsletters](https://www.nasa.gov/newsletters/) * [Social Media](https://www.nasa.gov/socialmedia/) * [Media Resources](https://www.nasa.gov/news/nasa-med",
-      "keywords": [
-        "nasa",
-        "gov",
-        "https",
-        "science",
-        "www",
-        "search",
-        "news",
-        "images",
-        "multimedia",
-        "eyes",
-        "image",
-        "plus",
-        "podcasts",
-        "resources"
-      ],
-      "hash": "b746645106baea1892345cf48d36df5cd246209dc2e28afd7e3f9bf487766d1a",
-      "learned_at": "2026-11-08T15:58:44+00:00"
-    },
-    {
-      "url": "https://support.springer.com/en/support/solutions/articles/6000206179-contact-us](https://support.springer.com/en/support/solutions/articles/6000206179-contact-us)",
-      "title": "The page you were looking for doesn't exist (404)",
-      "summary": "Title: The page you were looking for doesn't exist (404) URL Source: https://support.springer.com/en/support/solutions/articles/6000206179-contact-us](https:/support.springer.com/en/support/solutions/articles/6000206179-contact-us) Final URL: https://support.springernature.com/en/support/solutions/articles/6000206179-contact-us](https:/support.springer.com/en/support/solutions/articles/6000206179-contact-us) Warning: Target URL returned error 404: Not Found Markdown Content: You may have mistyped the address or the page may have moved. [back to home](https://support.springernature.com/)",
-      "keywords": [
-        "support",
-        "com",
-        "https",
-        "6000206179-contact-us",
-        "articles",
-        "solutions",
-        "springer",
-        "url",
-        "404",
-        "may",
-        "page",
-        "springernature",
-        "address",
-        "back"
-      ],
-      "hash": "7d3307ea6f078852c8324d3031e89664520f672eb5c61db7916dbc959c1ebd08",
-      "learned_at": "2026-11-08T15:58:50+00:00"
-    },
-    {
-      "url": "https://www.conicet.gov.ar/?lan=en",
-      "title": "INICIO",
-      "summary": "Title: INICIO URL Source: https://www.conicet.gov.ar/?lan=en Markdown Content: Toggle navigation[![Image 1: https://www.conicet.gov.ar - CONICET](https://www.conicet.gov.ar/wp-content/uploads/logo-CONICET_opt.png)](https://www.conicet.gov.ar/?lan=en) National Scientific and Technical Research Council - **Argentina** * [ES](https://www.conicet.gov.ar/ \"Español\") * [Institutional](https://www.conicet.gov.ar/?lan=en#) * [About CONICET](https://www.conicet.gov.ar/about-the-conicet/?lan=en) * [Board Members](https://www.conicet.gov.ar/authorities/?lan=en) * [Administrative structure](https://www.conicet.gov.ar/administrative-structure/?lan=en) * [Institutional Network](https://www.conicet.gov.ar/institutional-network/?lan=en) * [Research career](https://www.conicet.gov.ar/scientific/?lan=en) * [Support staff](https://www.conicet.gov.ar/support-staff/?lan=en) * [Fellowships](https://www.conice",
-      "keywords": [
-        "conicet",
-        "gov",
-        "https",
-        "www",
-        "lan",
-        "image",
-        "uploads",
-        "wp-content",
-        "argentina",
-        "institutional",
-        "international",
-        "jpg",
-        "scientific",
-        "2024"
-      ],
-      "hash": "36b74da922a71ff4875616b3b79cc983b3302298aecbf885b53a2d7a4fb22c57",
-      "learned_at": "2026-11-08T15:58:58+00:00"
-    },
     {
       "url": "https://www.nature.com/biopharmdeal/",
       "title": "Biopharma Dealmakers",
@@ -29200,6 +29075,167 @@
       ],
       "hash": "85f0060b4e47b2545bb9eb3683aa02b05bd32d9320105a0844eef72526633d11",
       "learned_at": "2026-12-06T20:05:54+00:00"
+    },
+    {
+      "url": "https://info.arxiv.org/people/science_advisory_council.html",
+      "title": "arXiv info",
+      "summary": "Title: arXiv info URL Source: https://info.arxiv.org/people/science_advisory_council.html Warning: Target URL returned error 404: Not Found Markdown Content: - [x] - [x] [](https://arxiv.org/IgnoreMe)[![Image 1: archive](https://static.arxiv.org/static/design-system/latest/logos/arxiv-logo.svg)](https://arxiv.org/)[![Image 2: logo](https://info.arxiv.org/assets/arxiv-logo-one-color-white.svg)](https://arxiv.org/ \"arXiv info\") arXiv info Initializing search [GitHub](https://github.com/arXiv/arxiv-docs \"Go to repository\") [![Image 3: logo](https://info.arxiv.org/assets/arxiv-logo-one-color-white.svg)](https://arxiv.org/ \"arXiv info\") arXiv info [GitHub](https://github.com/arXiv/arxiv-docs \"Go to repository\") * [Home](https://info.arxiv.org/index.html) * - [x] [About](https://info.arxiv.org/about/index.html) About * [Who we are](https://info.arxiv.org/about/people/index.html) * - [x] [Gover",
+      "keywords": [
+        "arxiv",
+        "https",
+        "org",
+        "info",
+        "html",
+        "help",
+        "index",
+        "people",
+        "governance",
+        "submit",
+        "advisory",
+        "github",
+        "council",
+        "image"
+      ],
+      "hash": "58aada66c0b9d102472a61eeae5bea0d15b0c704b871594bfee1584ab96c405c",
+      "learned_at": "2026-12-07T01:50:56+00:00"
+    },
+    {
+      "url": "https://blog.arxiv.org/2026/06/30/arxivs-next-chapter/",
+      "title": "arXiv’s next chapter: Updates on our spin out from Cornell University",
+      "summary": "Title: arXiv’s next chapter: Updates on our spin out from Cornell University URL Source: https://blog.arxiv.org/2026/06/30/arxivs-next-chapter/ Published Time: 2026-06-30T12:32:25-04:00 Markdown Content: [Skip to main content](https://blog.arxiv.org/2026/06/30/arxivs-next-chapter/#main)[Skip to content](https://blog.arxiv.org/2026/06/30/arxivs-next-chapter/#main) [![Image 1: archive](https://i0.wp.com/blog.arxiv.org/wp-content/uploads/2026/08/logo_arxiv-black.png?fit=515%2C232&ssl=1)](https://arxiv.org/) * [Blog Home](https://blog.arxiv.org/) * [About arXiv](https://info.arxiv.org/) * [Subscribe](https://blog.arxiv.org/subscribe) * [Donate](https://info.arxiv.org/about/donate.html) Search blog Search×Search blog Search× * [Blog Home](https://blog.arxiv.org/) * [About arXiv](https://info.arxiv.org/) * [Subscribe](https://blog.arxiv.org/subscribe) * [Donate](https://info.arxiv.org/about/do",
+      "keywords": [
+        "arxiv",
+        "https",
+        "org",
+        "blog",
+        "2026",
+        "cornell",
+        "spin",
+        "donate",
+        "home",
+        "info",
+        "search",
+        "subscribe",
+        "university",
+        "arxivs-next-chapter"
+      ],
+      "hash": "e00c091f64e9b89e3ee65caf3f968a99516a5c957b620a94a53883aa1a5aa66e",
+      "learned_at": "2026-12-07T01:50:58+00:00"
+    },
+    {
+      "url": "https://blog.arxiv.org/2026/10/21/scheduled-database-maintenance/",
+      "title": "Scheduled Database Maintenance | October 28th, 2026",
+      "summary": "Title: Scheduled Database Maintenance | October 28th, 2026 URL Source: https://blog.arxiv.org/2026/10/21/scheduled-database-maintenance/ Published Time: 2026-10-21T15:30:00-04:00 Warning: Target URL returned error 403: Forbidden Markdown Content: Attention arXiv users: a week from today, on **Wednesday, October 28th, 2026,** arXiv will be migrating our database to the cloud. This is scheduled maintenance for [arxiv.org](http://arxiv.org/) and will result in some disruptions to service, mailings, and new announcements. ## **Why are we migrating the arXiv database?** We’re migrating the arXiv database as an important step in [arXiv-CE, a critical project to modernize arXiv’s technology](https://blog.arxiv.org/2026/10/17/modernizing-arxiv-technology-updates-on-the-arxiv-ce-project/) and code to better serve arXiv users and set arXiv up for stable, scalable growth. The arXiv engineering team",
+      "keywords": [
+        "arxiv",
+        "org",
+        "database",
+        "migrating",
+        "2026",
+        "blog",
+        "cloud",
+        "https",
+        "arxiv-ce",
+        "maintenance",
+        "project",
+        "scheduled",
+        "team",
+        "2023"
+      ],
+      "hash": "c18327d4ed80551304a35587ddc54255f4d60e8006cc0bc53509be34ef1ee1fd",
+      "learned_at": "2026-12-07T01:51:00+00:00"
+    },
+    {
+      "url": "https://info.arxiv.org/help/mathjax.html",
+      "title": "What is MathJax? - arXiv info",
+      "summary": "Title: What is MathJax? - arXiv info URL Source: https://info.arxiv.org/help/mathjax.html Markdown Content: [](https://github.com/arXiv/arxiv-docs/blob/develop/source/help/mathjax.md \"Edit this page\") MathJax is a javascript display engine for rendering T E X or MathML-coded mathematics in browsers without requiring font installation or browser plug-ins. Any modern browser with javascript enabled will be MathJax-ready. For general information about MathJax, visit [mathjax.org](https://mathjax.org/). Below are questions and answers about the use of MathJax on arXiv. ### Where is MathJax being used on arXiv? We have enabled MathJax on this help page, article abstract and list pages, the user account page, the submission preview page, search result pages, and HTML renderings of articles. On these pages, MathJax has been configured to render inline ($-enclosed) T E X only. For example, the e",
+      "keywords": [
+        "mathjax",
+        "arxiv",
+        "page",
+        "html",
+        "pages",
+        "https",
+        "org",
+        "being",
+        "displayed",
+        "source",
+        "used",
+        "abstract",
+        "any",
+        "articles"
+      ],
+      "hash": "21f7adc06fae0adb232737cd31f265383b5a2b52db8fd64c6185c216aefd1ca5",
+      "learned_at": "2026-12-07T01:51:02+00:00"
+    },
+    {
+      "url": "http://ozonewatch.gsfc.nasa.gov/.](http:/svs.gsfc.nasa.gov/vis/a010000/a011600/a011648/Ozone_minimums_with_graph_nasaportal_web.png)](http:/svs.gsfc.nasa.gov/gallery/ozone-hole/",
+      "title": "404 Not Found",
+      "summary": "Title: 404 Not Found URL Source: http://ozonewatch.gsfc.nasa.gov/.](http:/svs.gsfc.nasa.gov/vis/a010000/a011600/a011648/Ozone_minimums_with_graph_nasaportal_web.png)](http:/svs.gsfc.nasa.gov/gallery/ozone-hole/ Final URL: https://ozonewatch.gsfc.nasa.gov/.](http:/svs.gsfc.nasa.gov/vis/a010000/a011600/a011648/Ozone_minimums_with_graph_nasaportal_web.png)](http:/svs.gsfc.nasa.gov/gallery/ozone-hole/ Warning: Target URL returned error 404: Not Found Markdown Content: # Not Found The requested URL was not found on this server.",
+      "keywords": [
+        "gov",
+        "gsfc",
+        "nasa",
+        "http",
+        "found",
+        "svs",
+        "url",
+        "404",
+        "a010000",
+        "a011600",
+        "a011648",
+        "gallery",
+        "ozone-hole",
+        "ozone_minimums_with_graph_nasaportal_web"
+      ],
+      "hash": "be918704a230c37ca8b4b2e91c0828a9d1da45ddb44caa57d7b155e93136be9d",
+      "learned_at": "2026-12-07T01:51:04+00:00"
+    },
+    {
+      "url": "http://svs.gsfc.nasa.gov/search",
+      "title": "NASA SVS | Search",
+      "summary": "Title: NASA SVS | Search URL Source: http://svs.gsfc.nasa.gov/search Final URL: http://svs.gsfc.nasa.gov/search/ Markdown Content: [![Image 1: NASA Home Page](http://svs.gsfc.nasa.gov/static/svs/images/nasa-meatball.svg)](https://www.nasa.gov/)[Scientific Visualization Studio](http://svs.gsfc.nasa.gov/) * [Galleries](http://svs.gsfc.nasa.gov/gallery/the-galleries/) * [Help](http://svs.gsfc.nasa.gov/help/) Search # Search ## Search Box Search Sort by: * [](http://svs.gsfc.nasa.gov/api/search/? \"View the current search in our API\") * [](https://twitter.com/intent/tweet \"Share this page on Twitter\") * [](https://www.facebook.com/share.php?u=http%3A//svs.gsfc.nasa.gov/search/%3F \"Share this page on Facebook\") * [(RSS)](http://svs.gsfc.nasa.gov/api/search/rss? \"View the current search as an RSS feed\")[(Atom)](http://svs.gsfc.nasa.gov/api/search/atom? \"View the current search as an Atom feed\")",
+      "keywords": [
+        "nasa",
+        "gov",
+        "svs",
+        "search",
+        "gsfc",
+        "http",
+        "https",
+        "page",
+        "www",
+        "api",
+        "atom",
+        "current",
+        "home",
+        "image"
+      ],
+      "hash": "c8343b5f5c25954278646b06a90c6f3c7236f92427c023ebeac63dae9e05605f",
+      "learned_at": "2026-12-07T01:51:06+00:00"
+    },
+    {
+      "url": "https://itunes.apple.com/us/app/spacecraft-ar/id1452909829?mt=8",
+      "title": "Spacecraft AR App - App Store",
+      "summary": "Title: Spacecraft AR App - App Store URL Source: https://itunes.apple.com/us/app/spacecraft-ar/id1452909829?mt=8 Final URL: https://apps.apple.com/us/app/spacecraft-ar/id1452909829 Markdown Content: Search * [Today](https://apps.apple.com/us/iphone/today) * [Games](https://apps.apple.com/us/iphone/games) * [Apps](https://apps.apple.com/us/iphone/apps) * [Arcade](https://apps.apple.com/us/iphone/arcade) Platform * [iPhone](https://apps.apple.com/us/iphone/today) * [iPad](https://apps.apple.com/us/ipad/today) * [Mac](https://apps.apple.com/us/mac/discover) * [Vision](https://apps.apple.com/us/vision/apps-and-games) * [Watch](https://apps.apple.com/us/watch/apps-and-games) * [TV](https://apps.apple.com/us/tv/discover) ![Image 1](https://apps.apple.com/assets/artwork/1x1.gif) ![Image 2](https://apps.apple.com/assets/artwork/1x1.gif) # Spacecraft AR Education Free · Designed for iPad. Not ver",
+      "keywords": [
+        "apps",
+        "apple",
+        "com",
+        "https",
+        "app",
+        "1x1",
+        "artwork",
+        "assets",
+        "gif",
+        "image",
+        "iphone",
+        "id1452909829",
+        "spacecraft-ar",
+        "information"
+      ],
+      "hash": "5b5c39376634f94a52dec1de6bc147645d161a6c22aea0a96f85f1cfb78fde84",
+      "learned_at": "2026-12-07T01:51:09+00:00"
     }
   ],
   "failures": [
@@ -29400,6 +29436,21 @@
     }
   ],
   "events": [
+    {
+      "at": "2026-12-07T01:51:09+00:00",
+      "kind": "core_unchanged",
+      "message": "No candidate beat the current core",
+      "score": 0.944444,
+      "hosts": 24,
+      "candidate_errors": []
+    },
+    {
+      "at": "2026-12-07T01:51:09+00:00",
+      "kind": "crawl",
+      "message": "Crawl cycle learned 7 new pages",
+      "attempted": 24,
+      "frontier": 2500
+    },
     {
       "at": "2026-12-06T20:05:54+00:00",
       "kind": "core_unchanged",
@@ -30310,40 +30361,14 @@
       "message": "Crawl cycle learned 8 new pages",
       "attempted": 16,
       "frontier": 2499
-    },
-    {
-      "at": "2026-11-18T09:16:17+00:00",
-      "kind": "core_promoted",
-      "message": "Promoted evolved core v76",
-      "baseline": 0.944444,
-      "candidate": 0.944444,
-      "hosts": 24,
-      "genome": {
-        "query_weight": 3.0,
-        "trusted_bonus": 8.0,
-        "https_bonus": 0.2,
-        "title_bonus": 2.0,
-        "keyword_bonus": 2.0,
-        "summary_bonus": 1.0,
-        "keyword_min": 3,
-        "answer_top": 4,
-        "summary_chars": 360
-      }
-    },
-    {
-      "at": "2026-11-18T09:16:17+00:00",
-      "kind": "crawl",
-      "message": "Crawl cycle learned 8 new pages",
-      "attempted": 23,
-      "frontier": 2496
     }
   ],
   "metrics": {
-    "successful_fetches": 2033,
+    "successful_fetches": 2040,
     "failed_fetches": 39,
     "duplicate_pages": 2,
     "candidate_promotions": 91,
-    "candidate_rejections": 221
+    "candidate_rejections": 222
   },
   "core_genome": {
     "query_weight": 3.0,
