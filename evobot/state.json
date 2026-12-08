@@ -1,15 +1,12 @@
 {
   "schema": 2,
-  "generation": 317,
+  "generation": 318,
   "core_version": 93,
-  "runs": 316,
-  "pages_learned": 2052,
-  "last_run": "2026-12-08T00:05:08+00:00",
+  "runs": 317,
+  "pages_learned": 2060,
+  "last_run": "2026-12-08T10:51:54+00:00",
   "last_model_mutation": "2026-09-26T11:52:50+00:00",
   "frontier": [
-    "https://creativecommons.org/",
-    "https://creativecommons.org/licenses/",
-    "https://itunes.apple.com/us/app/earth-now/id494633346?mt=8&ls=1",
     "https://iopscience.iop.org/article/10.3847/2041-8213/ad1ddd",
     "https://iopscience.iop.org/article/10.3847/2041-8213/ad1ddd",
     "https://webbtelescope.org/glossary.html",
@@ -25,6 +22,10 @@
     "https://support.google.com/My-Ad-Center-Help/answer/12155656",
     "https://support.google.com/My-Ad-Center-Help/answer/13861201",
     "https://github.com/springernature/vpat/blob/master/nature.md",
+    "https://i.ytimg.com/vi/PN-iD6VTmyc/hq720.jpg?sqp=-oaymwEnCOgCEMoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAdMKymE7kv49bfEJsFumoZss45jA",
+    "https://i.ytimg.com/vi/ATwz08wv1pQ/hq720.jpg?sqp=-oaymwEnCOgCEMoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLD7s9uF1zq5B_PZary93a_qSonD7Q",
+    "https://i.ytimg.com/vi/Vx-JkoYGGv4/hq720.jpg?sqp=-oaymwEnCOgCEMoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLC7oa4Ya3vuYoZyl3YbU9rXtND8uw",
+    "http://planetarydata.org/",
     "https://doi.org/10.1016/j.jfp.2023.100185",
     "https://d2pn8kiwq2w21t.cloudfront.net/images/383_93-1-640.width-1024.jpg",
     "https://d2pn8kiwq2w21t.cloudfront.net/images/373-2323-640.width-1024.jpg",
@@ -164,13 +165,20 @@
     "https://jpl.jobs/university-recruiting",
     "https://www.section508.gov/",
     "https://mcmw.abilitynet.org.uk/",
+    "https://www.w3.org/WAI/users/inaccessible",
+    "https://www.youtube.com/watch?v=jkhVsD4tpLk",
+    "https://www.youtube.com/watch?v=jkhVsD4tpLk",
+    "https://www.youtube.com/watch?v=PN-iD6VTmyc",
+    "https://www.youtube.com/watch?v=ATwz08wv1pQ",
+    "https://www.youtube.com/watch?v=Vx-JkoYGGv4",
+    "https://yt3.googleusercontent.com/u6CZt23yYP13VVnuwRu3Wvcfo30vtdSKOz06xrG48fMxIzX_BsCiv7t-IwqAxSy97EA63tB1JQ=w1138-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
+    "https://yt3.googleusercontent.com/Qc8LKJsm3lqSGkKSb9kkJbJWW4PXBgt25eLVwWuMFZiSRl6RHptXnC2MwfmSl2kddj4Fhb3yQw=s160-c-k-c0x00ffffff-no-rj",
     "http://www.naturechina.com/",
     "http://planetarynames.wr.usgs.gov/Page/MOON/target",
     "http://www.whitehouse.gov/sites/default/files/omb/memoranda/",
     "http://astrogeology.usgs.gov/Projects/PlanetaryMapping/VenusMappers/TOC.html",
     "http://www.bcg.com/x/bcg-x-ai-science-institute",
     "http://www.nasaimages.org/",
-    "http://planetarydata.org/",
     "https://d2pn8kiwq2w21t.cloudfront.net/documents/2023-annual-report.pdf",
     "https://itrf.ign.fr/en/homepage",
     "https://bkg.bund.de/en/bkg/events/ilrs-workshop",
@@ -283,30 +291,6 @@
     "http://aa.usno.navy.mil/faq/docs/moon_phases.php",
     "http://iaaras.ru/en/dept/ephemeris/observations/",
     "http://wms.lroc.asu.edu/lroc/view_rdr/WAC_HAPKE_NORMALIZED",
-    "https://support.springernature.com/en/support/solutions/articles/6000264557-accessibility-queries-form",
-    "https://support.springernature.com/en/support/solutions/articles/6000206179-contact-customer-support",
-    "https://www.w3.org/WAI/users/inaccessible",
-    "https://www.nature.com/info/partners.html",
-    "https://www.nature.com/siteindex/",
-    "https://www.nature.com/browse/",
-    "https://www.nature.com/protocolexchange/",
-    "https://science.nasa.gov/missions/hubble/hubbles-cosmic-atlas/",
-    "https://science.nasa.gov/missions/hubble/hubbles-cosmic-atlas/",
-    "https://www.springernature.com/gp/legal/us-state-privacy-rights",
-    "https://www.youtube.com/redirect?event=channel_header&redir_token=QUlxb01IWlNZQzFPaWlLRDNCUVBUMS1zUHBwMHxBSTVJdTV2UWFqdC0tV3UzbWdyODEzZkQyY1M0dDh4d1NsM2trV0VjdExmRFJwT3NBR09XSVB4Vy00QnAydlFIal9qLXFKbmkwdkstb1k5WThiWW1yZU5xX3Y0ZE9pSlZiTXdH&q=http%3A%2F%2Fwww.jpl.nasa.gov",
-    "https://www.youtube.com/watch?v=jkhVsD4tpLk",
-    "https://www.youtube.com/redirect?event=video_description&redir_token=QUlxb01IYkM0ZGc4YmdPX2dCTnZlVWVraFJLV3xBSTVJdTVzaUJXYlBIOF9wUUxEMEpTS2dZRkRfbjUtXzBwUEk3d3dMdjM3RU1qaTFpYkN1WlBsbDVXRk5LcnJnUFFOWUxsYlc5TFEzVEI2RWpoVDhiOFJXSzJxcTNtRTJ4UFlr&q=https%3A%2F%2Fwww.jpl.nasa.gov%2F",
-    "https://www.youtube.com/watch?v=jkhVsD4tpLk",
-    "https://www.youtube.com/@NASAJPL/videos?view=0&sort=dd&shelf_id=2",
-    "https://www.youtube.com/watch?v=PN-iD6VTmyc",
-    "https://www.youtube.com/watch?v=ATwz08wv1pQ",
-    "https://www.youtube.com/watch?v=Vx-JkoYGGv4",
-    "https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F%2540NASAJPL&hl=en&ec=65620",
-    "https://yt3.googleusercontent.com/u6CZt23yYP13VVnuwRu3Wvcfo30vtdSKOz06xrG48fMxIzX_BsCiv7t-IwqAxSy97EA63tB1JQ=w1138-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
-    "https://yt3.googleusercontent.com/Qc8LKJsm3lqSGkKSb9kkJbJWW4PXBgt25eLVwWuMFZiSRl6RHptXnC2MwfmSl2kddj4Fhb3yQw=s160-c-k-c0x00ffffff-no-rj",
-    "https://i.ytimg.com/vi/PN-iD6VTmyc/hq720.jpg?sqp=-oaymwEnCOgCEMoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAdMKymE7kv49bfEJsFumoZss45jA",
-    "https://i.ytimg.com/vi/ATwz08wv1pQ/hq720.jpg?sqp=-oaymwEnCOgCEMoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLD7s9uF1zq5B_PZary93a_qSonD7Q",
-    "https://i.ytimg.com/vi/Vx-JkoYGGv4/hq720.jpg?sqp=-oaymwEnCOgCEMoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLC7oa4Ya3vuYoZyl3YbU9rXtND8uw",
     "https://accounts.google.com/v3/signin/",
     "https://accounts.google.com/v3/signin/",
     "https://accounts.google.com/TOS?loc=US&hl=en&privacy=true",
@@ -2505,7 +2489,24 @@
     "https://apps.apple.com/us/iphone/games",
     "https://apps.apple.com/us/iphone/apps",
     "https://apps.apple.com/us/iphone/arcade",
-    "https://apps.apple.com/us/developer/jet-propulsion-laboratory/id347075767?platform=iphone"
+    "https://apps.apple.com/us/developer/jet-propulsion-laboratory/id347075767?platform=iphone",
+    "https://www.youtube.com/img/favicon.ico",
+    "https://www.youtube.com/img/favicon_32.png",
+    "https://www.youtube.com/img/favicon_48.png",
+    "https://support.springernature.com/en/support/solutions/articles/6000264557-webform-to-submit-queries-regarding-accessibility-for-people-with-disabilities",
+    "https://support.springernature.com/de/support/solutions/articles/6000206179-so-kontaktieren-sie-den-customer-support",
+    "https://science.nasa.gov/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fscience.nasa.gov%2Fmissions%2Fhubble%2Fhubbles-cosmic-atlas%2F",
+    "https://www.nature.com/static/css/grade-c-50783c7349.css",
+    "https://www.nature.com/static/css/journal/journal-mosaic-150-5be8a358b1.css",
+    "https://www.nature.com/opensearch/opensearch.xml",
+    "https://www.nature.com/browse/",
+    "https://www.nature.com/protocolexchange/",
+    "https://www.springernature.com/fr/legal/us-state-privacy-rights",
+    "https://www.youtube.com/@NASAJPL/videos?view=0&sort=dd&shelf_id=2",
+    "https://www.gstatic.com/",
+    "https://itunes.apple.com/assets/favicon/favicon-180.png",
+    "https://itunes.apple.com/assets/favicon/favicon-32.png",
+    "https://itunes.apple.com/assets/favicon/favicon-16.png"
   ],
   "visited": {
     "https://www.isro.gov.in/": {
@@ -15504,193 +15505,67 @@
       "at": "2026-12-08T00:05:31+00:00",
       "status": "ok",
       "hash": "55a2571398bac350d21f130fa51e1f4ef8b7d8e2076aecc9794c47144ba79b89"
+    },
+    "https://www.youtube.com/redirect?event=channel_header&redir_token=QUlxb01IWlNZQzFPaWlLRDNCUVBUMS1zUHBwMHxBSTVJdTV2UWFqdC0tV3UzbWdyODEzZkQyY1M0dDh4d1NsM2trV0VjdExmRFJwT3NBR09XSVB4Vy00QnAydlFIal9qLXFKbmkwdkstb1k5WThiWW1yZU5xX3Y0ZE9pSlZiTXdH&q=http%3A%2F%2Fwww.jpl.nasa.gov": {
+      "at": "2026-12-08T10:51:54+00:00",
+      "status": "ok",
+      "hash": "201cc5f9d9c4df4dc7b546d39795633d4b7a3f94a26db94f37f817b8f5643e13"
+    },
+    "https://www.youtube.com/redirect?event=video_description&redir_token=QUlxb01IYkM0ZGc4YmdPX2dCTnZlVWVraFJLV3xBSTVJdTVzaUJXYlBIOF9wUUxEMEpTS2dZRkRfbjUtXzBwUEk3d3dMdjM3RU1qaTFpYkN1WlBsbDVXRk5LcnJnUFFOWUxsYlc5TFEzVEI2RWpoVDhiOFJXSzJxcTNtRTJ4UFlr&q=https%3A%2F%2Fwww.jpl.nasa.gov%2F": {
+      "at": "2026-12-08T10:51:54+00:00",
+      "status": "ok",
+      "hash": "201cc5f9d9c4df4dc7b546d39795633d4b7a3f94a26db94f37f817b8f5643e13"
+    },
+    "https://support.springernature.com/en/support/solutions/articles/6000264557-accessibility-queries-form": {
+      "at": "2026-12-08T10:51:55+00:00",
+      "status": "ok",
+      "hash": "082987da2bb7dced40500adf09ceac5f69c32feb2f3c2d9423fa7b9ca5fb32bb"
+    },
+    "https://support.springernature.com/en/support/solutions/articles/6000206179-contact-customer-support": {
+      "at": "2026-12-08T10:51:55+00:00",
+      "status": "ok",
+      "hash": "a2a050fea063323f5e8f6a9f5e84bc5caf74fed257e2eee3ccb84e334c22a8d5"
+    },
+    "https://science.nasa.gov/missions/hubble/hubbles-cosmic-atlas/": {
+      "at": "2026-12-08T10:51:57+00:00",
+      "status": "ok",
+      "hash": "b2fa134f19095045b17ede9c355de3ce56e20f870e4dd6343792c8c2cd24df04"
+    },
+    "https://www.nature.com/info/partners.html": {
+      "at": "2026-12-08T10:51:58+00:00",
+      "status": "error",
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    "https://www.nature.com/siteindex/": {
+      "at": "2026-12-08T10:52:00+00:00",
+      "status": "ok",
+      "hash": "991574de7adb8a726c51e326dc90e9914afa7666c4625586d94b1112cc76896e"
+    },
+    "https://www.springernature.com/gp/legal/us-state-privacy-rights": {
+      "at": "2026-12-08T10:52:01+00:00",
+      "status": "ok",
+      "hash": "3de0ae40cd2404ec274d4ca9feccdb243609ff525214179ca9c4381319cc4d0e"
+    },
+    "https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F%2540NASAJPL&hl=en&ec=65620": {
+      "at": "2026-12-08T10:52:01+00:00",
+      "status": "ok",
+      "hash": "347551d8b1535b34642ebb671a03b1a181c190e479f0c5c66a167776bf1413e6"
+    },
+    "https://creativecommons.org/": {
+      "at": "2026-12-08T10:52:02+00:00",
+      "status": "robots_disallow"
+    },
+    "https://creativecommons.org/licenses/": {
+      "at": "2026-12-08T10:52:02+00:00",
+      "status": "robots_disallow"
+    },
+    "https://itunes.apple.com/us/app/earth-now/id494633346?mt=8&ls=1": {
+      "at": "2026-12-08T10:52:02+00:00",
+      "status": "ok",
+      "hash": "383d4a400adbebae3c7f8807a42c25b9b41539cc5f06d753cdc71566a64a9837"
     }
   },
   "memory": [
-    {
-      "url": "https://my-profile.springernature.com/linked-accounts.](https:/my-profile.springernature.com/linked-accounts)",
-      "title": "Error 400 Illegal Path Character",
-      "summary": "Title: Error 400 Illegal Path Character URL Source: https://my-profile.springernature.com/linked-accounts.](https:/my-profile.springernature.com/linked-accounts) Warning: Target URL returned error 400: Bad Request Markdown Content: ## HTTP ERROR 400 Illegal Path Character | URI: | http://my-profile.springernature.com/linked-accounts.](https:/my-profile.springernature.com/linked-accounts) | | --- | | STATUS: | 400 | | MESSAGE: | Illegal Path Character |",
-      "keywords": [
-        "400",
-        "com",
-        "linked-accounts",
-        "my-profile",
-        "springernature",
-        "character",
-        "error",
-        "https",
-        "illegal",
-        "path",
-        "http",
-        "url",
-        "---",
-        "bad"
-      ],
-      "hash": "9732a7e39e8fb2bed25bdc9264a55685fe282bad2a4f1da611d48fa7b72e70de",
-      "learned_at": "2026-11-08T23:53:06+00:00"
-    },
-    {
-      "url": "http://my-profile.springernature.com/linked-accounts.](https:/my-profile.springernature.com/linked-accounts)",
-      "title": "Error 400 Illegal Path Character",
-      "summary": "Title: Error 400 Illegal Path Character URL Source: http://my-profile.springernature.com/linked-accounts.](https:/my-profile.springernature.com/linked-accounts) Final URL: https://my-profile.springernature.com/linked-accounts.](https:/my-profile.springernature.com/linked-accounts) Warning: Target URL returned error 400: Bad Request Markdown Content: ## HTTP ERROR 400 Illegal Path Character | URI: | http://my-profile.springernature.com/linked-accounts.](https:/my-profile.springernature.com/linked-accounts) | | --- | | STATUS: | 400 | | MESSAGE: | Illegal Path Character |",
-      "keywords": [
-        "com",
-        "linked-accounts",
-        "my-profile",
-        "springernature",
-        "400",
-        "https",
-        "character",
-        "error",
-        "http",
-        "illegal",
-        "path",
-        "url",
-        "---",
-        "bad"
-      ],
-      "hash": "246f66c1615bef70082ecfb91a5c37f9ad0a41b15d5b431f09ecaeabcbf7c698",
-      "learned_at": "2026-11-08T23:53:09+00:00"
-    },
-    {
-      "url": "https://nssdc.gsfc.nasa.gov/planetary/thumbnail/noachis_gullies.gif",
-      "title": "noachis_gullies.gif",
-      "summary": "Title: noachis_gullies.gif URL Source: https://nssdc.gsfc.nasa.gov/planetary/thumbnail/noachis_gullies.gif Published Time: Thu, 22 Jun 2000 14:18:58 GMT Markdown Content: The image depicts an aerial view of barren landscape and a solitary stone with a depression in the center, on a brown-colored ground",
-      "keywords": [
-        "gif",
-        "noachis_gullies",
-        "2000",
-        "aerial",
-        "barren",
-        "brown-colored",
-        "center",
-        "content",
-        "depicts",
-        "depression",
-        "gmt",
-        "gov",
-        "ground",
-        "gsfc"
-      ],
-      "hash": "2050a9fc1990ee341e849f5e34cbeaba0de50a72eb1bf9a5a0648557290c8ab8",
-      "learned_at": "2026-11-09T04:12:52+00:00"
-    },
-    {
-      "url": "https://nssdc.gsfc.nasa.gov/planetary/news/thumbnail/mars_water_20000622.gif",
-      "title": "mars_water_20000622.gif",
-      "summary": "Title: mars_water_20000622.gif URL Source: https://nssdc.gsfc.nasa.gov/planetary/news/thumbnail/mars_water_20000622.gif Published Time: Fri, 23 Jun 2000 16:14:01 GMT Markdown Content: spectacles in various colors",
-      "keywords": [
-        "gif",
-        "mars_water_20000622",
-        "2000",
-        "colors",
-        "content",
-        "fri",
-        "gmt",
-        "gov",
-        "gsfc",
-        "https",
-        "jun",
-        "markdown",
-        "nasa",
-        "news"
-      ],
-      "hash": "8f78c3113b52cab26d514472275915ddf56b77f9e2d9db3a7dea9b2e325e3560",
-      "learned_at": "2026-11-09T04:12:54+00:00"
-    },
-    {
-      "url": "http://www.nature.com/nature-research/editorial-policies/ethics-and-biosecurity",
-      "title": "Research Ethics | Nature Portfolio",
-      "summary": "Title: Research Ethics | Nature Portfolio URL Source: http://www.nature.com/nature-research/editorial-policies/ethics-and-biosecurity Final URL: https://www.nature.com/nature-portfolio/editorial-policies/ethics-and-biosecurity Markdown Content: ### On this page * [Balancing benefits and harms of research](https://www.nature.com/nature-portfolio/editorial-policies/ethics-and-biosecurity#balancing-benefits-and-harms-of-research) * [Research involving animals or humans](https://www.nature.com/nature-portfolio/editorial-policies/ethics-and-biosecurity#studies-involving-animals-and-human-research-participants) * [Animal research](https://www.nature.com/nature-portfolio/editorial-policies/ethics-and-biosecurity#animal-research) * [Research with human participants, their data or biological material](https://www.nature.com/nature-portfolio/editorial-policies/ethics-and-biosecurity#Research-with-",
-      "keywords": [
-        "nature",
-        "www",
-        "com",
-        "editorial-policies",
-        "ethics-and-biosecurity",
-        "https",
-        "nature-portfolio",
-        "research",
-        "human",
-        "studies",
-        "involving",
-        "participants",
-        "url",
-        "animal"
-      ],
-      "hash": "74c55a34a4e8e62ba590728850dcee5b5c75668e5610de5f90466a36408aef45",
-      "learned_at": "2026-11-09T04:12:59+00:00"
-    },
-    {
-      "url": "https://www.twilio.com/en-us/legal/privacy",
-      "title": "Website Privacy Notice | Twilio",
-      "summary": "Title: Website Privacy Notice | Twilio URL Source: https://www.twilio.com/en-us/legal/privacy Markdown Content: This website uses cookies and similar technologies to collect information you provide and information about your interactions with our sites to improve your experience, analyze performance and traffic on our website and assist our marketing efforts and customer service. We may share this information with our third-party partners. You can change your . By continuing to browse, you agree to our use of these tools in accordance with our [Privacy Notice](https://www.twilio.com/en-us/legal/privacy)and you agree to the terms of our [Terms of Service](https://www.twilio.com/en-us/legal/tos). Last Updated**:**April 09, 2026 _(View the prior version of our privacy notice [here](https://www.twilio.com/en-us/legal/privacy/archive/Privacy-Notice-March-2026))_ ## Introduction & Scope **Buil",
-      "keywords": [
-        "privacy",
-        "twilio",
-        "data",
-        "services",
-        "personal",
-        "com",
-        "en-us",
-        "https",
-        "information",
-        "legal",
-        "use",
-        "www",
-        "customers",
-        "individuals"
-      ],
-      "hash": "34f76de509b563a2a21016f7913c7bceed73add30746741fed76aed29919e432",
-      "learned_at": "2026-11-09T04:16:10+00:00"
-    },
-    {
-      "url": "https://www.jpl.jobs/",
-      "title": "Careers at NASA's Jet Propulsion Laboratory (JPL)",
-      "summary": "Title: Careers at NASA's Jet Propulsion Laboratory (JPL) URL Source: https://www.jpl.jobs/ Markdown Content: ![Image 1: Homepage-Banner-](https://cdn.phenompeople.com/CareerConnectResources/prod/JJPLUS/images/Homepage-Banner-3-1660598521447.jpg) ## Dare mighty things together JPL is the leading center for robotic space exploration where scientists, engineers, technologists and mission support professionals redefine what's possible, and bring new ideas to life. Search job title or keyword ![Image 2: Benefits-home](https://cdn.phenompeople.com/CareerConnectResources/prod/JJPLUS/images/giphy-1652920356412.gif) #### Who we are The Jet Propulsion Laboratory (JPL) is a unique collaboration between NASA and Caltech. We are a research and development center funded by NASA to build innovative space exploration technologies. ![Image 3: Areas-of-Expertise-home](https://cdn.phenompeople.com/CareerCo",
-      "keywords": [
-        "https",
-        "jpl",
-        "careerconnectresources",
-        "cdn",
-        "com",
-        "image",
-        "images",
-        "jjplus",
-        "phenompeople",
-        "learn",
-        "nasa",
-        "www",
-        "jobs",
-        "prod"
-      ],
-      "hash": "706df93f2e8a606e38f30d34089d06323e788841fd2f464132a8cdcf4a34c6d5",
-      "learned_at": "2026-11-09T04:16:16+00:00"
-    },
-    {
-      "url": "https://www.jpl.jobs/students-and-postdocs",
-      "title": "Students | Careers at NASA's Jet Propulsion Laboratory (JPL)",
-      "summary": "Title: Students | Careers at NASA's Jet Propulsion Laboratory (JPL) URL Source: https://www.jpl.jobs/students-and-postdocs Markdown Content: ## A universe of opportunity In partnership with JPL's world-renowned scientists, engineers, and subject matter experts, students and postdocs embark on roles and research in support of robotic exploration of the solar system. ## Student Programs JPL offers two types of student programs: one where students are hired as employees through JPL's Human Resources office, and one where students are brought to the Lab as affiliates through JPL's Education Office, in partnership with Caltech. Each program has a different application process, but both share the same exciting and rewarding experiences. Students interested in either program must have at least a 3.0 GPA and be currently enrolled in an undergraduate or graduate program from an accredited univers",
-      "keywords": [
-        "jpl",
-        "students",
-        "internship",
-        "program",
-        "programs",
-        "student",
-        "summer",
-        "experience",
-        "full-time",
-        "office",
-        "one",
-        "opportunities",
-        "opportunity",
-        "research"
-      ],
-      "hash": "4963d56031e1c69c1304b2a922c2c705e886b7776875d79240e454b6cc11bc1d",
-      "learned_at": "2026-11-09T04:16:23+00:00"
-    },
     {
       "url": "https://www.aje.com/security-and-privacy/",
       "title": "Security & Privacy | AJE | American Journal Experts",
@@ -29299,6 +29174,189 @@
       ],
       "hash": "55a2571398bac350d21f130fa51e1f4ef8b7d8e2076aecc9794c47144ba79b89",
       "learned_at": "2026-12-08T00:05:31+00:00"
+    },
+    {
+      "url": "https://www.youtube.com/redirect?event=channel_header&redir_token=QUlxb01IWlNZQzFPaWlLRDNCUVBUMS1zUHBwMHxBSTVJdTV2UWFqdC0tV3UzbWdyODEzZkQyY1M0dDh4d1NsM2trV0VjdExmRFJwT3NBR09XSVB4Vy00QnAydlFIal9qLXFKbmkwdkstb1k5WThiWW1yZU5xX3Y0ZE9pSlZiTXdH&q=http%3A%2F%2Fwww.jpl.nasa.gov",
+      "title": "www.youtube.com/redirect",
+      "summary": "YouTube Are you sure you want to leave YouTube? This link is taking you to a site outside of YouTube ( www.jpl.nasa.gov ). Go To Site Back to YouTube",
+      "keywords": [
+        "youtube",
+        "site",
+        "back",
+        "gov",
+        "jpl",
+        "leave",
+        "link",
+        "nasa",
+        "outside",
+        "sure",
+        "taking",
+        "want",
+        "www"
+      ],
+      "hash": "201cc5f9d9c4df4dc7b546d39795633d4b7a3f94a26db94f37f817b8f5643e13",
+      "learned_at": "2026-12-08T10:51:54+00:00"
+    },
+    {
+      "url": "https://support.springernature.com/en/support/solutions/articles/6000264557-accessibility-queries-form",
+      "title": "support.springernature.com/en/support/solutions/articles/6000264557-accessibility-queries-form",
+      "summary": "Webform to submit queries regarding accessibility for people with disabilities : Springer Nature Support --> --> --> Request Support My Tickets --> English English Chinese German Japanese Welcome Login Springer Nature Support Solution home General Accessibility Enter your search term here... Search Webform to submit queries regarding accessibility for people with disabilities Modified on: Wed, 8 Apr, 2026 at 6:02 PM Springer Nature is committed to easy access for everyone and we are constantly working to make our websites as accessible as possible across a wide range of devices and platforms. If you would like to provide feedback regarding the accessibility of any of our websites or content – for example, compatibility with assistive technology – please complete the contact form below. We will then work with the relevant teams within Springer Nature to address your immediate needs and im",
+      "keywords": [
+        "accessibility",
+        "nature",
+        "springer",
+        "content",
+        "disabilities",
+        "people",
+        "platforms",
+        "regarding",
+        "support",
+        "access",
+        "contact",
+        "feedback",
+        "form",
+        "submit"
+      ],
+      "hash": "082987da2bb7dced40500adf09ceac5f69c32feb2f3c2d9423fa7b9ca5fb32bb",
+      "learned_at": "2026-12-08T10:51:55+00:00"
+    },
+    {
+      "url": "https://support.springernature.com/en/support/solutions/articles/6000206179-contact-customer-support",
+      "title": "support.springernature.com/en/support/solutions/articles/6000206179-contact-customer-support",
+      "summary": "Contact Customer Support : Springer Nature Support --> --> --> Request Support My Tickets --> English English Chinese German Japanese Welcome Login Springer Nature Support Solution home General Contact Information Enter your search term here... Search Contact Customer Support Modified on: Thu, 5 Nov, 2026 at 2:07 PM Select the option most applicable to your query: Journal Publishing Support Authors and Readers Editors and Peer Reviewers Book Publishing Support Institutional Support Journal subscription and single-copy journal orders Book Orders Additional Contact Information Nature Masterclasses To delete your Springer Nature account(s) refer to our Account Deletion page for required information to process your request. Our Customer Support teams can assist you by email in any of the following languages: English, German, Japanese, Chinese (Traditional and Modern), Portuguese (European an",
+      "keywords": [
+        "support",
+        "contact",
+        "journal",
+        "nature",
+        "queries",
+        "submission",
+        "apc",
+        "information",
+        "please",
+        "process",
+        "publishing",
+        "springer",
+        "access",
+        "agents"
+      ],
+      "hash": "a2a050fea063323f5e8f6a9f5e84bc5caf74fed257e2eee3ccb84e334c22a8d5",
+      "learned_at": "2026-12-08T10:51:55+00:00"
+    },
+    {
+      "url": "https://science.nasa.gov/missions/hubble/hubbles-cosmic-atlas/",
+      "title": "science.nasa.gov/missions/hubble/hubbles-cosmic-atlas/",
+      "summary": "Hubble&#039;s Cosmic Atlas - NASA Science Explore Search News & Events News & Events Recently Published Video Series on NASA+ Podcasts & Audio Blogs Newsletters Social Media Media Resources Multimedia Multimedia NASA+ Images NASA Live NASA Apps Podcasts Image of the Day e-Books 3D Resources Interactives STEM Multimedia NASA Brand & Usage Guidelines NASA+ Search Suggested Searches Artemis ISS Roman Webb Quesst Moon Base View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Highlights 7 min read NASA Releases First Images From Nancy Grace Roman Space Telescope article 14 hours ago 1 min read NASA’s Europa Clipper Successfully Completes Earth Gravity Assist article 4 days ago 5 min read NASA’s Webb Shows How Supernova Dust Chronicles Star Evolution article 2 we",
+      "keywords": [
+        "nasa",
+        "science",
+        "space",
+        "earth",
+        "missions",
+        "multimedia",
+        "technology",
+        "resources",
+        "search",
+        "aeronautics",
+        "ago",
+        "article",
+        "events",
+        "min"
+      ],
+      "hash": "b2fa134f19095045b17ede9c355de3ce56e20f870e4dd6343792c8c2cd24df04",
+      "learned_at": "2026-12-08T10:51:57+00:00"
+    },
+    {
+      "url": "https://www.nature.com/siteindex/",
+      "title": "www.nature.com/siteindex/",
+      "summary": "Nature.com Skip to main content Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles and JavaScript. Advertisement View all journals Saved research Search Log in nature journals a-z Journals A-Z Journals starting with the letter: A B C D E F G H I J K L M N O P Q R S T U V W X Y Z A Acta Pharmacologica Sinica B BDJ In Practice BDJ Open BDJ Student BDJ Team Biopharma Dealmakers BJC Reports Blood Cancer Journal Bone Marrow Transplantation Bone Research British Dental Journal British Journal of Cancer C Cancer Gene Therapy Cell Death & Differentiation Cell Death & Disease Cell Death Discovery Cell Discovery Cell Research Cellular ",
+      "keywords": [
+        "nature",
+        "journal",
+        "communications",
+        "cell",
+        "research",
+        "human",
+        "bdj",
+        "cancer",
+        "international",
+        "journals",
+        "science",
+        "biology",
+        "death",
+        "engineering"
+      ],
+      "hash": "991574de7adb8a726c51e326dc90e9914afa7666c4625586d94b1112cc76896e",
+      "learned_at": "2026-12-08T10:52:00+00:00"
+    },
+    {
+      "url": "https://www.springernature.com/gp/legal/us-state-privacy-rights",
+      "title": "www.springernature.com/gp/legal/us-state-privacy-rights",
+      "summary": "US State Privacy Rights | Springer Nature | Legal information | Springer Nature Search Search EN CN (Chinese) DE (German) ES (Spanish) FR (Français) JP (Japanese) Menu Home Products Open science What we do Policies Librarians Research & Development Authors Editors Peer Reviewers Book Reviewers Booksellers Societies Partners, Affiliates & Rights Shop Contact Help and support ↗ ------- Careers ↗ Investors ↗ Media ↗ Corporate Site ↗ Legal notice Terms and conditions Privacy policy Privacy Policy (Books & Proceedings) Your US State Privacy Rights Accessibility Requirements for Manuscript Authors Notice of Your US State Privacy Rights Last Updated on: 11/11/2025 This Notice of Your US State Privacy Rights (“US Notice”) supplements and should be read in conjunction with the privacy policies of the product sites listed below (“Privacy Policies”): https://www.nature.com/info/privacy https://www.",
+      "keywords": [
+        "notice",
+        "privacy",
+        "california",
+        "rights",
+        "information",
+        "personal",
+        "residents",
+        "state",
+        "com",
+        "policies",
+        "springer",
+        "such",
+        "www",
+        "applies"
+      ],
+      "hash": "3de0ae40cd2404ec274d4ca9feccdb243609ff525214179ca9c4381319cc4d0e",
+      "learned_at": "2026-12-08T10:52:01+00:00"
+    },
+    {
+      "url": "https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F%2540NASAJPL&hl=en&ec=65620",
+      "title": "accounts.google.com/ServiceLogin",
+      "summary": ".VfPpkd-dgl2Hf-ppHlrf-sM5MNb{display:inline}.GY1Nfe{display:-webkit-inline-box;display:-webkit-inline-flex;display:inline-flex;place-content:center;place-items:center}html[dir=rtl] .giSqbe{-webkit-transform:scaleX(-1);-ms-transform:scaleX(-1);transform:scaleX(-1)}.EfWJr{font-variation-settings:\"FILL\" var(--gm2-symbols-icon-fill,0),\"ROND\" var(--gm2-symbols-icon-round,50),\"wght\" var(--gm2-symbols-icon-weight,400),\"GRAD\" var(--gm2-symbols-icon-grade,0),\"opsz\" var(--gm2-symbols-icon-optical-size,24)}.MMvswb,.MMvswb:after,.MMvswb:before{border-radius:inherit;inset:0;position:absolute;pointer-events:none}.MMvswb{isolation:isolate}.MMvswb:after,.MMvswb:before{-webkit-transition:-webkit-box-shadow 75ms linear;transition:-webkit-box-shadow 75ms linear;transition:box-shadow 75ms linear;transition:box-shadow 75ms linear,-webkit-box-shadow 75ms linear;content:\"\"}.MMvswb:before{-webkit-box-shadow:0 c",
+      "keywords": [
+        "var",
+        "--yxuigc",
+        "clamp",
+        "calc",
+        "1px",
+        "mmvswb",
+        "display",
+        "-webkit-box-shadow",
+        "75ms",
+        "linear",
+        "--fe5l0b",
+        "--hk0tob",
+        "0px",
+        "2px"
+      ],
+      "hash": "347551d8b1535b34642ebb671a03b1a181c190e479f0c5c66a167776bf1413e6",
+      "learned_at": "2026-12-08T10:52:01+00:00"
+    },
+    {
+      "url": "https://itunes.apple.com/us/app/earth-now/id494633346?mt=8&ls=1",
+      "title": "itunes.apple.com/us/app/earth-now/id494633346",
+      "summary": "‎Earth-Now App - App Store Search Today Games Apps Arcade Platform iPhone iPad Mac Vision Watch TV Earth-Now NASA Climate Data Visualized Free Share 42 Ratings 4.6 Age Rating 4+ Years Category Education Developer Jet Propulsion Laboratory Language EN English Size 189.7 MB iPhone, iPad NASA's Earth Now is an application that visualizes recent global climate data from Earth Science satellites, including surface air temperature, carbon dioxide, carbon monoxide, ozone, and water vapor as well as gravity and sea level variations. Data sets are visually described using \"false color\" maps. Color-coded legends are provided to indicate relative strength or weakness of an environmental condition. The resulting 3D model of the Earth may be rotated by a single finger stroke, and may also be zoomed in or out by pinching 2 fingers. It was developed by the Earth Science Communications and Visualization",
+      "keywords": [
+        "earth",
+        "nasa",
+        "app",
+        "data",
+        "awesome",
+        "cool",
+        "day",
+        "people",
+        "real",
+        "satellites",
+        "time",
+        "ratings",
+        "watch",
+        "1manclimtcmpn"
+      ],
+      "hash": "383d4a400adbebae3c7f8807a42c25b9b41539cc5f06d753cdc71566a64a9837",
+      "learned_at": "2026-12-08T10:52:02+00:00"
     }
   ],
   "failures": [
@@ -29496,9 +29554,29 @@
       "at": "2026-12-06T03:09:47+00:00",
       "url": "https://jpl.nasa.gov/who-we-are/jpl-annual-reports",
       "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "at": "2026-12-08T10:51:58+00:00",
+      "url": "https://www.nature.com/info/partners.html",
+      "error": "HTTPError: HTTP Error 502: Bad Gateway"
     }
   ],
   "events": [
+    {
+      "at": "2026-12-08T10:52:02+00:00",
+      "kind": "core_unchanged",
+      "message": "No candidate beat the current core",
+      "score": 0.944444,
+      "hosts": 24,
+      "candidate_errors": []
+    },
+    {
+      "at": "2026-12-08T10:52:02+00:00",
+      "kind": "crawl",
+      "message": "Crawl cycle learned 8 new pages",
+      "attempted": 16,
+      "frontier": 2500
+    },
     {
       "at": "2026-12-08T00:05:31+00:00",
       "kind": "core_unchanged",
@@ -30409,40 +30487,14 @@
       "message": "Crawl cycle learned 8 new pages",
       "attempted": 21,
       "frontier": 2500
-    },
-    {
-      "at": "2026-11-19T07:49:25+00:00",
-      "kind": "core_promoted",
-      "message": "Promoted evolved core v77",
-      "baseline": 0.944444,
-      "candidate": 0.944444,
-      "hosts": 24,
-      "genome": {
-        "query_weight": 3.0,
-        "trusted_bonus": 8.0,
-        "https_bonus": 0.2,
-        "title_bonus": 2.0,
-        "keyword_bonus": 2.0,
-        "summary_bonus": 1.0,
-        "keyword_min": 3,
-        "answer_top": 4,
-        "summary_chars": 360
-      }
-    },
-    {
-      "at": "2026-11-19T07:49:25+00:00",
-      "kind": "crawl",
-      "message": "Crawl cycle learned 8 new pages",
-      "attempted": 22,
-      "frontier": 2498
     }
   ],
   "metrics": {
-    "successful_fetches": 2052,
-    "failed_fetches": 39,
-    "duplicate_pages": 2,
+    "successful_fetches": 2060,
+    "failed_fetches": 40,
+    "duplicate_pages": 3,
     "candidate_promotions": 92,
-    "candidate_rejections": 223
+    "candidate_rejections": 224
   },
   "core_genome": {
     "query_weight": 3.0,
