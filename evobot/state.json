@@ -1,15 +1,12 @@
 {
   "schema": 2,
-  "generation": 322,
+  "generation": 323,
   "core_version": 95,
-  "runs": 321,
-  "pages_learned": 2090,
-  "last_run": "2026-12-10T10:00:26+00:00",
+  "runs": 322,
+  "pages_learned": 2096,
+  "last_run": "2026-12-11T03:18:03+00:00",
   "last_model_mutation": "2026-09-26T11:52:50+00:00",
   "frontier": [
-    "https://www.youtube.com/watch?v=QnmMjj9e2Dc",
-    "https://www.youtube.com/watch?v=Hz2F_S3Tl0Y",
-    "https://www.youtube.com/watch?v=NoOKQTb2h7A",
     "https://www.youtube.com/watch?v=j3mk6tUokm4",
     "https://www.youtube.com/watch?v=SQvp5_XlzRI",
     "https://www.youtube.com/watch?v=Gr_AF_AB1AU",
@@ -34,6 +31,9 @@
     "https://www.youtube.com/watch?v=5_z7k4DjClk",
     "https://www.youtube.com/watch?v=RBasWgn5XhM&list=PLtiY5LIQjxYOcBVBfOsgQIvLow01XrNb7",
     "https://www.youtube.com/watch?v=f_sSzn87ljM",
+    "https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/img/27838882/v2/height/320",
+    "https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/img/27795154/v3/height/320",
+    "https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/img/27838876/v1/height/320",
     "http://www.google.com/policies/technologies/ads/",
     "https://www.govinfo.gov/link/uscode/5/552a",
     "https://www.govinfo.gov/link/uscode/5/552a",
@@ -283,30 +283,6 @@
     "http://sherpa.ac.uk/juliet/index.php",
     "http://aa.usno.navy.mil/faq/docs/moon_phases.php",
     "http://wms.lroc.asu.edu/lroc/view_rdr/WAC_HAPKE_NORMALIZED",
-    "https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/img/27838882/v2/height/320",
-    "https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/img/27795154/v3/height/320",
-    "https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/img/27838876/v1/height/320",
-    "https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/12215952/data/v1",
-    "https://www.springernature.com/gp/open-science/policies/journal-policies/licensing-and-copyright",
-    "https://www.springernature.com/gp/open-science/policies/journal-policies/licensing-and-copyright",
-    "https://www.springernature.com/gp/open-science/policies/journal-policies/licensing-and-copyright",
-    "https://www.springernature.com/gp/authors/research-data-policy",
-    "https://www.springernature.com/gp/authors/research-data-policy",
-    "https://www.springernature.com/gp/open-science/journals-books/books/partner-series",
-    "https://www.springernature.com/gp/authors/research-data-policy/recommended-repositories",
-    "https://support.springernature.com/en/support/solutions/articles/6000084580-costs-of-publishing-in-springer-nature-journal",
-    "https://support.springernature.com/en/support/solutions/articles/6000227573-coloured-article-figures-and-colour-charges",
-    "https://www.springernature.com/gp/group",
-    "https://www.springernature.com/gp/open-science/about/green-or-gold-routes-to-oa",
-    "https://www.springernature.com/gp/open-science/about/timeline",
-    "https://www.springernature.com/gp/open-science/about/whitepapers",
-    "https://www.springernature.com/gp/open-science/contact",
-    "https://www.springernature.com/gp/open-science/about",
-    "https://www.springernature.com/gp/advancing-discovery",
-    "https://www.springernature.com/gp/policies",
-    "https://www.springernature.com/gp/librarians",
-    "https://www.springernature.com/gp/rd",
-    "https://www.springernature.com/gp/authors",
     "https://www.springernature.com/gp/editors",
     "https://www.youtube.com/watch?v=bxTfUAvaIMw",
     "https://www.youtube.com/watch?v=7aKewWHXXRE",
@@ -2505,7 +2481,32 @@
     "https://www.youtube.com/watch?v=z_z8lvZ76Yw",
     "https://www.youtube.com/watch?v=_iqVqYmBjPs",
     "https://www.youtube.com/watch?v=USJ7B4t7hvw",
-    "https://www.youtube.com/watch?v=m4Bn72Aj-ZY"
+    "https://www.youtube.com/watch?v=m4Bn72Aj-ZY",
+    "https://www.springernature.com/gp/partners/rights-permissions-third-party-distribution",
+    "https://www.springernature.com/gp/researchers/text-and-data-mining",
+    "https://www.springernature.com/gp/open-science/journals-books/books/benefits",
+    "https://www.springernature.com/gp/open-science/journals-books/books/portfolio",
+    "https://www.springernature.com/gp/open-science/journals-books/books/resources",
+    "https://support.springernature.com/zh-CN/support/solutions/articles/6000084580-%E5%9C%A8springer-nature%E6%9C%9F%E5%88%8A%E4%B8%8A%E5%8F%91%E8%A1%A8%E6%96%87%E7%AB%A0%E7%9A%84%E8%B4%B9%E7%94%A8",
+    "https://www.springernature.com/gp/open-science/contact",
+    "https://www.springernature.com/gp/authors/research-data-policy",
+    "https://www.springernature.com/gp/authors/research-data-policy",
+    "https://www.springernature.com/gp/authors/research-data-policy/recommended-repositories",
+    "https://support.springernature.com/en/support/solutions/articles/6000211135-article-processing-charges",
+    "https://www.springernature.com/gp/open-science/about/green-or-gold-routes-to-oa",
+    "https://www.springernature.com/gp/open-science/about/timeline",
+    "https://www.springernature.com/gp/open-science/about/whitepapers",
+    "https://www.springernature.com/gp/open-science/about",
+    "https://www.springernature.com/gp/group",
+    "https://www.springernature.com/gp/advancing-discovery",
+    "https://www.springernature.com/gp/policies",
+    "https://www.springernature.com/gp/librarians",
+    "https://www.springernature.com/gp/rd",
+    "https://www.springernature.com/gp/authors",
+    "https://www.youtube.com/watch?v=GHB9pqO5tCs",
+    "https://www.youtube.com/watch?v=vhJRoPcwWXA",
+    "https://www.youtube.com/@redbull",
+    "https://www.youtube.com/watch?v=NoOKQTb2h7A"
   ],
   "visited": {
     "https://www.isro.gov.in/": {
@@ -15757,147 +15758,43 @@
       "at": "2026-12-10T10:01:04+00:00",
       "status": "ok",
       "hash": "3be64124b2dabbd38e4373774f3e5909ed30639e2e97bf0c57ce14aa4506c986"
+    },
+    "https://www.springernature.com/gp/open-science/policies/journal-policies/licensing-and-copyright": {
+      "at": "2026-12-11T03:18:05+00:00",
+      "status": "ok",
+      "hash": "77f732f3b94f84c7751ed8c4b504b84fb1987f0d4c19e884c1660c10941db19a"
+    },
+    "https://www.springernature.com/gp/open-science/journals-books/books/partner-series": {
+      "at": "2026-12-11T03:18:08+00:00",
+      "status": "ok",
+      "hash": "0b5ed5df897d3c5518c26e729432dc198572c8b488bfacf8a3ad668df8cecfc8"
+    },
+    "https://support.springernature.com/en/support/solutions/articles/6000084580-costs-of-publishing-in-springer-nature-journal": {
+      "at": "2026-12-11T03:18:12+00:00",
+      "status": "ok",
+      "hash": "fcc120187ee23f53bbe63021deb75e642d0cf421e1bf8185d4718f306a4852ad"
+    },
+    "https://support.springernature.com/en/support/solutions/articles/6000227573-coloured-article-figures-and-colour-charges": {
+      "at": "2026-12-11T03:18:14+00:00",
+      "status": "ok",
+      "hash": "c43636112cd393608856c0d732a2e2d50eed43adbbcf749f6c3b7003d286f4b0"
+    },
+    "https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/12215952/data/v1": {
+      "at": "2026-12-11T03:18:14+00:00",
+      "status": "robots_disallow"
+    },
+    "https://www.youtube.com/watch?v=QnmMjj9e2Dc": {
+      "at": "2026-12-11T03:18:31+00:00",
+      "status": "ok",
+      "hash": "a5846025a10a5e59a63234fa7e4a5bcdf3d6ed7350183145604a1359d72dcc57"
+    },
+    "https://www.youtube.com/watch?v=Hz2F_S3Tl0Y": {
+      "at": "2026-12-11T03:18:31+00:00",
+      "status": "ok",
+      "hash": "ee34944db0cbeea51c866c7b9969ebaa24b407358f913afd0168a508f6dfc9a9"
     }
   },
   "memory": [
-    {
-      "url": "https://authorservices.springernature.com/wp-content/uploads/2024/02/2d5a41fa79b4e3467eece45514cff7d11.svg",
-      "title": "2d5a41fa79b4e3467eece45514cff7d11.svg",
-      "summary": "Title: 2d5a41fa79b4e3467eece45514cff7d11.svg URL Source: https://authorservices.springernature.com/wp-content/uploads/2024/02/2d5a41fa79b4e3467eece45514cff7d11.svg Published Time: Wed, 21 Feb 2024 19:34:43 GMT Markdown Content: Netherlin County, Oklahoma District Court provided feedback",
-      "keywords": [
-        "2024",
-        "2d5a41fa79b4e3467eece45514cff7d11",
-        "svg",
-        "authorservices",
-        "com",
-        "content",
-        "county",
-        "court",
-        "district",
-        "feb",
-        "feedback",
-        "gmt",
-        "https",
-        "markdown"
-      ],
-      "hash": "62bcee34add5b03e5bfc08ff9180bbcca7a46caf789dabe05385e4e9d8075684",
-      "learned_at": "2026-11-11T07:15:48+00:00"
-    },
-    {
-      "url": "https://authorservices.springernature.com/wp-content/uploads/2024/02/32d056a094e0e0f6690fb8ae4aa804931.svg",
-      "title": "32d056a094e0e0f6690fb8ae4aa804931.svg",
-      "summary": "Title: 32d056a094e0e0f6690fb8ae4aa804931.svg URL Source: https://authorservices.springernature.com/wp-content/uploads/2024/02/32d056a094e0e0f6690fb8ae4aa804931.svg Published Time: Wed, 21 Feb 2024 19:35:18 GMT Markdown Content: A checkmark on top of an oxidized material",
-      "keywords": [
-        "2024",
-        "32d056a094e0e0f6690fb8ae4aa804931",
-        "svg",
-        "authorservices",
-        "checkmark",
-        "com",
-        "content",
-        "feb",
-        "gmt",
-        "https",
-        "markdown",
-        "material",
-        "oxidized",
-        "published"
-      ],
-      "hash": "7a34b16ab48b5df73a43df8a226fa382efbcdda6b9553fc888aafe3f311a7b60",
-      "learned_at": "2026-11-11T07:15:49+00:00"
-    },
-    {
-      "url": "https://i0.wp.com/authorservices.springernature.com/wp-content/uploads/2024/02/0e9586f1c4c517dd9113d45fc3a79b011-1.jpg?resize=1200%2C450&ssl=1",
-      "title": "0e9586f1c4c517dd9113d45fc3a79b011-1.jpg",
-      "summary": "Title: 0e9586f1c4c517dd9113d45fc3a79b011-1.jpg URL Source: https://i0.wp.com/authorservices.springernature.com/wp-content/uploads/2024/02/0e9586f1c4c517dd9113d45fc3a79b011-1.jpg?resize=1200,450&ssl=1 Published Time: Wed, 11 Nov 2026 07:15:50 GMT Markdown Content: A man holding one hand touching his glasses smiling very much",
-      "keywords": [
-        "0e9586f1c4c517dd9113d45fc3a79b011-1",
-        "com",
-        "jpg",
-        "1200",
-        "2024",
-        "2026",
-        "450",
-        "authorservices",
-        "content",
-        "glasses",
-        "gmt",
-        "hand",
-        "his",
-        "holding"
-      ],
-      "hash": "94f643132362aa8e8f39fbe9f3e7d87206e38e1ab119324f2ea9804d17bc9386",
-      "learned_at": "2026-11-11T07:15:52+00:00"
-    },
-    {
-      "url": "https://i0.wp.com/authorservices.springernature.com/wp-content/uploads/2024/03/AJELogo-300x300-1.png?resize=300%2C300&ssl=1",
-      "title": "AJELogo-300x300-1.png",
-      "summary": "Title: AJELogo-300x300-1.png URL Source: https://i0.wp.com/authorservices.springernature.com/wp-content/uploads/2024/03/AJELogo-300x300-1.png?resize=300,300&ssl=1 Published Time: Wed, 11 Nov 2026 07:15:52 GMT Markdown Content: An exceptional logo includes a bold book graphic opening up next to the initials AJE",
-      "keywords": [
-        "300",
-        "ajelogo-300x300-1",
-        "com",
-        "png",
-        "2024",
-        "2026",
-        "aje",
-        "authorservices",
-        "bold",
-        "book",
-        "content",
-        "exceptional",
-        "gmt",
-        "graphic"
-      ],
-      "hash": "063c6eb32017ff9254fa165852618463fa8fec2af7d210dd55e0078b322fddf8",
-      "learned_at": "2026-11-11T07:15:54+00:00"
-    },
-    {
-      "url": "https://www.springernature.com/jp",
-      "title": "Springer Nature Japan",
-      "summary": "Title: Springer Nature Japan URL Source: https://www.springernature.com/jp Markdown Content: ## Your privacy, your choice We use essential cookies to make sure the site can function. We also use optional cookies for advertising, personalisation of content, usage analysis, and social media, as well as to allow video information to be shared for both marketing, analytics and editorial purposes. By accepting optional cookies, you consent to the processing of your personal data - including transfers to third parties. Some third parties are outside of the European Economic Area, with varying standards of data protection. See our [privacy policy](https://www.springernature.com/gp/legal/privacy-statement/11033522) for more information on the use of your personal data. Manage preferences for further information and to change your choices. Accept all cookies Reject optional cookies [![Image 1: Sp",
-      "keywords": [
-        "com",
-        "https",
-        "springernature",
-        "www",
-        "springer",
-        "cookies",
-        "nature",
-        "data",
-        "information",
-        "optional",
-        "use",
-        "advancing-discovery",
-        "app-sn",
-        "content"
-      ],
-      "hash": "34f3c354f20357d864ad0f91df55092b3a473efdad6100ac4e6d85a5d69e5221",
-      "learned_at": "2026-11-11T07:15:55+00:00"
-    },
-    {
-      "url": "https://www.springernature.com/gp",
-      "title": "Springer Nature",
-      "summary": "Title: Springer Nature URL Source: https://www.springernature.com/gp Markdown Content: [![Image 1: Springer Nature](https://www.springernature.com/app-sn/public/images/logo-springernature.svg)](https://www.springernature.com/gp \"Springer Nature\") [![Image 2: Springer Nature](https://www.springernature.com/app-sn/public/images/logo-springernature-mobile.svg)](https://www.springernature.com/gp \"Springer Nature\") * Search Search EN * [CN (Chinese)](https://www.springernature.com/cn) * [DE (German)](https://www.springernature.com/de) * [ES (Spanish)](https://www.springernature.com/la) * [FR (Français)](https://www.springernature.com/fr) * [JP (Japanese)](https://www.springernature.com/jp) * [Menu](https://www.springernature.com/gp#) * * [Home](https://www.springernature.com/gp) * [Products](https://www.springernature.com/gp/products) * [Open science](https://www.springernature.com/gp/open-sc",
-      "keywords": [
-        "com",
-        "https",
-        "springernature",
-        "www",
-        "springer",
-        "nature",
-        "search",
-        "group",
-        "products",
-        "reviewers",
-        "support",
-        "advancing-discovery",
-        "app-sn",
-        "authors"
-      ],
-      "hash": "cab90551d95796229e3aa58b2e6c138163f37998277ab1d86e5176003bce080d",
-      "learned_at": "2026-11-11T07:15:55+00:00"
-    },
     {
       "url": "https://www.stsci.edu/jwst/science-execution/program-information?id=1685",
       "title": "Program Information",
@@ -29551,6 +29448,144 @@
       ],
       "hash": "3be64124b2dabbd38e4373774f3e5909ed30639e2e97bf0c57ce14aa4506c986",
       "learned_at": "2026-12-10T10:01:04+00:00"
+    },
+    {
+      "url": "https://www.springernature.com/gp/open-science/policies/journal-policies/licensing-and-copyright",
+      "title": "Springer Nature’s Guide to Licensing, Copyright, and Author Rights | Open science | Springer Nature",
+      "summary": "Title: Springer Nature’s Guide to Licensing, Copyright, and Author Rights | Open science | Springer Nature URL Source: https://www.springernature.com/gp/open-science/policies/journal-policies/licensing-and-copyright Markdown Content: Open access (OA) articles in Springer Nature journals are published under Creative Commons licences. These provide an industry-standard framework to support re-use of OA material. Details of the OA licences offered to authors can be found on our individual journal websites, and more information about Creative Commons licence terms is available in this guide and on [the Creative Commons website](https://creativecommons.org/). Articles published under the subscription publishing model in Springer Nature journals have different terms of use. Read on to learn more about how others can make use of your work, and your rights as an author. ### What are the differen",
+      "keywords": [
+        "yes",
+        "nature",
+        "springer",
+        "authors",
+        "commons",
+        "creative",
+        "https",
+        "licences",
+        "reuse",
+        "rights",
+        "work",
+        "commercial",
+        "credited",
+        "purposes"
+      ],
+      "hash": "77f732f3b94f84c7751ed8c4b504b84fb1987f0d4c19e884c1660c10941db19a",
+      "learned_at": "2026-12-11T03:18:05+00:00"
+    },
+    {
+      "url": "https://www.springernature.com/gp/open-science/journals-books/books/partner-series",
+      "title": "Open access book partnerships | Open science",
+      "summary": "Title: Open access book partnerships | Open science URL Source: https://www.springernature.com/gp/open-science/journals-books/books/partner-series Markdown Content: [![Image 3: Springer Nature](https://www.springernature.com/app-sn/public/images/logo-springernature.svg)](https://www.springernature.com/gp \"Springer Nature\") [![Image 4: Springer Nature](https://www.springernature.com/app-sn/public/images/logo-springernature-mobile.svg)](https://www.springernature.com/gp \"Springer Nature\") * Search Search EN * [CN (Chinese)](https://www.springernature.com/cn) * [DE (German)](https://www.springernature.com/de) * [ES (Spanish)](https://www.springernature.com/la) * [FR (Français)](https://www.springernature.com/fr) * [JP (Japanese)](https://www.springernature.com/jp) * [Open science](https://www.springernature.com/gp/open-science/journals-books/books/partner-series#/gp/open-science) * * [Home]",
+      "keywords": [
+        "com",
+        "https",
+        "springernature",
+        "www",
+        "open-science",
+        "open",
+        "science",
+        "springer",
+        "nature",
+        "books",
+        "group",
+        "journals-books",
+        "partner-series",
+        "reviewers"
+      ],
+      "hash": "0b5ed5df897d3c5518c26e729432dc198572c8b488bfacf8a3ad668df8cecfc8",
+      "learned_at": "2026-12-11T03:18:08+00:00"
+    },
+    {
+      "url": "https://support.springernature.com/en/support/solutions/articles/6000084580-costs-of-publishing-in-springer-nature-journal",
+      "title": "Costs of publishing in Springer Nature journal",
+      "summary": "Title: Costs of publishing in Springer Nature journal URL Source: https://support.springernature.com/en/support/solutions/articles/6000084580-costs-of-publishing-in-springer-nature-journal Markdown Content: ## Your privacy, your choice We use essential cookies to make sure the site can function. We also use optional cookies for advertising, personalisation of content, usage analysis, and social media, as well as to allow video information to be shared for both marketing, analytics and editorial purposes. By accepting optional cookies, you consent to the processing of your personal data - including transfers to third parties. Some third parties are outside of the European Economic Area, with varying standards of data protection. See our [privacy policy](https://www.springernature.com/gp/legal/privacy-statement) for more information on the use of your personal data. Manage preferences for ",
+      "keywords": [
+        "support",
+        "com",
+        "https",
+        "springernature",
+        "solutions",
+        "articles",
+        "cookies",
+        "publishing",
+        "home",
+        "nature",
+        "springer",
+        "costs",
+        "data",
+        "information"
+      ],
+      "hash": "fcc120187ee23f53bbe63021deb75e642d0cf421e1bf8185d4718f306a4852ad",
+      "learned_at": "2026-12-11T03:18:12+00:00"
+    },
+    {
+      "url": "https://support.springernature.com/en/support/solutions/articles/6000227573-coloured-article-figures-and-colour-charges",
+      "title": "Coloured article figures and Colour Charges",
+      "summary": "Title: Coloured article figures and Colour Charges URL Source: https://support.springernature.com/en/support/solutions/articles/6000227573-coloured-article-figures-and-colour-charges Markdown Content: Colour charges are an additional fee charged by some of the journals in Springer Nature portfolio to article authors who wish to publish their figures in colour. They are independent of [**Article Processing Charges**](https://support.springernature.com/en/support/solutions/articles/6000211135-article-processing-charges)and therefore not covered by any institutional agreement. ## For articles published in Springer journals Authors who wish to publish their figures in colour in**the printed version of their article**will be given the opportunity to order colour in print after article acceptance. Please note that the electronic version of your article will always show coloured figures at no a",
+      "keywords": [
+        "colour",
+        "article",
+        "figures",
+        "journals",
+        "publish",
+        "charges",
+        "articles",
+        "authors",
+        "print",
+        "support",
+        "additional",
+        "coloured",
+        "nature",
+        "please"
+      ],
+      "hash": "c43636112cd393608856c0d732a2e2d50eed43adbbcf749f6c3b7003d286f4b0",
+      "learned_at": "2026-12-11T03:18:14+00:00"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=QnmMjj9e2Dc",
+      "title": "Titanic - YouTube",
+      "summary": "Title: Titanic - YouTube URL Source: https://www.youtube.com/watch?v=QnmMjj9e2Dc Warning: Target URL returned error 401: Unauthorized Markdown Content: Back [![Image 1](https://www.youtube.com/watch?v=QnmMjj9e2Dc)](https://www.youtube.com/ \"YouTube Home\") Skip navigation Search Search with your voice [](https://www.youtube.com/watch?v=QnmMjj9e2Dc) [Sign in](https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252Fwatch%253Fv%253DQnmMjj9e2Dc&hl=en&ec=65620) [![Image 2](https://www.youtube.com/watch?v=QnmMjj9e2Dc)](https://www.youtube.com/ \"YouTube Home\") [](https://www.youtube.com/watch?v=QnmMjj9e2Dc) [](https://www.youtube.com/watch?v=QnmMjj9e2Dc) [Video 2](https://www.youtube.com/watch?v=QnmMjj9e2Dc) [](https://www.",
+      "keywords": [
+        "youtube",
+        "com",
+        "https",
+        "watch",
+        "www",
+        "qnmmjj9e2dc",
+        "image",
+        "live",
+        "playlist",
+        "ago",
+        "mix",
+        "titanic",
+        "2006",
+        "cancel"
+      ],
+      "hash": "a5846025a10a5e59a63234fa7e4a5bcdf3d6ed7350183145604a1359d72dcc57",
+      "learned_at": "2026-12-11T03:18:31+00:00"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Hz2F_S3Tl0Y",
+      "title": "I Jumped From Space (World Record Supersonic Freefall)",
+      "summary": "Title: I Jumped From Space (World Record Supersonic Freefall) URL Source: https://www.youtube.com/watch?v=Hz2F_S3Tl0Y Warning: Target URL returned error 401: Unauthorized Markdown Content: Back [![Image 1](https://www.youtube.com/watch?v=Hz2F_S3Tl0Y)](https://www.youtube.com/ \"YouTube Home\") IN Skip navigation Search Search with your voice [](https://www.youtube.com/watch?v=Hz2F_S3Tl0Y) [Sign in](https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252Fwatch%253Fv%253DHz2F_S3Tl0Y&hl=en&ec=65620) [![Image 2](https://www.youtube.com/watch?v=Hz2F_S3Tl0Y)](https://www.youtube.com/ \"YouTube Home\") IN [](https://www.youtube.com/watch?v=Hz2F_S3Tl0Y) [](https://www.youtube.com/watch?v=Hz2F_S3Tl0Y) [Video 2](https://www.youtu",
+      "keywords": [
+        "youtube",
+        "com",
+        "https",
+        "www",
+        "watch",
+        "hz2f_s3tl0y",
+        "image",
+        "bull",
+        "freefall",
+        "jumped",
+        "record",
+        "red",
+        "space",
+        "supersonic"
+      ],
+      "hash": "ee34944db0cbeea51c866c7b9969ebaa24b407358f913afd0168a508f6dfc9a9",
+      "learned_at": "2026-12-11T03:18:31+00:00"
     }
   ],
   "failures": [
@@ -29761,6 +29796,21 @@
     }
   ],
   "events": [
+    {
+      "at": "2026-12-11T03:18:32+00:00",
+      "kind": "core_unchanged",
+      "message": "No candidate beat the current core",
+      "score": 0.944444,
+      "hosts": 24,
+      "candidate_errors": []
+    },
+    {
+      "at": "2026-12-11T03:18:32+00:00",
+      "kind": "crawl",
+      "message": "Crawl cycle learned 6 new pages",
+      "attempted": 24,
+      "frontier": 2500
+    },
     {
       "at": "2026-12-10T10:01:04+00:00",
       "kind": "core_promoted",
@@ -30682,29 +30732,14 @@
       "message": "Crawl cycle learned 7 new pages",
       "attempted": 24,
       "frontier": 2500
-    },
-    {
-      "at": "2026-11-20T20:52:38+00:00",
-      "kind": "core_unchanged",
-      "message": "No candidate beat the current core",
-      "score": 0.944444,
-      "hosts": 24,
-      "candidate_errors": []
-    },
-    {
-      "at": "2026-11-20T20:52:38+00:00",
-      "kind": "crawl",
-      "message": "Crawl cycle learned 8 new pages",
-      "attempted": 18,
-      "frontier": 2499
     }
   ],
   "metrics": {
-    "successful_fetches": 2090,
+    "successful_fetches": 2096,
     "failed_fetches": 41,
     "duplicate_pages": 3,
     "candidate_promotions": 94,
-    "candidate_rejections": 226
+    "candidate_rejections": 227
   },
   "core_genome": {
     "query_weight": 3.0,
