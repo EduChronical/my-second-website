@@ -1,31 +1,12 @@
 {
   "schema": 2,
-  "generation": 324,
-  "core_version": 95,
-  "runs": 323,
-  "pages_learned": 2104,
-  "last_run": "2026-12-11T19:52:58+00:00",
+  "generation": 325,
+  "core_version": 96,
+  "runs": 324,
+  "pages_learned": 2110,
+  "last_run": "2026-12-12T10:24:21+00:00",
   "last_model_mutation": "2026-09-26T11:52:50+00:00",
   "frontier": [
-    "https://www.google.co.uk/ads/preferences",
-    "https://www.google.co.uk/settings/ads/plugin",
-    "https://www.youtube.com/watch?v=rYnA4EeU8f8",
-    "https://www.youtube.com/watch?v=9eAxR_5iGwU",
-    "https://www.youtube.com/watch?v=0rJQi6oaZf0",
-    "https://www.youtube.com/watch?v=ynjNentVaxk",
-    "https://www.youtube.com/watch?v=HNWyu6G8PtQ",
-    "https://www.youtube.com/watch?v=cBG1KYa95JY",
-    "https://www.youtube.com/watch?v=G03N5_13Os0",
-    "https://www.youtube.com/watch?v=Ab2L1ktl8v0",
-    "https://www.youtube.com/watch?v=Rwhv38BVjUM",
-    "https://www.youtube.com/watch?v=5_z7k4DjClk",
-    "https://www.youtube.com/watch?v=RBasWgn5XhM&list=PLtiY5LIQjxYOcBVBfOsgQIvLow01XrNb7",
-    "https://www.youtube.com/watch?v=f_sSzn87ljM",
-    "https://www.frontiersin.org/journals/cellular-and-infection-microbiology/articles/10.3389/fcimb.2025.1717696/full",
-    "https://www.youtube.com/watch?v=bxTfUAvaIMw",
-    "https://www.youtube.com/watch?v=7aKewWHXXRE",
-    "https://www.youtube.com/watch?v=HL3sNEB8txQ",
-    "https://www.youtube.com/watch?v=aezcXjKYZkM",
     "https://www.youtube.com/watch?v=O_0TStbMJcw",
     "https://www.youtube.com/watch?v=st6jp3DBEwU",
     "https://www.youtube.com/watch?v=fMHLvoWZfqQ",
@@ -36,7 +17,15 @@
     "https://www.youtube.com/watch?v=OASkUEzZvM4",
     "https://www.youtube.com/watch?v=yIWyFX0uxoc&t=90s",
     "https://www.youtube.com/watch?v=yIWyFX0uxoc&t=353s",
+    "https://www.youtube.com/watch?v=7-lKCKM_wqw",
+    "https://www.youtube.com/watch?v=7-lKCKM_wqw&feature=emb_title",
+    "https://www.youtube.com/watch?v=3Tkib8zc-Ws",
+    "https://www.youtube.com/watch?v=6vVle67Tfjc",
+    "https://www.youtube.com/playlist?list=PL9TFrgFq7556VfoIU6QEwzMdybiopIjhI",
+    "https://www.youtube.com/watch?v=OmKGvMp8rjs&list=PL9TFrgFq7556VfoIU6QEwzMdybiopIjhI",
+    "https://www.youtube.com/watch?v=OmKGvMp8rjs",
     "http://www.google.com/policies/technologies/ads/",
+    "https://www.frontiersin.org/journals/cellular-and-infection-microbiology/articles/10.3389/fcimb.2025.1717696/full",
     "https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/img/27838882/v2/height/320",
     "https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/img/27795154/v3/height/320",
     "https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/img/27838876/v1/height/320",
@@ -77,6 +66,9 @@
     "https://yt3.ggpht.com/ytc/AIdro_nfZgUYWGo2j77DXYulb1wbTcNMG2qzOyWckM8spxJ8ag=s88-c-k-c0x00ffffff-no-rj",
     "https://yt3.ggpht.com/ytc/AIdro_nmyecGsTc3WDKY10w7AWiFODMZPB_G-v7wCM5lCkU=s88-c-k-c0x00ffffff-no-rj",
     "https://yt3.ggpht.com/ytc/AIdro_mZ90HoTjVJa7XYftpvEY3TCUN1UTMQNTp5Hh35vvXovg=s88-c-k-c0x00ffffff-no-rj",
+    "https://yt3.ggpht.com/eIf5fNPcIcj9ig-wZBeq4stFy1lgjWTW1nLT5dYlFkHZprZ03QBiMcbpwNMB6XSBjrSFGtAGQg=s48-c-k-c0x00ffffff-no-rj",
+    "https://yt3.ggpht.com/ytc/AIdro_lOqnrLObUkNd5GckGz1JbF0Iolp08j-PBAVTyCpEeHME0=s88-c-k-c0x00ffffff-no-rj",
+    "https://yt3.ggpht.com/ytc/AIdro_mujEVfsnuT8eERri3Y6UO8hG-nGeD8uuzXSFTql05rZBY=s88-c-k-c0x00ffffff-no-rj",
     "http://www.naturechina.com/",
     "http://tools.google.com/",
     "https://www.itic.org/policy/accessibility/vpat",
@@ -256,8 +248,8 @@
     "http://authorservices.springernature.cn/",
     "http://polac.obspm.fr/llrdatae.html",
     "http://aa.usno.navy.mil/data/index.php",
-    "http://cfa-www.harvard.edu/iauc/07100/07129.html",
     "http://iaaras.ru/en/dept/ephemeris/observations/",
+    "http://cfa-www.harvard.edu/iauc/07100/07129.html",
     "http://www.whitehouse.gov/sites/default/files/omb/memoranda/",
     "http://planetarynames.wr.usgs.gov/Page/MOON/target",
     "http://astrogeology.usgs.gov/Projects/PlanetaryMapping/VenusMappers/TOC.html",
@@ -291,22 +283,6 @@
     "http://sherpa.ac.uk/juliet/index.php",
     "http://aa.usno.navy.mil/faq/docs/moon_phases.php",
     "http://wms.lroc.asu.edu/lroc/view_rdr/WAC_HAPKE_NORMALIZED",
-    "https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fwatch%253Fv%253DyIWyFX0uxoc&hl=en",
-    "https://yt3.ggpht.com/eIf5fNPcIcj9ig-wZBeq4stFy1lgjWTW1nLT5dYlFkHZprZ03QBiMcbpwNMB6XSBjrSFGtAGQg=s48-c-k-c0x00ffffff-no-rj",
-    "https://support.google.com/youtube/answer/15569972?hl=en",
-    "https://yt3.ggpht.com/ytc/AIdro_lOqnrLObUkNd5GckGz1JbF0Iolp08j-PBAVTyCpEeHME0=s88-c-k-c0x00ffffff-no-rj",
-    "https://yt3.ggpht.com/ytc/AIdro_mujEVfsnuT8eERri3Y6UO8hG-nGeD8uuzXSFTql05rZBY=s88-c-k-c0x00ffffff-no-rj",
-    "https://www.youtube.com/watch?v=7-lKCKM_wqw",
-    "https://www.youtube.com/watch?v=7-lKCKM_wqw&feature=emb_title",
-    "https://www.youtube.com/watch?v=3Tkib8zc-Ws",
-    "https://www.youtube.com/watch?v=6vVle67Tfjc",
-    "https://www.youtube.com/playlist?list=PL9TFrgFq7556VfoIU6QEwzMdybiopIjhI",
-    "https://www.youtube.com/watch?v=OmKGvMp8rjs&list=PL9TFrgFq7556VfoIU6QEwzMdybiopIjhI",
-    "https://www.youtube.com/watch?v=OmKGvMp8rjs",
-    "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/README.txt",
-    "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/TTmTDB.de430.19feb2015.bsp",
-    "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de102.bsp",
-    "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de200.bsp",
     "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de202.bsp",
     "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de403.bsp",
     "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de405.bsp",
@@ -2503,7 +2479,34 @@
     "https://www.youtube.com/watch?v=SDuXAHuc7W0",
     "https://accounts.google.com/v3/signin/",
     "https://accounts.google.com/v3/signin/",
-    "https://accounts.google.com/TOS?loc=US&hl=en"
+    "https://accounts.google.com/TOS?loc=US&hl=en",
+    "https://support.google.com/youtube/answer/13339776",
+    "https://support.google.com/youtube/answer/15569972",
+    "https://support.google.com/youtube/answer/15569972",
+    "https://support.google.com/youtube/answer/6013276",
+    "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de102.bsp",
+    "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de200.bsp",
+    "https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue&app=desktop&hl=en&next=%2Fwatch%3Fv%3DyIWyFX0uxoc&hl=en",
+    "https://accounts.google.com/v3/signin/identifier?app=desktop&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue&hl=en&next=%2Fwatch%3Fv%3DyIWyFX0uxoc&passive=true&service=youtube&uilel=3&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-2079256728%3A1797071066864753",
+    "https://www.youtube.com/watch?v=yjnLNzqTWng",
+    "https://www.youtube.com/watch?v=8_4INYWaVyM",
+    "https://www.youtube.com/watch?v=MiUHjLxm3V0",
+    "https://www.youtube.com/watch?v=-sWX2sIHFgg",
+    "https://www.youtube.com/watch?v=NhLuLrDAuQ8",
+    "https://www.youtube.com/watch?v=0rJQi6oaZf0",
+    "https://www.youtube.com/watch?v=ynjNentVaxk",
+    "https://www.youtube.com/watch?v=HNWyu6G8PtQ",
+    "https://www.youtube.com/watch?v=cBG1KYa95JY",
+    "https://www.youtube.com/watch?v=G03N5_13Os0",
+    "https://www.youtube.com/watch?v=Ab2L1ktl8v0",
+    "https://www.youtube.com/watch?v=Rwhv38BVjUM",
+    "https://www.youtube.com/watch?v=5_z7k4DjClk",
+    "https://www.youtube.com/watch?v=RBasWgn5XhM&list=PLtiY5LIQjxYOcBVBfOsgQIvLow01XrNb7",
+    "https://www.youtube.com/watch?v=f_sSzn87ljM",
+    "https://www.youtube.com/watch?v=bxTfUAvaIMw",
+    "https://www.youtube.com/watch?v=7aKewWHXXRE",
+    "https://www.youtube.com/watch?v=HL3sNEB8txQ",
+    "https://www.youtube.com/watch?v=aezcXjKYZkM"
   ],
   "visited": {
     "https://www.isro.gov.in/": {
@@ -15829,147 +15832,47 @@
       "at": "2026-12-11T19:53:36+00:00",
       "status": "ok",
       "hash": "b89a001d4e94e4a27be7bda72017cc5d20c87873afe786768cd1d108f779208a"
+    },
+    "https://support.google.com/youtube/answer/15569972?hl=en": {
+      "at": "2026-12-12T10:24:24+00:00",
+      "status": "ok",
+      "hash": "762932091de504d3e19f00c5cb15bc6a3e6a40de98d284a9402c14e4e939b1d6"
+    },
+    "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/README.txt": {
+      "at": "2026-12-12T10:24:25+00:00",
+      "status": "ok",
+      "hash": "420b4473080bbeda38245cc8b7a028a73a9e91a443ecb0f1ed22490fc03d8c67"
+    },
+    "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/TTmTDB.de430.19feb2015.bsp": {
+      "at": "2026-12-12T10:24:26+00:00",
+      "status": "ok",
+      "hash": "04912175afa2d939124e9bee233c241afbdc1e529f2f5aa2e0b2b5d7a4531802"
+    },
+    "https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fwatch%253Fv%253DyIWyFX0uxoc&hl=en": {
+      "at": "2026-12-12T10:24:28+00:00",
+      "status": "ok",
+      "hash": "a8bdddb7f268b81ab3d9ed46c111e5bde0e540556a9fc3785f930ca15b5dc346"
+    },
+    "https://www.google.co.uk/ads/preferences": {
+      "at": "2026-12-12T10:24:28+00:00",
+      "status": "robots_disallow"
+    },
+    "https://www.google.co.uk/settings/ads/plugin": {
+      "at": "2026-12-12T10:24:28+00:00",
+      "status": "robots_disallow"
+    },
+    "https://www.youtube.com/watch?v=rYnA4EeU8f8": {
+      "at": "2026-12-12T10:24:34+00:00",
+      "status": "ok",
+      "hash": "78610cfd0ebf85da02ff598906da0b6942a2e2f5371710aaba4b90141fa2325d"
+    },
+    "https://www.youtube.com/watch?v=9eAxR_5iGwU": {
+      "at": "2026-12-12T10:24:39+00:00",
+      "status": "ok",
+      "hash": "e2ae6b65c32900a5168432ee6f06b80a74a383b0c1577f220af18d13d6db4f59"
     }
   },
   "memory": [
-    {
-      "url": "https://desk.authorservices.springernature.com/portal/en/kb",
-      "title": "Springer Nature Author Services | Knowledge Base",
-      "summary": "Title: Springer Nature Author Services | Knowledge Base URL Source: https://desk.authorservices.springernature.com/portal/en/kb Published Time: Thu, 22 Oct 2026 07:40:58 GMT Markdown Content: ![Image 1: logo](blob:http://localhost/4eb6460ab93a7ae1978320dda45af1eb) [](https://www.cookiebot.com/en/what-is-behind-powered-by-cookiebot/?utm_source=banner_cb&utm_medium=referral&utm_content=v2) * [Consent](https://desk.authorservices.springernature.com/portal/en/kb#) * [Details](https://desk.authorservices.springernature.com/portal/en/kb#) * [[#IABV2SETTINGS#]](https://desk.authorservices.springernature.com/portal/en/kb#) * [About](https://desk.authorservices.springernature.com/portal/en/kb#) This website uses cookies We use cookies to personalise content and ads, to provide social media features and to analyse our traffic. We also share information about your use of our site with our social me",
-      "keywords": [
-        "https",
-        "com",
-        "authorservices",
-        "springernature",
-        "desk",
-        "portal",
-        "provider",
-        "cookies",
-        "use",
-        "http",
-        "learn",
-        "privacy",
-        "website",
-        "ads"
-      ],
-      "hash": "6093d03964432aa37328262e8390c3203b4901f7c42adee9d52e561f1d0789ff",
-      "learned_at": "2026-11-11T15:25:29+00:00"
-    },
-    {
-      "url": "https://www.re3data.org/repository/r3d100010168",
-      "title": "Space Physics Data Facility | re3data.org",
-      "summary": "Title: Space Physics Data Facility | re3data.org URL Source: https://www.re3data.org/repository/r3d100010168 Markdown Content: Repository details * [General](https://www.re3data.org/repository/r3d100010168#tab_general) * [Institutions](https://www.re3data.org/repository/r3d100010168#tab_institutions) * [Terms](https://www.re3data.org/repository/r3d100010168#tab_terms) * [Standards](https://www.re3data.org/repository/r3d100010168#tab_standards) Name of repository **Space Physics Data Facility** Additional name(s) * NASA's Space Physics Data Facility * SPDF Repository URL Subject(s) * [Natural Sciences](https://www.re3data.org/search?subjects[]=3 \"Search with subject 'Natural Sciences'\") * [Physics](https://www.re3data.org/search?subjects[]=32 \"Search with subject 'Physics'\") * [Astrophysics and Astronomy](https://www.re3data.org/search?subjects[]=325 \"Search with subject 'Astrophysics and",
-      "keywords": [
-        "search",
-        "org",
-        "re3data",
-        "https",
-        "www",
-        "data",
-        "repository",
-        "science",
-        "physics",
-        "subject",
-        "subjects",
-        "nasa",
-        "r3d100010168",
-        "atmospheric"
-      ],
-      "hash": "b85569fc401772ad9e2c6263d21177fbe815e73678f87dbbea5bc4fb45f9bada",
-      "learned_at": "2026-11-11T15:25:37+00:00"
-    },
-    {
-      "url": "https://solutions.springernature.com/cdn/shop/files/HeroCrop2.jpg?v=1730702170",
-      "title": "HeroCrop2.jpg",
-      "summary": "Title: HeroCrop2.jpg URL Source: https://solutions.springernature.com/cdn/shop/files/HeroCrop2.jpg?v=1730702170 Published Time: Tue, 10 Nov 2026 15:49:07 GMT Markdown Content: A woman with a happy expression stands up to indicate something to a group of people",
-      "keywords": [
-        "herocrop2",
-        "jpg",
-        "1730702170",
-        "2026",
-        "cdn",
-        "com",
-        "content",
-        "expression",
-        "files",
-        "gmt",
-        "group",
-        "happy",
-        "https",
-        "indicate"
-      ],
-      "hash": "a9941b2ea728f6b7bccacb661a29c1ee66ba3acb26bb47a355bd3ead64082bca",
-      "learned_at": "2026-11-11T22:08:42+00:00"
-    },
-    {
-      "url": "https://solutions.springernature.com/cdn/shop/files/logo-springernature-blue_300x.svg?v=1749546953",
-      "title": "logo-springernature-blue_300x.svg",
-      "summary": "Title: logo-springernature-blue_300x.svg URL Source: https://solutions.springernature.com/cdn/shop/files/logo-springernature-blue_300x.svg?v=1749546953 Published Time: Thu, 17 Sep 2026 12:31:29 GMT Markdown Content: A 248x24 small image, likely a logo, icon or avatar",
-      "keywords": [
-        "logo-springernature-blue_300x",
-        "svg",
-        "1749546953",
-        "2026",
-        "248x24",
-        "avatar",
-        "cdn",
-        "com",
-        "content",
-        "files",
-        "gmt",
-        "https",
-        "icon",
-        "image"
-      ],
-      "hash": "7295b881f01b8cbf8f42d2e5072f87ceaecfa38aa2ae8e760ec33abe367fa30b",
-      "learned_at": "2026-11-11T22:08:43+00:00"
-    },
-    {
-      "url": "https://www.springernature.com/in/legal/ccpa",
-      "title": "Page Not Found | Springer Nature",
-      "summary": "Title: Page Not Found | Springer Nature URL Source: https://www.springernature.com/in/legal/ccpa Warning: Target URL returned error 404: Not Found Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page. Markdown Content: ## Your privacy, your choice We use essential cookies to make sure the site can function. We also use optional cookies for advertising, personalisation of content, usage analysis, and social media, as well as to allow video information to be shared for both marketing, analytics and editorial purposes. By accepting optional cookies, you consent to the processing of your personal data - including transfers to third parties. Some third parties are outside of the European Economic Area, with varying standards of data protection. See our [privacy policy](https://www.springernature.com/gp/legal/privacy-statement/11033522) for more i",
-      "keywords": [
-        "cookies",
-        "data",
-        "information",
-        "page",
-        "use",
-        "com",
-        "content",
-        "found",
-        "https",
-        "legal",
-        "make",
-        "optional",
-        "parties",
-        "personal"
-      ],
-      "hash": "e5ec509ffa80b9f7a591c101bdb1817e56ebb9a6c72575ada2ddf41479466ba7",
-      "learned_at": "2026-11-11T22:08:46+00:00"
-    },
-    {
-      "url": "https://www.springernature.com/in/info/accessibility",
-      "title": "Accessibility Policies | SpringerNature | Info",
-      "summary": "Title: Accessibility Policies | SpringerNature | Info URL Source: https://www.springernature.com/in/info/accessibility Markdown Content: ## Your privacy, your choice We use essential cookies to make sure the site can function. We also use optional cookies for advertising, personalisation of content, usage analysis, and social media, as well as to allow video information to be shared for both marketing, analytics and editorial purposes. By accepting optional cookies, you consent to the processing of your personal data - including transfers to third parties. Some third parties are outside of the European Economic Area, with varying standards of data protection. See our [privacy policy](https://www.springernature.com/gp/legal/privacy-statement/11033522) for more information on the use of your personal data. Manage preferences for further information and to change your choices. Accept all co",
-      "keywords": [
-        "com",
-        "https",
-        "springernature",
-        "www",
-        "cookies",
-        "springer",
-        "nature",
-        "accessibility",
-        "data",
-        "info",
-        "information",
-        "optional",
-        "policies",
-        "reviewers"
-      ],
-      "hash": "81b71294459e62b942a5fcebe3cdf532c73e775e4834bf7bf2f988c45afa5431",
-      "learned_at": "2026-11-11T22:08:51+00:00"
-    },
     {
       "url": "https://shop.springernature.com/",
       "title": "Springer Nature Research Solutions",
@@ -29623,6 +29526,139 @@
       ],
       "hash": "b89a001d4e94e4a27be7bda72017cc5d20c87873afe786768cd1d108f779208a",
       "learned_at": "2026-12-11T19:53:36+00:00"
+    },
+    {
+      "url": "https://support.google.com/youtube/answer/15569972?hl=en",
+      "title": "Use automatic dubbing - Computer",
+      "summary": "Title: Use automatic dubbing - Computer URL Source: https://support.google.com/youtube/answer/15569972?hl=en Markdown Content: Automatic dubbing generates translated audio tracks in different languages to make your videos more accessible to viewers around the world. Videos with these audio tracks are marked as “auto-dubbed” in the video description. Viewers can indicate their [preferred languages](https://support.google.com/youtube/answer/13339776) for audio, titles and descriptions, or they can switch between the original and dubbed audio tracks for any specific video. When you upload a new video, dubs will be automatically generated. These dubs will be published according to your [publication settings](https://support.google.com/youtube/answer/15569972#publication_settings). Over time, we may also generate dubs for previously published videos. ## Eligibility This feature is enabled by ",
+      "keywords": [
+        "video",
+        "com",
+        "https",
+        "youtube",
+        "audio",
+        "automatic",
+        "dubbing",
+        "languages",
+        "support",
+        "answer",
+        "google",
+        "15569972",
+        "content",
+        "original"
+      ],
+      "hash": "762932091de504d3e19f00c5cb15bc6a3e6a40de98d284a9402c14e4e939b1d6",
+      "learned_at": "2026-12-12T10:24:24+00:00"
+    },
+    {
+      "url": "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/README.txt",
+      "title": "URL Source: https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/README.txt",
+      "summary": "Title: URL Source: https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/README.txt Published Time: Wed, 20 Jan 2021 18:38:08 GMT Markdown Content: Priori to March 1, 2013, SPICE binary kernel files (dexxx.bsp) by default included the position of the Mars planet center (499) with respect to the Mars barycenter (4) with a value of zero. Since the masses of Phobos and Deimos are small, the actual offset of the Mars planet center to the Mars berycenter is small, of order a few centimeters, so using zero as an approximation is reasonable for most purposes. Starting with DE430 released March 2013, the default is to not include the location of the Mars planet center with respect to the Mars barycenter. Only the position of the Mars system barycenter will be included. The Mars planet center should come for a Mars satellite ephemeris file instead. However, for the use of users for whom using a satellite ",
+      "keywords": [
+        "mars",
+        "center",
+        "file",
+        "planet",
+        "de430",
+        "bsp",
+        "ephemeris",
+        "satellite",
+        "location",
+        "tt-tdb",
+        "____________________________________________________________",
+        "barycenter",
+        "fit",
+        "included"
+      ],
+      "hash": "420b4473080bbeda38245cc8b7a028a73a9e91a443ecb0f1ed22490fc03d8c67",
+      "learned_at": "2026-12-12T10:24:25+00:00"
+    },
+    {
+      "url": "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/TTmTDB.de430.19feb2015.bsp",
+      "title": "ssd.jpl.nasa.gov/ftp/eph/planets/bsp/TTmTDB.de430.19feb2015.bsp",
+      "summary": "DAF/SPK \u0002\u0000\u0000\u0000\u0006\u0000\u0000\u0000ttmtdb.bsp \u0002\u0000\u0000\u0000\u0002\u0000\u0000\u0000��>\u0000LTL-IEEE\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000FTPSTR: : : : \u0000:�:\u0010�:ENDFTP\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+      "keywords": [
+        "8քx",
+        "bsp",
+        "daf",
+        "de-0430le-0430",
+        "endftp",
+        "ftpstr",
+        "ltl-ieee",
+        "spk",
+        "ttmtdb"
+      ],
+      "hash": "04912175afa2d939124e9bee233c241afbdc1e529f2f5aa2e0b2b5d7a4531802",
+      "learned_at": "2026-12-12T10:24:26+00:00"
+    },
+    {
+      "url": "https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fwatch%253Fv%253DyIWyFX0uxoc&hl=en",
+      "title": "YouTube",
+      "summary": "Title: YouTube URL Source: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https://www.youtube.com/signin?action_handle_signin=true&app=desktop&hl=en&next=%2Fwatch%3Fv%3DyIWyFX0uxoc&hl=en Final URL: https://accounts.google.com/v3/signin/identifier?app=desktop&continue=https://www.youtube.com/signin?action_handle_signin%3Dtrue&hl=en&next=/watch?v%3DyIWyFX0uxoc&passive=true&service=youtube&uilel=3&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-2079256728:1797071066864753 Markdown Content: Loading ![Image 1](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_48px.svg) # Sign in to continue to YouTube Email or phone Forgot email? ![Image 2: CAPTCHA image of text used to distinguish humans from robots](https://accounts.google.com/v3/signin/)[Audio 1](https://accounts.google.com/v3/signin/) Type the text you hear o",
+      "keywords": [
+        "com",
+        "https",
+        "google",
+        "accounts",
+        "youtube",
+        "signin",
+        "true",
+        "continue",
+        "english",
+        "image",
+        "next",
+        "united",
+        "www",
+        "3dyiwyfx0uxoc"
+      ],
+      "hash": "a8bdddb7f268b81ab3d9ed46c111e5bde0e540556a9fc3785f930ca15b5dc346",
+      "learned_at": "2026-12-12T10:24:28+00:00"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=rYnA4EeU8f8",
+      "title": "The Weirdest Worlds Hubble Has Seen",
+      "summary": "Title: The Weirdest Worlds Hubble Has Seen URL Source: https://www.youtube.com/watch?v=rYnA4EeU8f8 Warning: Target URL returned error 401: Unauthorized Markdown Content: Back [![Image 1](https://www.youtube.com/watch?v=rYnA4EeU8f8)](https://www.youtube.com/ \"YouTube Home\") Skip navigation Search Search with your voice [](https://www.youtube.com/watch?v=rYnA4EeU8f8) [Sign in](https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252Fwatch%253Fv%253DrYnA4EeU8f8&hl=en&ec=65620) [![Image 2](https://www.youtube.com/watch?v=rYnA4EeU8f8)](https://www.youtube.com/ \"YouTube Home\") [](https://www.youtube.com/watch?v=rYnA4EeU8f8) [](https://www.youtube.com/watch?v=rYnA4EeU8f8) [Video 2](https://www.youtube.com/watch?v=rYnA4EeU8f",
+      "keywords": [
+        "youtube",
+        "com",
+        "https",
+        "watch",
+        "www",
+        "ryna4eeu8f8",
+        "image",
+        "ago",
+        "hubble",
+        "live",
+        "playlist",
+        "seen",
+        "weirdest",
+        "worlds"
+      ],
+      "hash": "78610cfd0ebf85da02ff598906da0b6942a2e2f5371710aaba4b90141fa2325d",
+      "learned_at": "2026-12-12T10:24:34+00:00"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=9eAxR_5iGwU",
+      "title": "Hubble Sees Evaporating Planet Getting The Hiccups",
+      "summary": "Title: Hubble Sees Evaporating Planet Getting The Hiccups URL Source: https://www.youtube.com/watch?v=9eAxR_5iGwU Warning: Target URL returned error 401: Unauthorized Markdown Content: Back [![Image 1](https://www.youtube.com/watch?v=9eAxR_5iGwU)](https://www.youtube.com/ \"YouTube Home\") Skip navigation Search Search with your voice [](https://www.youtube.com/watch?v=9eAxR_5iGwU) [Sign in](https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252Fwatch%253Fv%253D9eAxR_5iGwU&hl=en&ec=65620) [![Image 2](https://www.youtube.com/watch?v=9eAxR_5iGwU)](https://www.youtube.com/ \"YouTube Home\") [](https://www.youtube.com/watch?v=9eAxR_5iGwU) [](https://www.youtube.com/watch?v=9eAxR_5iGwU) [Video 2](https://www.youtube.com/wat",
+      "keywords": [
+        "youtube",
+        "com",
+        "https",
+        "watch",
+        "www",
+        "9eaxr_5igwu",
+        "image",
+        "ago",
+        "evaporating",
+        "getting",
+        "hiccups",
+        "hubble",
+        "live",
+        "planet"
+      ],
+      "hash": "e2ae6b65c32900a5168432ee6f06b80a74a383b0c1577f220af18d13d6db4f59",
+      "learned_at": "2026-12-12T10:24:39+00:00"
     }
   ],
   "failures": [
@@ -29833,6 +29869,32 @@
     }
   ],
   "events": [
+    {
+      "at": "2026-12-12T10:24:39+00:00",
+      "kind": "core_promoted",
+      "message": "Promoted evolved core v96",
+      "baseline": 0.944444,
+      "candidate": 0.944444,
+      "hosts": 24,
+      "genome": {
+        "query_weight": 3.0,
+        "trusted_bonus": 8.0,
+        "https_bonus": 0.2,
+        "title_bonus": 2.0,
+        "keyword_bonus": 2.0,
+        "summary_bonus": 1.0,
+        "keyword_min": 3,
+        "answer_top": 4,
+        "summary_chars": 360
+      }
+    },
+    {
+      "at": "2026-12-12T10:24:39+00:00",
+      "kind": "crawl",
+      "message": "Crawl cycle learned 6 new pages",
+      "attempted": 24,
+      "frontier": 2500
+    },
     {
       "at": "2026-12-11T19:53:36+00:00",
       "kind": "core_unchanged",
@@ -30743,28 +30805,13 @@
       "message": "Crawl cycle learned 8 new pages",
       "attempted": 18,
       "frontier": 2491
-    },
-    {
-      "at": "2026-11-21T09:23:34+00:00",
-      "kind": "core_unchanged",
-      "message": "No candidate beat the current core",
-      "score": 0.944444,
-      "hosts": 24,
-      "candidate_errors": []
-    },
-    {
-      "at": "2026-11-21T09:23:34+00:00",
-      "kind": "crawl",
-      "message": "Crawl cycle learned 8 new pages",
-      "attempted": 20,
-      "frontier": 2492
     }
   ],
   "metrics": {
-    "successful_fetches": 2104,
+    "successful_fetches": 2110,
     "failed_fetches": 41,
     "duplicate_pages": 3,
-    "candidate_promotions": 94,
+    "candidate_promotions": 95,
     "candidate_rejections": 228
   },
   "core_genome": {
@@ -30798,10 +30845,10 @@
     "info.arxiv.org",
     "svs.gsfc.nasa.gov",
     "ilrs.gsfc.nasa.gov",
-    "pds-ppi.igpp.ucla.edu",
+    "www.youtube.com",
+    "www.springernature.com",
     "ssd.jpl.nasa.gov",
-    "nspires.nasaprs.com",
-    "assets.science.nasa.gov",
-    "www.nature.com"
+    "accounts.google.com",
+    "pds-ppi.igpp.ucla.edu"
   ]
 }
