@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generation": 332,
+  "generation": 333,
   "core_version": 98,
-  "runs": 331,
-  "pages_learned": 2156,
-  "last_run": "2026-12-17T22:52:17+00:00",
+  "runs": 332,
+  "pages_learned": 2164,
+  "last_run": "2026-12-18T01:54:18+00:00",
   "last_model_mutation": "2026-09-26T11:52:50+00:00",
   "frontier": [
     "http://naif.jpl.nasa.gov/naif/utilities.html",
@@ -16,6 +16,8 @@
     "http://history.nasa.gov/api/citations/19850015146/downloads/19850015146.pdf",
     "http://pwg.gsfc.nasa.gov/istp/admin/PIs/",
     "http://history.nasa.gov/",
+    "https://www.gstatic.com/images/branding/product/1x/youtube_kids_48dp.png",
+    "https://support.google.com/youtube/answer/9706180?hl=en",
     "https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/img/27838882/v2/height/320",
     "https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/img/27795154/v3/height/320",
     "https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/img/27838876/v1/height/320",
@@ -88,7 +90,7 @@
     "https://i.ytimg.com/vi/n--9w6zt9MM/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLA6_BZ1JI5yZiq3IyWOWhYaRwrr8g",
     "https://i.ytimg.com/vi/RHWmbCnprXw/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAOj1Z7ZybTgfI6MIgZvFv8ZcwlcQ",
     "https://i.ytimg.com/vi/M2r0RHXOPBo/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDbrNUfvjHeyK-Mc3x_TOiRMOZiFQ",
-    "http://polac.obspm.fr/llrdatae.html",
+    "https://i.ytimg.com/vi/WVyjTH8YGjA/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBUCwTIfba4byLBAy8tvIVXJAt1GQ",
     "http://www.whitehouse.gov/sites/default/files/omb/memoranda/",
     "https://minorplanetcenter.net/",
     "https://www.frontiersin.org/journals/cellular-and-infection-microbiology/articles/10.3389/fcimb.2025.1717696/full",
@@ -226,6 +228,8 @@
     "https://www.doi.org/",
     "https://doi.org/10.48322/bx8g-5m46",
     "https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css",
+    "https://ytkids.app.goo.gl/nou5",
+    "http://polac.obspm.fr/llrdatae.html",
     "http://www.msss.com/mars_images/moc/dec00_seds/",
     "http://www.naturechina.com/",
     "http://www.google.com/policies/technologies/ads/",
@@ -288,25 +292,6 @@
     "http://www.astro.amu.edu.pl/ILRS_Workshop_2008/index.php",
     "http://3dview.cdpp.eu/",
     "http://3dview.cdpp.eu/",
-    "https://www.youtube.com/watch?v=TklEG_49Scs&t=51s",
-    "https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252Fwatch%253Fv%253DTklEG_49Scs&hl=en&ec=65620",
-    "https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fwatch%253Fv%253DTklEG_49Scs&hl=en",
-    "https://www.gstatic.com/images/branding/product/1x/youtube_kids_48dp.png",
-    "https://ytkids.app.goo.gl/nou5",
-    "https://support.google.com/youtube/answer/9706180?hl=en",
-    "https://i.ytimg.com/vi/WVyjTH8YGjA/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBUCwTIfba4byLBAy8tvIVXJAt1GQ",
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/psyche/images/1-PIA21499_-_Artist",
-    "https://www.nasa.gov/history/api/citations/19940013181/downloads/19940013181.pdf",
-    "https://www.nasa.gov/history/api/citations/19940013181/downloads/19940013181.pdf",
-    "https://www.nasa.gov/history/assets/sti-logo.png",
-    "https://www.nasa.gov/history/assets/sti-logo.png",
-    "https://sti.nasa.gov/what-is-the-sti-repository/",
-    "https://sti.nasa.gov/what-is-the-sti-repository/",
-    "https://sti.nasa.gov/what-is-the-sti-repository/",
-    "https://sti.nasa.gov/search-tips-for-the-nasa-sti-repository",
-    "https://sti.nasa.gov/images/types-of-sti-horiz.jpg",
-    "https://sti.nasa.gov/what-is-the-sti-repository/",
-    "https://ntrs.nasa.gov/",
     "https://www.chorusaccess.org/",
     "https://sti.nasa.gov/sti-contact-form/?RequestType=PublicAccess",
     "https://sti.nasa.gov/submit-to-pubspace/",
@@ -2506,7 +2491,22 @@
     "https://cdaweb.gsfc.nasa.gov/pub/software/cdawlib/0SKELTABLES",
     "https://cdaweb.gsfc.nasa.gov/sc_inventory_plots/PSP_Inventory.png",
     "https://naif.jpl.nasa.gov/naif/toolkit_MATLAB_MacIntel_OSX_AppleC_MATLAB9.x_64bit.html",
-    "https://naif.jpl.nasa.gov/naif/toolkit_MATLAB_PC_Linux_GCC_MATLAB9.x_64bit.html"
+    "https://naif.jpl.nasa.gov/naif/toolkit_MATLAB_PC_Linux_GCC_MATLAB9.x_64bit.html",
+    "https://www.youtube.com/watch?v=ND01Q9mZH1M",
+    "https://www.youtube.com/watch?v=qr_dTySMl7s",
+    "https://www.youtube.com/watch?v=z-R3DShHbkA",
+    "https://www.youtube.com/watch?v=vye0iRP4Aak",
+    "https://www.youtube.com/watch?v=TklEG_49Scs&t=13s",
+    "https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue&app=desktop&hl=en&next=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DTklEG_49Scs&hl=en&ec=65620",
+    "https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue&app=desktop&hl=en&next=%2Fwatch%3Fv%3DTklEG_49Scs&hl=en",
+    "https://sti.nasa.gov/search-tips-for-the-nasa-sti-repository/",
+    "https://sti.nasa.gov/search-tips-for-the-nasa-sti-repository/",
+    "https://sti.nasa.gov/search-tips-for-the-nasa-sti-repository/",
+    "https://sti.nasa.gov/search-tips-for-the-nasa-sti-repository/",
+    "https://sti.nasa.gov/search-tips-for-the-nasa-sti-repository/",
+    "https://sti.nasa.gov/images/types-of-sti-horiz.jpg",
+    "https://www.nasa.gov/offices/ocio/qualityinfo/index.html",
+    "https://sti.nasa.gov/disclaimers"
   ],
   "visited": {
     "https://www.isro.gov.in/": {
@@ -16200,193 +16200,53 @@
       "at": "2026-12-17T22:55:01+00:00",
       "status": "ok",
       "hash": "889a09585e8aca9640c7d13179857b6868841a486912965188c8355e17b7c877"
+    },
+    "https://www.nasa.gov/history/api/citations/19940013181/downloads/19940013181.pdf": {
+      "at": "2026-12-18T01:54:21+00:00",
+      "status": "ok",
+      "hash": "977e442bdb073b5c50b838e709c0f83ded6afa8605fdc866a06595acd6c6f4fc"
+    },
+    "https://www.nasa.gov/history/assets/sti-logo.png": {
+      "at": "2026-12-18T01:54:23+00:00",
+      "status": "ok",
+      "hash": "04d5ded444ddd07a3aeccb59818173d5b1e267dce6a381b415a0321b86c06c2f"
+    },
+    "https://www.youtube.com/watch?v=TklEG_49Scs&t=51s": {
+      "at": "2026-12-18T01:54:28+00:00",
+      "status": "ok",
+      "hash": "b13c61a6baad5e200e6f13f856e8f5fffba5a6f65ad0571b708ba75d0c6c2b78"
+    },
+    "https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252Fwatch%253Fv%253DTklEG_49Scs&hl=en&ec=65620": {
+      "at": "2026-12-18T01:54:30+00:00",
+      "status": "ok",
+      "hash": "9672e4a4472ef46c1d562d1912685d86885a5d8f90bb9bc297c8b21dfeac7d36"
+    },
+    "https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fwatch%253Fv%253DTklEG_49Scs&hl=en": {
+      "at": "2026-12-18T01:54:32+00:00",
+      "status": "ok",
+      "hash": "6cf6a1698d468a3fa55f5d99ad79636f80b50f5d4a12f3f336846be84826e582"
+    },
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/psyche/images/1-PIA21499_-_Artist": {
+      "at": "2026-12-18T01:54:32+00:00",
+      "status": "robots_disallow"
+    },
+    "https://sti.nasa.gov/what-is-the-sti-repository/": {
+      "at": "2026-12-18T01:54:36+00:00",
+      "status": "ok",
+      "hash": "7620476fe3737a3b80df9db0c7b7d922a55fa1271b6e1d1ac7dd11e4eb2f7f97"
+    },
+    "https://sti.nasa.gov/search-tips-for-the-nasa-sti-repository": {
+      "at": "2026-12-18T01:54:44+00:00",
+      "status": "ok",
+      "hash": "12c24929b2de95b73135e5f51110aacd220cfb185a822aa2070d9f1d51c5461e"
+    },
+    "https://ntrs.nasa.gov/": {
+      "at": "2026-12-18T01:54:52+00:00",
+      "status": "ok",
+      "hash": "bfc48201fa5e43526c1709d8d1d14644e186580d6cfefb92d61384d7f45c5449"
     }
   },
   "memory": [
-    {
-      "url": "https://www.nasa.gov/international-space-station/",
-      "title": "International Space Station - NASA",
-      "summary": "Title: International Space Station - NASA URL Source: https://www.nasa.gov/international-space-station/ Published Time: 2023-02-27T22:43:55Z Markdown Content: [![Image 1: NASA Logo](https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * Explore Search [![Image 2: NASA Logo](https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * News & Events ### [News & Events](https://www.nasa.gov/news/) * [News Releases](https://www.nasa.gov/2026-news-releases/) * [Recently Published](https://www.nasa.gov/news/recently-published/) * [Video Series on NASA+](https://plus.nasa.gov/series/) * [Podcasts & Audio](https://www.nasa.gov/podcasts-and-audio/) * [Blogs](https://www.nasa.gov/nasa-blogs/) * [Newsletters](https://www.nasa.gov/newsletters/) * [Social Media](https://www.nasa.gov/social-media/) * [Media Resourc",
-      "keywords": [
-        "nasa",
-        "gov",
-        "https",
-        "www",
-        "search",
-        "news",
-        "science",
-        "events",
-        "images",
-        "multimedia",
-        "image",
-        "plus",
-        "podcasts",
-        "apps"
-      ],
-      "hash": "5936b39e7ca0221867b1d503a5430b46823fdfbf9f1799d801c9a21de4ffb80f",
-      "learned_at": "2026-11-14T00:59:10+00:00"
-    },
-    {
-      "url": "https://www.nasa.gov/humans-in-space/destinations/",
-      "title": "Destinations - NASA",
-      "summary": "Title: Destinations - NASA URL Source: https://www.nasa.gov/humans-in-space/destinations/ Published Time: 2022-12-05T17:02:55Z Markdown Content: [![Image 9: NASA Logo](https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * Explore Search [![Image 10: NASA Logo](https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * News & Events ### [News & Events](https://www.nasa.gov/news/) * [News Releases](https://www.nasa.gov/2026-news-releases/) * [Recently Published](https://www.nasa.gov/news/recently-published/) * [Video Series on NASA+](https://plus.nasa.gov/series/) * [Podcasts & Audio](https://www.nasa.gov/podcasts-and-audio/) * [Blogs](https://www.nasa.gov/nasa-blogs/) * [Newsletters](https://www.nasa.gov/newsletters/) * [Social Media](https://www.nasa.gov/social-media/) * [Media Resources](https://w",
-      "keywords": [
-        "nasa",
-        "gov",
-        "https",
-        "www",
-        "search",
-        "news",
-        "science",
-        "events",
-        "images",
-        "multimedia",
-        "image",
-        "plus",
-        "podcasts",
-        "aeronautics"
-      ],
-      "hash": "db1bdcf844d9c9644f3107f3e9e3f07395b02b2877179021725a8d1073cc4c5f",
-      "learned_at": "2026-11-14T00:59:11+00:00"
-    },
-    {
-      "url": "https://svs.gsfc.nasa.gov/vis/a020000/a020300/a020381/OREx_S15_4k_60fps_proRes.00001_print.jpg",
-      "title": "OREx_S15_4k_60fps_proRes.00001_print.jpg",
-      "summary": "Title: OREx_S15_4k_60fps_proRes.00001_print.jpg URL Source: https://svs.gsfc.nasa.gov/vis/a020000/a020300/a020381/OREx_S15_4k_60fps_proRes.00001_print.jpg Published Time: Fri, 25 Aug 2023 16:05:19 GMT Markdown Content: speckles of flame shooting forward",
-      "keywords": [
-        "00001_print",
-        "jpg",
-        "orex_s15_4k_60fps_prores",
-        "2023",
-        "a020000",
-        "a020300",
-        "a020381",
-        "aug",
-        "content",
-        "flame",
-        "forward",
-        "fri",
-        "gmt",
-        "gov"
-      ],
-      "hash": "492aa3a2834172d19a5403cf8e1f78b731a5aa0c8591c5834bb9bbdacf7b6961",
-      "learned_at": "2026-11-14T07:31:26+00:00"
-    },
-    {
-      "url": "https://ares.jsc.nasa.gov/astromaterials3d/sample-catalog.htm?origin=m-type",
-      "title": "NASA | Astromaterials 3D | Sample Catalog",
-      "summary": "Title: NASA | Astromaterials 3D | Sample Catalog URL Source: https://ares.jsc.nasa.gov/astromaterials3d/sample-catalog.htm?origin=m-type Markdown Content: [![Image 1: Image of rock](https://ares.jsc.nasa.gov/astromaterials3d/_images/_samples/HRPP_GRO17102-0.jpg)](https://ares.jsc.nasa.gov/astromaterials3d/sample-details.htm?sample=GRO17102-0) Origin Unknown M-Type Asteroid Collected ANSMET Field Season 2017, Grosvenor Mountains, Antarctica Classification Iron-IAB For some curious reason, iron meteorites are rarely found in Antarctica, and so when an iron is recovered by the ANSMET Program, there is much anticipation in what it may reveal. GRO 17102 was found in 2017 and so as a newcomer to NASA's collection it has not yet been well studied. GRO 17102 is a type of iron meteorite classified as an IAB, which is indicative of its composition and suggests the type of parent asteroid, or aster",
-      "keywords": [
-        "asteroid",
-        "nasa",
-        "parent",
-        "iab",
-        "iron",
-        "ares",
-        "astromaterials3d",
-        "gov",
-        "https",
-        "jsc",
-        "17102",
-        "ansmet",
-        "antarctica",
-        "body"
-      ],
-      "hash": "b968217de688242cd3a675253fc4698689876682cf8506aa3d318063b3c9409c",
-      "learned_at": "2026-11-14T07:31:42+00:00"
-    },
-    {
-      "url": "https://oig.nasa.gov/?s=Fraud",
-      "title": "Fraud - NASA OIG",
-      "summary": "Title: Fraud - NASA OIG URL Source: https://oig.nasa.gov/?s=Fraud Markdown Content: [![Image 1: United States Attorney’s Office for the Southern District of West Virginia Joins DOJ Fraud Division, SBA, and SBA OIG in Surge Takedown Exceeding $245 Million in COVID-era Loan Fraud](https://oig.nasa.gov/wp-content/uploads/2026/09/national-surge-takedown-exceeds-245-million-in-covid-era-loan-fraud-image.jpg?w=150&h=150&crop=1) #### United States Attorney’s Office for the Southern District of West Virginia Joins DOJ Fraud Division, SBA, and SBA OIG in Surge Takedown Exceeding $245 Million in COVID-era Loan Fraud (Page) Charleston, West Virginia—United States Attorney Moore Capito announced a guilty plea today as part of a nationwide enforcement action led by the Justice Department’s National Fraud Enforcement Division, the Small… https://oig.nasa.gov/news/united-states-attorneys-office-for-the",
-      "keywords": [
-        "nasa",
-        "oig",
-        "fraud",
-        "gov",
-        "https",
-        "150",
-        "news",
-        "sba",
-        "arkansas",
-        "attorney",
-        "crop",
-        "district",
-        "division",
-        "image"
-      ],
-      "hash": "ecc174de50b3af8c52e12ce51e5cae02f84a0d0561117e3e6f3df2f15d992761",
-      "learned_at": "2026-11-14T07:31:47+00:00"
-    },
-    {
-      "url": "https://oig.nasa.gov/?s=International+Space+Station",
-      "title": "International Space Station - NASA OIG",
-      "summary": "Title: International Space Station - NASA OIG URL Source: https://oig.nasa.gov/?s=International+Space+Station Markdown Content: [![Image 1: A Review of NASA's Replacement of Radiation Monitoring Equipment on the International Space Station (IG-11-027)](https://oig.nasa.gov/wp-content/uploads/2024/02/oig-seal.png?w=150&h=150&crop=1) #### International Space Station Operational Challenges (Page) https://www.youtube.com/watch?v=jcG3evdHhes Inspector General Paul Martin testified before the U.S. House of Representatives Subcommittee on Space regarding the operational challenges facing the International Space Station. https://oig.nasa.gov/congressional-testimony/ct-2015-3](https://oig.nasa.gov/congressional-testimony/ct-2015-3/) * * * [![Image 2: Russian Involvement in the International Space Station Program](https://oig.nasa.gov/wp-content/uploads/2024/02/cropped-oig-seal.png?w=150&h=150&cro",
-      "keywords": [
-        "nasa",
-        "https",
-        "oig",
-        "gov",
-        "space",
-        "150",
-        "international",
-        "station",
-        "audits",
-        "crop",
-        "image",
-        "page",
-        "uploads",
-        "wp-content"
-      ],
-      "hash": "5d548329c609630e29e9c1b83811fc8a59ed6934f68945fdc0fea304848ca60c",
-      "learned_at": "2026-11-14T07:31:53+00:00"
-    },
-    {
-      "url": "https://ares.jsc.nasa.gov/astromaterials3d/_images/_pages/apollo-realtime.png",
-      "title": "apollo-realtime.png",
-      "summary": "Title: apollo-realtime.png URL Source: https://ares.jsc.nasa.gov/astromaterials3d/_images/_pages/apollo-realtime.png Published Time: Tue, 15 Dec 2020 14:58:02 GMT Markdown Content: A computer monitor displaying pre-styled images for a movie on the left half of the screen and pieces of land on the right half",
-      "keywords": [
-        "apollo-realtime",
-        "half",
-        "png",
-        "2020",
-        "_images",
-        "_pages",
-        "ares",
-        "astromaterials3d",
-        "computer",
-        "content",
-        "dec",
-        "displaying",
-        "gmt",
-        "gov"
-      ],
-      "hash": "688722050103442c3caf1d96a9a40225741351aa9c30f3c23804ccc4b6ba19b6",
-      "learned_at": "2026-11-14T07:31:56+00:00"
-    },
-    {
-      "url": "https://www.nasa.gov/about/highlights/HP_Privacy.html",
-      "title": "NASA Web Privacy Policy and Important Notices - NASA",
-      "summary": "Title: NASA Web Privacy Policy and Important Notices - NASA URL Source: https://www.nasa.gov/about/highlights/HP_Privacy.html Final URL: https://www.nasa.gov/privacy/ Published Time: 2023-05-03T17:13:40Z Markdown Content: Thank you for visiting NASA and reviewing our policy notices. ## Privacy Policy This notice provides NASA’s policy regarding the nature, purpose, use and sharing of any information collected via this Web site. The information you provide on a NASA Web site will be used only for its intended purpose. We will protect your information consistent with the principles of the Privacy Act, the e-Government act of 2002, the Federal Records Act, and as applicable, the Freedom of Information Act. Submitting information is strictly voluntary. By doing so, you are giving NASA your permission to use the information for the intended purpose. If you do not want to give NASA permission ",
-      "keywords": [
-        "information",
-        "nasa",
-        "https",
-        "gov",
-        "www",
-        "google",
-        "privacy",
-        "highlights",
-        "hp_privacy",
-        "html",
-        "act",
-        "policy",
-        "analytics",
-        "collected"
-      ],
-      "hash": "0a8ecfe1020d04251367e8a6ab736b589cfc5328c53b977a85129518794ab0e3",
-      "learned_at": "2026-11-14T07:32:00+00:00"
-    },
     {
       "url": "https://www.nasa.gov/FOIA/",
       "title": "FOIA Homepage - NASA",
@@ -29989,6 +29849,190 @@
       ],
       "hash": "889a09585e8aca9640c7d13179857b6868841a486912965188c8355e17b7c877",
       "learned_at": "2026-12-17T22:55:01+00:00"
+    },
+    {
+      "url": "https://www.nasa.gov/history/api/citations/19940013181/downloads/19940013181.pdf",
+      "title": "Page Not Found - NASA",
+      "summary": "Title: Page Not Found - NASA URL Source: https://www.nasa.gov/history/api/citations/19940013181/downloads/19940013181.pdf Warning: Target URL returned error 404: Not Found Markdown Content: [![Image 1: NASA Logo](https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * Explore Search [![Image 2: NASA Logo](https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * News & Events ### [News & Events](https://www.nasa.gov/news/) * [News Releases](https://www.nasa.gov/2026-news-releases/) * [Recently Published](https://www.nasa.gov/news/recently-published/) * [Video Series on NASA+](https://plus.nasa.gov/series/) * [Podcasts & Audio](https://www.nasa.gov/podcasts-and-audio/) * [Blogs](https://www.nasa.gov/nasa-blogs/) * [Newsletters](https://www.nasa.gov/newsletters/) * [Social Media](https://www.nasa.gov/",
+      "keywords": [
+        "nasa",
+        "gov",
+        "https",
+        "www",
+        "search",
+        "news",
+        "science",
+        "events",
+        "images",
+        "multimedia",
+        "image",
+        "plus",
+        "podcasts",
+        "19940013181"
+      ],
+      "hash": "977e442bdb073b5c50b838e709c0f83ded6afa8605fdc866a06595acd6c6f4fc",
+      "learned_at": "2026-12-18T01:54:21+00:00"
+    },
+    {
+      "url": "https://www.nasa.gov/history/assets/sti-logo.png",
+      "title": "Page Not Found - NASA",
+      "summary": "Title: Page Not Found - NASA URL Source: https://www.nasa.gov/history/assets/sti-logo.png Warning: Target URL returned error 404: Not Found Markdown Content: [![Image 1: NASA Logo](https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * Explore Search [![Image 2: NASA Logo](https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo@2x.png)](https://www.nasa.gov/) * News & Events ### [News & Events](https://www.nasa.gov/news/) * [News Releases](https://www.nasa.gov/2026-news-releases/) * [Recently Published](https://www.nasa.gov/news/recently-published/) * [Video Series on NASA+](https://plus.nasa.gov/series/) * [Podcasts & Audio](https://www.nasa.gov/podcasts-and-audio/) * [Blogs](https://www.nasa.gov/nasa-blogs/) * [Newsletters](https://www.nasa.gov/newsletters/) * [Social Media](https://www.nasa.gov/social-media/) * [Media Resource",
+      "keywords": [
+        "nasa",
+        "gov",
+        "https",
+        "www",
+        "search",
+        "news",
+        "science",
+        "events",
+        "images",
+        "multimedia",
+        "assets",
+        "image",
+        "plus",
+        "png"
+      ],
+      "hash": "04d5ded444ddd07a3aeccb59818173d5b1e267dce6a381b415a0321b86c06c2f",
+      "learned_at": "2026-12-18T01:54:23+00:00"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=TklEG_49Scs&t=51s",
+      "title": "Mission to Mars Student Challenge: Learn About Mars - YouTube",
+      "summary": "Title: Mission to Mars Student Challenge: Learn About Mars - YouTube URL Source: https://www.youtube.com/watch?v=TklEG_49Scs&t=51s Warning: Target URL returned error 401: Unauthorized Markdown Content: Back [![Image 1](https://www.youtube.com/watch?v=TklEG_49Scs&t=51s)](https://www.youtube.com/ \"YouTube Home\") Skip navigation Search [](https://www.youtube.com/watch?v=TklEG_49Scs&t=51s) [Sign in](https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252Fwatch%253Fv%253DTklEG_49Scs%2526t%253D51s&hl=en&ec=65620) [![Image 2](https://www.youtube.com/watch?v=TklEG_49Scs&t=51s)](https://www.youtube.com/ \"YouTube Home\") [](https://www.youtube.com/watch?v=TklEG_49Scs&t=51s) [](https://www.youtube.com/watch?v=TklEG_49Scs&t=51s)",
+      "keywords": [
+        "youtube",
+        "com",
+        "https",
+        "watch",
+        "www",
+        "51s",
+        "tkleg_49scs",
+        "mars",
+        "image",
+        "challenge",
+        "mission",
+        "student",
+        "learn",
+        "ago"
+      ],
+      "hash": "b13c61a6baad5e200e6f13f856e8f5fffba5a6f65ad0571b708ba75d0c6c2b78",
+      "learned_at": "2026-12-18T01:54:28+00:00"
+    },
+    {
+      "url": "https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252Fwatch%253Fv%253DTklEG_49Scs&hl=en&ec=65620",
+      "title": "YouTube",
+      "summary": "Title: YouTube URL Source: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https://www.youtube.com/signin?action_handle_signin=true&app=desktop&hl=en&next=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DTklEG_49Scs&hl=en&ec=65620 Final URL: https://accounts.google.com/v3/signin/identifier?app=desktop&continue=https://www.youtube.com/signin?action_handle_signin%3Dtrue&ec=65620&hl=en&next=https://www.youtube.com/watch?v%3DTklEG_49Scs&passive=true&service=youtube&uilel=3&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S1899569519:1797558868672054 Markdown Content: Loading ![Image 1](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_48px.svg) # Sign in to continue to YouTube Email or phone Forgot email? ![Image 2: CAPTCHA image of text used to distinguish humans from robots](https://accounts.google.com/v3/signin/)[Audi",
+      "keywords": [
+        "com",
+        "https",
+        "google",
+        "youtube",
+        "accounts",
+        "signin",
+        "true",
+        "www",
+        "continue",
+        "english",
+        "image",
+        "next",
+        "united",
+        "3dtkleg_49scs"
+      ],
+      "hash": "9672e4a4472ef46c1d562d1912685d86885a5d8f90bb9bc297c8b21dfeac7d36",
+      "learned_at": "2026-12-18T01:54:30+00:00"
+    },
+    {
+      "url": "https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fwatch%253Fv%253DTklEG_49Scs&hl=en",
+      "title": "YouTube",
+      "summary": "Title: YouTube URL Source: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https://www.youtube.com/signin?action_handle_signin=true&app=desktop&hl=en&next=%2Fwatch%3Fv%3DTklEG_49Scs&hl=en Final URL: https://accounts.google.com/v3/signin/identifier?app=desktop&continue=https://www.youtube.com/signin?action_handle_signin%3Dtrue&hl=en&next=/watch?v%3DTklEG_49Scs&passive=true&service=youtube&uilel=3&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-1708745563:1797558870610151 Markdown Content: Loading ![Image 1](https://www.gstatic.com/images/branding/googleg_gradient/svg/googleg_gradient_standard_48px.svg) # Sign in to continue to YouTube Email or phone Forgot email? ![Image 2: CAPTCHA image of text used to distinguish humans from robots](https://accounts.google.com/v3/signin/)[Audio 2](https://accounts.google.com/v3/signin/) Type the text you hear o",
+      "keywords": [
+        "com",
+        "https",
+        "google",
+        "accounts",
+        "youtube",
+        "signin",
+        "true",
+        "continue",
+        "english",
+        "image",
+        "next",
+        "united",
+        "www",
+        "3dtkleg_49scs"
+      ],
+      "hash": "6cf6a1698d468a3fa55f5d99ad79636f80b50f5d4a12f3f336846be84826e582",
+      "learned_at": "2026-12-18T01:54:32+00:00"
+    },
+    {
+      "url": "https://sti.nasa.gov/what-is-the-sti-repository/",
+      "title": "About the STI Repository",
+      "summary": "Title: About the STI Repository URL Source: https://sti.nasa.gov/what-is-the-sti-repository/ Markdown Content: [Use of STI](https://sti.nasa.gov/what-is-the-sti-repository/#use-of-sti) | [Search Tips](https://sti.nasa.gov/what-is-the-sti-repository/#search-tips) | [Anatomy of the STI Repository](https://sti.nasa.gov/what-is-the-sti-repository/#anatomy-of-the-sti-repository) ## The STI Repository (NTRS) The [NASA STI Repository (NTRS) _launch_](https://ntrs.nasa.gov/) which was first released in 1994, provides access to metadata records, full-text documents, and videos covering aeronautics, exploration systems, science, space operations, and space technology. The types of information included are NASA STI Series reports, abstracts, book chapters and books, conference papers and presentations, contractor and grantee reports, journal articles, patents, technical reports, technical videos, a",
+      "keywords": [
+        "nasa",
+        "sti",
+        "https",
+        "gov",
+        "collection",
+        "_launch_",
+        "jpl",
+        "repository",
+        "aeronautics",
+        "research",
+        "access",
+        "metadata",
+        "national",
+        "non-nasa"
+      ],
+      "hash": "7620476fe3737a3b80df9db0c7b7d922a55fa1271b6e1d1ac7dd11e4eb2f7f97",
+      "learned_at": "2026-12-18T01:54:36+00:00"
+    },
+    {
+      "url": "https://sti.nasa.gov/search-tips-for-the-nasa-sti-repository",
+      "title": "Search Tips for the NASA STI Repository",
+      "summary": "Title: Search Tips for the NASA STI Repository URL Source: https://sti.nasa.gov/search-tips-for-the-nasa-sti-repository Final URL: https://sti.nasa.gov/search-tips-for-the-nasa-sti-repository/ Markdown Content: [Basic Search Functionality](https://sti.nasa.gov/search-tips-for-the-nasa-sti-repository/#basic-search-functionality) | [Filters](https://sti.nasa.gov/search-tips-for-the-nasa-sti-repository/#filters) | [Combined Search and Filter](https://sti.nasa.gov/search-tips-for-the-nasa-sti-repository/#combined-search-and-filter) | [Common Searches](https://sti.nasa.gov/search-tips-for-the-nasa-sti-repository/#common-searches) | [Sorting Results](https://sti.nasa.gov/search-tips-for-the-nasa-sti-repository/#sorting-results) | [Navigation through Results](https://sti.nasa.gov/search-tips-for-the-nasa-sti-repository/#navigation-through-results) | [Anatomy of the STI Repository](https://sti.n",
+      "keywords": [
+        "sti",
+        "nasa",
+        "search",
+        "gov",
+        "https",
+        "search-tips-for-the-nasa-sti-repository",
+        "results",
+        "repository",
+        "box",
+        "text",
+        "basic",
+        "filters",
+        "technical",
+        "abstract"
+      ],
+      "hash": "12c24929b2de95b73135e5f51110aacd220cfb185a822aa2070d9f1d51c5461e",
+      "learned_at": "2026-12-18T01:54:44+00:00"
+    },
+    {
+      "url": "https://ntrs.nasa.gov/",
+      "title": "NASA Technical Reports Server (NTRS)",
+      "summary": "Title: NASA Technical Reports Server (NTRS) URL Source: https://ntrs.nasa.gov/ Markdown Content: ![Image 1: NASA Logo](https://ntrs.nasa.gov/assets/NASA_logo.svg) ## NTRS ## NTRS - NASA Technical Reports Server Search more_vert [Collections](https://ntrs.nasa.gov/)[About](https://ntrs.nasa.gov/)[Help](https://sti.nasa.gov/contact-us/)[Login](https://ntrs.nasa.gov/) Press Enter or click the Search button to begin your search. lock_open Publicly Available Content The NASA Technical Reports Server (NTRS) provides access to NASA metadata records, full-text online documents, images, and videos. The types of information included are conference papers, journal articles, meeting papers, patents, research reports, images, movies, and technical videos – scientific and technical information (STI) created or funded by NASA. By maintaining NTRS, the STI Program supports NASA’s strategic goals to * Ex",
+      "keywords": [
+        "nasa",
+        "ntrs",
+        "https",
+        "gov",
+        "content",
+        "sti",
+        "technical",
+        "information",
+        "registered",
+        "reports",
+        "search",
+        "access",
+        "civil",
+        "contractors"
+      ],
+      "hash": "bfc48201fa5e43526c1709d8d1d14644e186580d6cfefb92d61384d7f45c5449",
+      "learned_at": "2026-12-18T01:54:52+00:00"
     }
   ],
   "failures": [
@@ -30219,6 +30263,21 @@
     }
   ],
   "events": [
+    {
+      "at": "2026-12-18T01:54:52+00:00",
+      "kind": "core_unchanged",
+      "message": "No candidate beat the current core",
+      "score": 0.944444,
+      "hosts": 24,
+      "candidate_errors": []
+    },
+    {
+      "at": "2026-12-18T01:54:52+00:00",
+      "kind": "crawl",
+      "message": "Crawl cycle learned 8 new pages",
+      "attempted": 15,
+      "frontier": 2500
+    },
     {
       "at": "2026-12-17T22:55:01+00:00",
       "kind": "core_unchanged",
@@ -31129,40 +31188,14 @@
       "message": "Crawl cycle learned 8 new pages",
       "attempted": 18,
       "frontier": 2500
-    },
-    {
-      "at": "2026-11-23T12:55:57+00:00",
-      "kind": "core_promoted",
-      "message": "Promoted evolved core v82",
-      "baseline": 0.944444,
-      "candidate": 0.944444,
-      "hosts": 24,
-      "genome": {
-        "query_weight": 3.0,
-        "trusted_bonus": 8.0,
-        "https_bonus": 0.2,
-        "title_bonus": 2.0,
-        "keyword_bonus": 2.0,
-        "summary_bonus": 1.0,
-        "keyword_min": 3,
-        "answer_top": 4,
-        "summary_chars": 360
-      }
-    },
-    {
-      "at": "2026-11-23T12:55:57+00:00",
-      "kind": "crawl",
-      "message": "Crawl cycle learned 8 new pages",
-      "attempted": 20,
-      "frontier": 2500
     }
   ],
   "metrics": {
-    "successful_fetches": 2156,
+    "successful_fetches": 2164,
     "failed_fetches": 45,
     "duplicate_pages": 3,
     "candidate_promotions": 97,
-    "candidate_rejections": 233
+    "candidate_rejections": 234
   },
   "core_genome": {
     "query_weight": 3.0,
